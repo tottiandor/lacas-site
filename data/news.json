@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:37:54Z",
+  "generatedAt": "2026-11-29T11:48:36Z",
   "itemCount": 400,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "site": "https://www.thedrum.com/",
       "accent": "#00d1b2",
       "status": "error",
-      "error": "no JSON-LD itemListElement found on The Drum front page",
+      "error": "failed to fetch https://www.thedrum.com/: HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -57,7 +57,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A rendezvényszervezők szakmai szövetsége szerint túl kevés idő jutott az ajánlatok összeállítására a Magyar Közút karácsonyi rendezvényének beszerzésénél. Az Agrármarketing Centrum négy külföldi…",
-      "fullSummary": "A rendezvényszervezők szakmai szövetsége szerint túl kevés idő jutott az ajánlatok összeállítására a Magyar Közút karácsonyi rendezvényének beszerzésénél. Az Agrármarketing Centrum négy külföldi kiállításra kiírt közbeszerzésénél a műszaki feltételeket is kifogásolja. A karácsonyi ajánlatkérés eredetileg péntek reggeli határidejét időközben péntek délutánra módosították.",
+      "fullSummary": "A rendezvényszervezők szakmai szövetsége szerint túl kevés idő jutott az ajánlatok összeállítására a Magyar Közút karácsonyi rendezvényének beszerzésénél. Az Agrármarketing Centrum négy külföldi…",
       "tags": [
         "Maresz",
         "Advertising"
@@ -82,7 +82,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Közzétették a közmédia csaknem négy hónapos átvilágításának összefoglalóját. A jelentés szerint a 14 legnagyobb beszállítóhoz került a külső szolgáltatásokra és anyagokra fordított kiadások közel…",
-      "fullSummary": "Közzétették a közmédia csaknem négy hónapos átvilágításának összefoglalóját. A jelentés szerint a 14 legnagyobb beszállítóhoz került a külső szolgáltatásokra és anyagokra fordított kiadások közel kétharmada, a 2025-ös leltározáskor pedig 9738 eszköz hiányzott. A vizsgálat az MTI korábbi szerkesztési gyakorlatát is áttekintette. Az átmeneti vezetés két ügyben tett feljelentést.",
+      "fullSummary": "Közzétették a közmédia csaknem négy hónapos átvilágításának összefoglalóját. A jelentés szerint a 14 legnagyobb beszállítóhoz került a külső szolgáltatásokra és anyagokra fordított kiadások közel…",
       "tags": [
         "Media"
       ],
@@ -105,7 +105,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Jakupcsek Gabriella november 27-én a Facebookon reagált az RTL Reggeliben készült interjúja miatt kapott kritikákra. A műsorvezető azt írta, idegen terepre tévedt, és hibázott, amikor Dér Heni…",
-      "fullSummary": "Jakupcsek Gabriella november 27-én a Facebookon reagált az RTL Reggeliben készült interjúja miatt kapott kritikákra. A műsorvezető azt írta, idegen terepre tévedt, és hibázott, amikor Dér Heni fideszes kampányszerepléséről kérdezett, és úgy érezte, a személyes, empatikus megközelítése ebben a helyzetben kevésnek bizonyult. A beszélgetés nyomán megjelent bírálatok egy része a kérdezés módját kifogásolta, más megszólalások az énekesnő politikai…",
+      "fullSummary": "Jakupcsek Gabriella november 27-én a Facebookon reagált az RTL Reggeliben készült interjúja miatt kapott kritikákra. A műsorvezető azt írta, idegen terepre tévedt, és hibázott, amikor Dér Heni…",
       "tags": [
         "Reakcio",
         "Interju",
