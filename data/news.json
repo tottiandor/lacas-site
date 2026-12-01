@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:25:04Z",
+  "generatedAt": "2026-12-01T20:54:19Z",
   "itemCount": 400,
   "sources": [
     {
@@ -49,6 +49,410 @@
     }
   ],
   "items": [
+    {
+      "id": "e114e73a",
+      "title": "A „slopaganda” lett az Oxford 2026-os év szava",
+      "url": "https://kreativ.hu/cikk/a-slopaganda-lett-az-oxford-2026-os-ev-szava",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Az AI által generált, silány minőségű propagandatartalmak és azok közösségi médiás terjedésének jelenségére utaló „slopaganda” kifejezést választotta az Oxford Languages 2026-ban az év szavának. A…",
+      "fullSummary": "Az AI által generált, silány minőségű propagandatartalmak és azok közösségi médiás terjedésének jelenségére utaló „slopaganda” kifejezést választotta az Oxford Languages 2026-ban az év szavának. A szó előfordulási gyakorisága a nyelvészeti kutatások szerint tavaly 1300 százalékkal nőtt.",
+      "tags": [
+        "Oxford",
+        "2026",
+        "Ev Szava",
+        "Slopaganda",
+        "Languages",
+        "Popkult"
+      ],
+      "rawTags": [
+        "oxford",
+        "2026",
+        "ev-szava",
+        "slopaganda",
+        "languages",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/s/l/o/p/a/slopaganda0-20261201-733-54975-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-01T15:03:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "3a1b76c4",
+      "title": "Naprendszer címmel új tudományos ismeretterjesztő sorozat indul a BBC Earth-ön",
+      "url": "https://kreativ.hu/cikk/naprendszer-cimmel-uj-tudomanyos-ismeretterjeszto-sorozat-indul-a-bbc-earth-on",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Naprendszer tele van olyan világokkal, amelyeknek nem volna szabad létezniük. Brian Cox által vezetett sorozat december 7., 21 órától látható a BBC Earth-ön.",
+      "fullSummary": "A Naprendszer tele van olyan világokkal, amelyeknek nem volna szabad létezniük. Brian Cox által vezetett sorozat december 7., 21 órától látható a BBC Earth-ön.",
+      "tags": [
+        "Film & TV",
+        "Naprendszer",
+        "BBC Earth",
+        "Tudomanyos Ismeretterjeszto",
+        "Media"
+      ],
+      "rawTags": [
+        "sorozat",
+        "naprendszer",
+        "bbc-earth",
+        "tudomanyos-ismeretterjeszto",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/s/o/l/a/r/solarsystem-ka-bbc-studios0-20261201-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-01T13:24:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "a0264bb5",
+      "title": "Aldi puts pigs in blankets on the pick and mix counter",
+      "url": "https://www.famouscampaigns.com/2026/12/aldi-puts-pigs-in-blankets-on-the-pick-and-mix-counter/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Aldi is taking a pigs in blankets pick and mix on the road this Christmas. Created by Taylor Herring, the ‘PIB & MIX’ counter opens in London on 2 December, giving shoppers a pot to fill for free from a choice of eight varieties. The…",
+      "fullSummary": "Aldi is taking a pigs in blankets pick and mix on the road this Christmas. Created by Taylor Herring, the ‘PIB & MIX’ counter opens in London on 2 December, giving shoppers a pot to fill for free from a choice of eight varieties. The set-up borrows from an old-fashioned sweet counter. In place of […]",
+      "tags": [
+        "Food & Drink",
+        "PR",
+        "Retail"
+      ],
+      "rawTags": [
+        "Food & Drink",
+        "PR"
+      ],
+      "image": null,
+      "author": "Staff",
+      "category": "Food & Drink",
+      "publishedAt": "2026-12-01T13:02:57Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "d672ce1a",
+      "title": "Pantone picks Aqua Splash for 2027 as colour of the year",
+      "url": "https://www.famouscampaigns.com/2026/12/pantone-picks-aqua-splash-for-2027-as-colour-of-the-year/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Every year since it chose Cerulean for 2000, Pantone has picked a colour it thinks captures the public mood. Its Colour of the Year for 2027 is Aqua Splash, a bright blue-green that will fill Miami’s Rubell Museum Event Space for a one-day…",
+      "fullSummary": "Every year since it chose Cerulean for 2000, Pantone has picked a colour it thinks captures the public mood. Its Colour of the Year for 2027 is Aqua Splash, a bright blue-green that will fill Miami’s Rubell Museum Event Space for a one-day public exhibition on 3 December. After the soft white of 2026’s Cloud […]",
+      "tags": [
+        "Design"
+      ],
+      "rawTags": [
+        "Design"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/aqua-splash.mp4",
+      "author": "Staff",
+      "category": "Design",
+      "publishedAt": "2026-12-01T12:44:44Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "cf9ffc3a",
+      "title": "Royal Mail spells out what it really delivers at Christmas",
+      "url": "https://www.famouscampaigns.com/2026/12/royal-mail-spells-out-what-it-really-delivers-at-christmas/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Royal Mail gave everyone at Uncommon Creative Studio’s London office a question to write for: what does a postie deliver? The answers are appearing on billboards, in print and on the sides of Royal Mail lorries this Christmas, all signed…",
+      "fullSummary": "Royal Mail gave everyone at Uncommon Creative Studio’s London office a question to write for: what does a postie deliver? The answers are appearing on billboards, in print and on the sides of Royal Mail lorries this Christmas, all signed off with the same two words: ‘We Deliver’. “A hug. In handwriting.” is how one […]",
+      "tags": [
+        "Advertising",
+        "OOH"
+      ],
+      "rawTags": [
+        "Advertising",
+        "OOH"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/1.-Royal-Mail-x-We-Deliver-Campaign-Overview-Film-1-copy-1.mp4",
+      "author": "James Herring",
+      "category": "Advertising",
+      "publishedAt": "2026-12-01T11:28:01Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "2d2e44f7",
+      "title": "BTS: How the BBC turned influencers into ‘dealers’ for This City Is Ours",
+      "url": "https://www.famouscampaigns.com/2026/12/bts-how-the-bbc-turned-influencers-into-dealers-for-this-city-is-ours/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "The BBC sent a group of TikTok creators to Liverpool’s Garston Docks to break into a shipping container. Inside was the opening episode of crime drama This City Is Ours’s second series. Their job was to ‘deal’ preview links to their…",
+      "fullSummary": "The BBC sent a group of TikTok creators to Liverpool’s Garston Docks to break into a shipping container. Inside was the opening episode of crime drama This City Is Ours’s second series. Their job was to ‘deal’ preview links to their followers. BBC Creative and Sketch Events recruited the creators into the show’s fictional Phelan […]",
+      "tags": [
+        "Creators",
+        "Entertainment",
+        "Social Media"
+      ],
+      "rawTags": [
+        "Creators",
+        "Entertainment",
+        "Social Media"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/TCIOS2_PR_16X9_Approval_v4-1.mp4",
+      "author": "James Herring",
+      "category": "Creators",
+      "publishedAt": "2026-12-01T10:50:44Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "32a89071",
+      "title": "A trash nem ízlésficam, hanem a legkönnyebben megszerezhető dopaminfröccs",
+      "url": "https://kreativ.hu/cikk/trashmusor-reality-pszichologia-kovago-pal",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Tudjuk, hogy megrendezett, látjuk, érezzük, hogy kínos, mégsem kapcsoljuk el. A trash műsorok nézése igazi bűnös élvezet, de a pszichológia mai állása szerint teljesen természetes: azonnali…",
+      "fullSummary": "Tudjuk, hogy megrendezett, látjuk, érezzük, hogy kínos, mégsem kapcsoljuk el. A trash műsorok nézése igazi bűnös élvezet, de a pszichológia mai állása szerint teljesen természetes: azonnali dopaminfröccsöt ad, és megnyugtat minket, hogy a mi életünk azért ennél sokkal normálisabb. Kővágó Pál PhD pszichológussal arról beszélgettünk, miért van igényünk a trashre, miért esik olyan jól kinevetni másokat, és miért érezzük úgy, hogy a képernyőn…",
+      "tags": [
+        "Pszichologia",
+        "Reality",
+        "Musor",
+        "Trash",
+        "Media"
+      ],
+      "rawTags": [
+        "pszichologia",
+        "reality",
+        "musor",
+        "trash",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-yaroslav-shuraev-7688762-cmyk0-20261201-920-690-90-zc.webp",
+      "author": "Fuchs Viktória",
+      "category": "",
+      "publishedAt": "2026-12-01T09:58:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "dbb94de9",
+      "title": "A Just Creative felel az eplényi Síaréna Vibe Park kommunikációjáért",
+      "url": "https://kreativ.hu/cikk/a-just-creative-felel-az-eplenyi-siarena-vibe-park-kommunikaciojaert",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A korábbi közös projektek folytatásaként az idei téli szezonban is a Just Creative kapta az eplényi Síaréna Vibe Park teljes körű sajtókommunikációját, influenszeraktivitásait és médiapartnerségeinek…",
+      "fullSummary": "A korábbi közös projektek folytatásaként az idei téli szezonban is a Just Creative kapta az eplényi Síaréna Vibe Park teljes körű sajtókommunikációját, influenszeraktivitásait és médiapartnerségeinek menedzselését.",
+      "tags": [
+        "Kommunikacio",
+        "Just Creative",
+        "Siarena Vibe Park",
+        "Tenderhir",
+        "Advertising",
+        "Media"
+      ],
+      "rawTags": [
+        "kommunikacio",
+        "just-creative",
+        "siarena-vibe-park",
+        "tenderhir",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/b/a/k/o/n/bakony-siarenavibepark-scaled0-20261201-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-01T09:12:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "dbf22ccf",
+      "title": "Decathlon turns damaged goods into art at looted store",
+      "url": "https://www.famouscampaigns.com/2026/12/decathlon-rescues-damaged-goods-at-looted-milan-store/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Decathlon is turning its looted Milan store into a gallery for ten pieces of sports kit reworked by local artist Anita Cerrato. The setting is part of the story. On 18 October, during a weekend of clashes in central Milan, looters smashed…",
+      "fullSummary": "Decathlon is turning its looted Milan store into a gallery for ten pieces of sports kit reworked by local artist Anita Cerrato. The setting is part of the story. On 18 October, during a weekend of clashes in central Milan, looters smashed the windows of Decathlon’s Cairoli store and carried off bikes and sports gear […]",
+      "tags": [
+        "Cause Related",
+        "PR",
+        "Retail",
+        "Sport"
+      ],
+      "rawTags": [
+        "Cause Related",
+        "PR",
+        "Retail"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/11/The-Restored-Collection-_-Decathlon-Italia.mp4",
+      "author": "Staff",
+      "category": "Cause Related",
+      "publishedAt": "2026-12-01T00:01:44Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "eb67801e",
+      "title": "McDonald’s — Home Alone",
+      "url": "https://theinspiration.com/2026/11/mcdonalds-home-alone/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "McDonald's Home Alone is the brand's global holiday campaign, created by Wieden+Kennedy Toronto together with 20th Century Studios. 36 years after Home Alone premiered in 1990, Macaulay Culkin steps back into the role of Kevin McCallister…",
+      "fullSummary": "McDonald's Home Alone is the brand's global holiday campaign, created by Wieden+Kennedy Toronto together with 20th Century Studios. 36 years after Home Alone premiered in 1990, Macaulay Culkin steps back into the role of Kevin McCallister – only this time he finds himself alone in a snowed-in McDonald's after closing time instead of in the… The post McDonald’s — Home Alone appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Advertising",
+        "Branding",
+        "Campaigns",
+        "Food & Drink"
+      ],
+      "rawTags": [
+        "Advertising"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/McDonaldsHomeAlone-20261130210127-uvps-750x536.webp",
+      "author": "René Kammersgaard",
+      "category": "Advertising",
+      "publishedAt": "2026-11-30T20:01:52Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "a315cc14",
+      "title": "Neon — Artificial: Artwork Made by Humans",
+      "url": "https://theinspiration.com/2026/11/neon-artificial-artwork-made-by-humans/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "Neon created a movie poster for Artificial that looks like it was generated by AI — except every strange detail was deliberately drawn by a human artist. The image is filled with familiar AI glitches: a half-submerged Golden Gate Bridge,…",
+      "fullSummary": "Neon created a movie poster for Artificial that looks like it was generated by AI — except every strange detail was deliberately drawn by a human artist. The image is filled with familiar AI glitches: a half-submerged Golden Gate Bridge, an upside-down plane, snakes disguised as tree branches and a mysterious face hiding in a… The post Neon — Artificial: Artwork Made by Humans appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Art",
+        "Design",
+        "Movies",
+        "AI",
+        "Film & TV"
+      ],
+      "rawTags": [
+        "Art",
+        "Design",
+        "Movies"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/artificial-poster2-20261130204717-9gqo-750x536.webp",
+      "author": "René Kammersgaard",
+      "category": "Art",
+      "publishedAt": "2026-11-30T19:47:25Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "89a3c778",
+      "title": "Hívásokat indíthat, SMS-eket küldhet és a képernyőt is olvashatja a ChatGPT az Androidon",
+      "url": "https://kreativ.hu/cikk/hivasokat-indithat-sms-eket-kuldhet-es-a-kepernyot-is-olvashatja-a-chatgpt-az-androidon",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A ChatGPT egyre több feladatot vehet át a felhasználóktól az Android-eszközökön: az OpenAI a jelek szerint azon dolgozik, hogy az AI-asszisztens telefonhívásokat kezdeményezzen, üzeneteket küldjön,…",
+      "fullSummary": "A ChatGPT egyre több feladatot vehet át a felhasználóktól az Android-eszközökön: az OpenAI a jelek szerint azon dolgozik, hogy az AI-asszisztens telefonhívásokat kezdeményezzen, üzeneteket küldjön, zenét vezéreljen, sőt a képernyő tartalmát is felhasználja a válaszaihoz. A fejlesztés célja, hogy a ChatGPT ne csupán beszélgetőpartner, hanem a telefonon végrehajtott műveletek aktív segítője is legyen.",
+      "tags": [
+        "AI",
+        "Android",
+        "Sms",
+        "Hivas",
+        "Popkult"
+      ],
+      "rawTags": [
+        "mesterseges-intelligencia",
+        "android",
+        "sms",
+        "ai",
+        "openai",
+        "chatgpt",
+        "hivas",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/j/o/n/a/s/jonas-leupe-wargglqw-yk-unsplash0-20261130-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-11-30T15:30:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "a7c06a17",
+      "title": "Versenyt futnak a márkák, hogy rendszerszinten mérjék: mikor érdemes fizetett hirdetéssel megtolni a tartalomgyártók posztjait",
+      "url": "https://kreativ.hu/cikk/marka-meres-fizetett-hirdetes-tartalomgyarto-poszt",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A közösségi médiás trendek gyorsabban pörögnek, mint ahogy a márkák lépést tudnának tartani velük. Ezért most azon dolgoznak, hogy olyan rendszereket építsenek ki, amelyekkel az organikus közösségi…",
+      "fullSummary": "A közösségi médiás trendek gyorsabban pörögnek, mint ahogy a márkák lépést tudnának tartani velük. Ezért most azon dolgoznak, hogy olyan rendszereket építsenek ki, amelyekkel az organikus közösségi figyelmet értékelhető, finanszírozható és végső soron skálázható üzleti lehetőséggé alakíthatják.",
+      "tags": [
+        "Advertising",
+        "AI",
+        "Tartalomgyarto",
+        "Branding",
+        "Social Media",
+        "Media"
+      ],
+      "rawTags": [
+        "reklam",
+        "mesterseges-intelligencia",
+        "tartalomgyarto"
+      ],
+      "image": "https://kreativ.hu/img-cache/e/l/f/-/m/elf-moondance-influencers-6225085-1920-png0-20261130-920-690-90-zc.webp",
+      "author": "F. V.",
+      "category": "",
+      "publishedAt": "2026-11-30T13:50:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "4db3c739",
+      "title": "Programozói kódba rejtette el a pihenőidőt kampányában a KitKat",
+      "url": "https://kreativ.hu/cikk/programozoi-kodba-rejtette-el-a-pihenoidot-kampanyaban-a-kitkat",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Kit=Code megoldása az egyenlőségjelet (=) alakítja pihenésre figyelmeztető jelzéssé.",
+      "fullSummary": "A Kit=Code megoldása az egyenlőségjelet (=) alakítja pihenésre figyelmeztető jelzéssé.",
+      "tags": [
+        "Campaigns",
+        "Kitkat",
+        "Programozas",
+        "Advertising"
+      ],
+      "rawTags": [
+        "kampany",
+        "kitkat",
+        "programozas",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/k/i/t/k/a/kitkat-20261130-54975-733-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-11-30T13:49:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-01T20:54:19Z",
+      "enrichAttempts": 1
+    },
     {
       "id": "0bca72dc",
       "title": "Specsavers launch ‘human glasses rack’",
@@ -135,7 +539,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Az uniós AI Act értelmében december másodikától a generatív AI-rendszerek, mint a ChatGPT, a Gemini és a Claude szolgáltatásainak kötelező lesz géppel felismerhető jelöléssel ellátniuk az általuk…",
-      "fullSummary": "Az uniós AI Act értelmében december másodikától a generatív AI-rendszerek, mint a ChatGPT, a Gemini és a Claude szolgáltatásainak kötelező lesz géppel felismerhető jelöléssel ellátniuk az általuk előállított tartalmakat. A jelölés az olvasó számára azonban láthatatlan lehet, és egy egyszerű átfogalmazás során el is tűnhet. A BLB Legal Ügyvédi Társulás szerint ez a vállalatok számára komoly felelősségi kérdéseket vethet fel.",
+      "fullSummary": "Az uniós AI Act értelmében december másodikától a generatív AI-rendszerek, mint a ChatGPT, a Gemini és a Claude szolgáltatásainak kötelező lesz géppel felismerhető jelöléssel ellátniuk az általuk…",
       "tags": [
         "AI",
         "Vizjel",
@@ -148,7 +552,7 @@
         "ai-act",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/m/o/e/i/n/moeinium-ai-generated-9040855-19200-20261130-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/m/o/e/i/n/moeinium-ai-generated-9040855-19200-20261130-690-920-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-11-30T10:29:00Z",
@@ -179,7 +583,7 @@
         "media",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-871508804-jpeg-20261130-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-871508804-jpeg-20261130-54975-733-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-11-30T09:50:00Z",
@@ -195,7 +599,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Magasabb sebességbe kapcsolt a hazai autóversenysport támogatásában a 4iG és a One Magyarország: a vállalatcsoport meghosszabbította szponzorációját a fiatal tehetséggel, Molnár Martinnal, akinek…",
-      "fullSummary": "Magasabb sebességbe kapcsolt a hazai autóversenysport támogatásában a 4iG és a One Magyarország: a vállalatcsoport meghosszabbította szponzorációját a fiatal tehetséggel, Molnár Martinnal, akinek pályafutása újabb mérföldkőhöz érkezett. 2027-ben ugyanis az FIA Formula–3-as bajnokságban folytatja versenyzői karrierjét, a sportág egyik legsikeresebb utánpótláscsapata, az olasz PREMA Racing színeiben. De ez még nem minden: a 4iG szorosabbra fűzte…",
+      "fullSummary": "Magasabb sebességbe kapcsolt a hazai autóversenysport támogatásában a 4iG és a One Magyarország: a vállalatcsoport meghosszabbította szponzorációját a fiatal tehetséggel, Molnár Martinnal, akinek…",
       "tags": [
         "One",
         "4ig",
@@ -237,7 +641,7 @@
         "maresz",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/m/a/r/e/s/maresz-rendezvenybeszerzes-boritokep-v20-20261127-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/m/a/r/e/s/maresz-rendezvenybeszerzes-boritokep-v20-20261127-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-11-27T15:39:00Z",
@@ -260,7 +664,7 @@
       "rawTags": [
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/k/o/z/m/e/kozmedia-hvg-veres-viktor0-20261127-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/k/o/z/m/e/kozmedia-hvg-veres-viktor0-20261127-68775-917-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-11-27T14:55:00Z",
@@ -359,7 +763,7 @@
         "kortars-alkotok",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/w/e/s/t/e/westend-karacsony-4-jpeg0-20261127-690-920-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/w/e/s/t/e/westend-karacsony-4-jpeg0-20261127-920-690-90-zc.webp",
       "author": "L. B.",
       "category": "",
       "publishedAt": "2026-11-27T09:52:00Z",
@@ -790,7 +1194,7 @@
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Since 2017, IKEA Denmark has charted its own course for Black Friday. So how do we keep the tradition alive and still surprise people? This year, we took Black Friday quite literally. Introducing BLACK DEALS: black products on black…",
-      "fullSummary": "Since 2017, IKEA Denmark has charted its own course for Black Friday. So how do we keep the tradition alive and still surprise people? This year, we took Black Friday quite literally. Introducing BLACK DEALS: black products on black backgrounds, presented in the familiar language of special offers, but at their usual low prices. A […] The post IKEA — Black Deals By Marketsquare appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "Since 2017, IKEA Denmark has charted its own course for Black Friday. So how do we keep the tradition alive and still surprise people? This year, we took Black Friday quite literally. Introducing BLACK DEALS: black products on black backgrounds, presented in the familiar language of special offers, but at their usual low prices. A… The post IKEA — Black Deals By Marketsquare appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising"
       ],
@@ -1379,8 +1783,8 @@
       "source": "theinspiration",
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
-      "summary": "The Ordinary is turning Black Friday into a day of giving rather than shopping. For the seventh consecutive year, the skincare brand is closing its stores and website on the biggest shopping day of the year. But this time, it’s taking the…",
-      "fullSummary": "The Ordinary is turning Black Friday into a day of giving rather than shopping. For the seventh consecutive year, the skincare brand is closing its stores and website on the biggest shopping day of the year. But this time, it’s taking the idea a step further by transforming selected stores in New York and Toronto […] The post The Ordinary — The Ordinary Blood Drive appeared first on THEINSPIRATION.COM .",
+      "summary": "The Ordinary is turning Black Friday into a day of giving rather than shopping. For the seventh consecutive year, the skincare brand is closing its stores and website on the biggest shopping day of the year. But this time, it's taking the…",
+      "fullSummary": "The Ordinary is turning Black Friday into a day of giving rather than shopping. For the seventh consecutive year, the skincare brand is closing its stores and website on the biggest shopping day of the year. But this time, it's taking the idea a step further by transforming selected stores in New York and Toronto… The post The Ordinary — The Ordinary Blood Drive appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
         "Branding"
@@ -1404,7 +1808,7 @@
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "KitKat found a clever way to bring its iconic “Have a Break, Have a KitKat” message into the world of software developers. The idea starts with a simple visual observation: the two lines of an equals sign (=) look just like two KitKat…",
-      "fullSummary": "KitKat found a clever way to bring its iconic “Have a Break, Have a KitKat” message into the world of software developers. The idea starts with a simple visual observation: the two lines of an equals sign (=) look just like two KitKat fingers. Working with AI coding assistants like Claude and Codex, Kit=Code tracks […] The post KitKat — Kit=Code appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "KitKat found a clever way to bring its iconic “Have a Break, Have a KitKat” message into the world of software developers. The idea starts with a simple visual observation: the two lines of an equals sign (=) look just like two KitKat fingers. Working with AI coding assistants like Claude and Codex, Kit=Code tracks… The post KitKat — Kit=Code appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising"
       ],
@@ -4393,7 +4797,7 @@
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Barbour and Aardman team up for another festive film with Wallace & Gromit. In Warm Wishes, Wallace gives Gromit a Barbour wax dog coat so the two can head out for a Christmas Day walk – but of course Wallace has invented something to make…",
-      "fullSummary": "Barbour and Aardman team up for another festive film with Wallace & Gromit. In Warm Wishes, Wallace gives Gromit a Barbour wax dog coat so the two can head out for a Christmas Day walk – but of course Wallace has invented something to make the outing easier. The Walk-o-matic is his favourite armchair mounted […] The post Barbour x Wallace & Gromit — Barbour Christmas Film 2026 appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "Barbour and Aardman team up for another festive film with Wallace & Gromit. In Warm Wishes, Wallace gives Gromit a Barbour wax dog coat so the two can head out for a Christmas Day walk – but of course Wallace has invented something to make the outing easier. The Walk-o-matic is his favourite armchair mounted… The post Barbour x Wallace & Gromit — Barbour Christmas Film 2026 appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
         "Film & TV"
@@ -5328,7 +5732,7 @@
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Marvel turned the Seoul skyline into a giant cinematic screen to build hype for Avengers: Doomsday. Using 2,000 synchronised drones above the Han River, the studio brought some of its most iconic characters and moments to life in a…",
-      "fullSummary": "Marvel turned the Seoul skyline into a giant cinematic screen to build hype for Avengers: Doomsday. Using 2,000 synchronised drones above the Han River, the studio brought some of its most iconic characters and moments to life in a spectacular light show. But the real showstopper was the transformation of Iron Man into Doctor Doom […] The post Marvel Studios — Seoul Drone Show appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "Marvel turned the Seoul skyline into a giant cinematic screen to build hype for Avengers: Doomsday. Using 2,000 synchronised drones above the Han River, the studio brought some of its most iconic characters and moments to life in a spectacular light show. But the real showstopper was the transformation of Iron Man into Doctor Doom… The post Marvel Studios — Seoul Drone Show appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
         "Art",
@@ -6028,7 +6432,7 @@
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Columbia is taking aim at billionaire tech bros building survival bunkers by giving everyone else a chance to get one too. The brand is giving away a fully stocked, off-grid bunker to whoever can best demonstrate their outdoor survival…",
-      "fullSummary": "Columbia is taking aim at billionaire tech bros building survival bunkers by giving everyone else a chance to get one too. The brand is giving away a fully stocked, off-grid bunker to whoever can best demonstrate their outdoor survival skills. Built inside a modified shipping container, the “Don’t Panic Room” comes complete with everything from […] The post Columbia Sportswear — Don’t Panic Room appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "Columbia is taking aim at billionaire tech bros building survival bunkers by giving everyone else a chance to get one too. The brand is giving away a fully stocked, off-grid bunker to whoever can best demonstrate their outdoor survival skills. Built inside a modified shipping container, the “Don’t Panic Room” comes complete with everything from… The post Columbia Sportswear — Don’t Panic Room appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
         "Branding",
@@ -6376,7 +6780,7 @@
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Morrisons turned everyday fruit and vegetables into a cast of Halloween monsters. Avocados become “Monster Eyes”, carrots transform into “Zombie Fingers” and a red pepper becomes a screaming face. Using simple still-life photography,…",
-      "fullSummary": "Morrisons turned everyday fruit and vegetables into a cast of Halloween monsters. Avocados become “Monster Eyes”, carrots transform into “Zombie Fingers” and a red pepper becomes a screaming face. Using simple still-life photography, playful naming and bold price tags, the campaign gives ordinary fresh produce a spooky makeover while keeping affordability at the heart of […] The post Morrisons — Market Street Monsters appeared first on…",
+      "fullSummary": "Morrisons turned everyday fruit and vegetables into a cast of Halloween monsters. Avocados become “Monster Eyes”, carrots transform into “Zombie Fingers” and a red pepper becomes a screaming face. Using simple still-life photography, playful naming and bold price tags, the campaign gives ordinary fresh produce a spooky makeover while keeping affordability at the heart of… The post Morrisons — Market Street Monsters appeared first on…",
       "tags": [
         "Advertising",
         "Photography"
@@ -11380,440 +11784,6 @@
       "publishedAt": "2026-10-01T07:52:00Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-02T03:24:37Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "44c7811e",
-      "title": "„Láthatatlan”, akár egy folt? – A Loupe-pal vitt színpadra társadalmi ügyet a Persil",
-      "url": "https://kreativ.hu/cikk/persil-loupe-a-kezdet-vege-szinhazi-kampany-lathatatlan-munka-molnar-aron-horvath-janos-antal",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A foltot észrevesszük a ruhán – de észrevesszük-e a munkát, ami az eltüntetésével jár? Egyszeri, márkajelzés nélküli jelenettel egészítette ki a Loupe A kezdet/vége című előadását szeptember 29-én: a…",
-      "fullSummary": "A foltot észrevesszük a ruhán – de észrevesszük-e a munkát, ami az eltüntetésével jár? Egyszeri, márkajelzés nélküli jelenettel egészítette ki a Loupe A kezdet/vége című előadását szeptember 29-én: a…",
-      "tags": [
-        "Persil",
-        "Lathatatlan Munka",
-        "Loupe Szinhazi Tarsulas",
-        "Advertising",
-        "Branding"
-      ],
-      "rawTags": [
-        "persil",
-        "lathatatlan-munka",
-        "loupe-szinhazi-tarsulas",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/c/s/o/p/o/csoportkep-es-portre-egymas-mellett-png-20261001-920-690-90-zc.webp",
-      "author": "Lakos Boglárka",
-      "category": "",
-      "publishedAt": "2026-10-01T07:35:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-02T03:24:37Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "108cd246",
-      "title": "7000 éve rágjuk – de hogyan lett a rágógumiból globális ikon?",
-      "url": "https://kreativ.hu/cikk/7000-eve-ragjuk-de-hogyan-lett-a-ragogumibol-globalis-ikon",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A nyírfagyantától a világűrig, James Deantől a Doublemint ikrekig hosszú utat tett meg a rágógumi, mire a mindennapok egyik kedvelt apróságából popkulturális ikonná vált. Szeptember 30-án, a rágógumi…",
-      "fullSummary": "A nyírfagyantától a világűrig, James Deantől a Doublemint ikrekig hosszú utat tett meg a rágógumi, mire a mindennapok egyik kedvelt apróságából popkulturális ikonná vált. Szeptember 30-án, a rágógumi…",
-      "tags": [
-        "Vilagnap",
-        "Ragogumi",
-        "Wrigley",
-        "Szeptember 30",
-        "Advertising"
-      ],
-      "rawTags": [
-        "vilagnap",
-        "ragogumi",
-        "wrigley",
-        "szeptember-30",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/c/h/e/w/i/chewing-gum-day-1-0-20260930-690-920-90-zc.webp",
-      "author": "T. R.",
-      "category": "",
-      "publishedAt": "2026-09-30T14:30:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "807e91c4",
-      "title": "KOKO marks 125 years by making the kebab shop the main event",
-      "url": "https://www.famouscampaigns.com/2026/09/koko-marks-125-years-by-making-the-kebab-shop-the-main-event/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "London music venue KOKO is marking its 125th anniversary with a new brand campaign that turns one of nightlife’s most familiar rituals into the star: the post-club kebab shop. Directed by Eoin Glaister and produced by Stink Films, the film…",
-      "fullSummary": "London music venue KOKO is marking its 125th anniversary with a new brand campaign that turns one of nightlife’s most familiar rituals into the star: the post-club kebab shop. Directed by Eoin Glaister and produced by Stink Films, the film launches the venue’s autumn 2026 season. Set inside a fictional takeaway, the film follows its […]",
-      "tags": [
-        "Advertising",
-        "Entertainment",
-        "Branding",
-        "Campaigns",
-        "Film & TV",
-        "Music"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Entertainment"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/09/koko.mp4",
-      "author": "James Herring",
-      "category": "Advertising",
-      "publishedAt": "2026-09-30T13:16:49Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "cc91fce6",
-      "title": "ASICS puts human movement on the endangered list",
-      "url": "https://www.famouscampaigns.com/2026/09/asics-puts-human-movement-on-the-endangered-list/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "ASICS has turned the nature documentary on humans for Human Nature, a global brand campaign narrated by Sigourney Weaver that warns modern life is slowly stripping movement from our days. The campaign goes live ahead of World Mental Health…",
-      "fullSummary": "ASICS has turned the nature documentary on humans for Human Nature, a global brand campaign narrated by Sigourney Weaver that warns modern life is slowly stripping movement from our days. The campaign goes live ahead of World Mental Health Day. Created by Golin Ketchum, the 10-minute film borrows the language and visual codes of wildlife […]",
-      "tags": [
-        "Health & Beauty",
-        "PR",
-        "Branding",
-        "Campaigns",
-        "Film & TV",
-        "Health"
-      ],
-      "rawTags": [
-        "Health & Beauty",
-        "PR"
-      ],
-      "image": null,
-      "author": "James Herring",
-      "category": "Health & Beauty",
-      "publishedAt": "2026-09-30T12:01:01Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "32b83db9",
-      "title": "Kihirdette nyílt marketingtendereit a Szerencsejáték Zrt.",
-      "url": "https://kreativ.hu/cikk/kihirdette-nyilt-marketingtendereit-a-szerencsejatek-zrt",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Közzétette 2027-re és opcionálisan 2028-ra szóló nyílt marketingtenderét kreatívügynökségek számára a Szerencsejáték Zrt.",
-      "fullSummary": "Közzétette 2027-re és opcionálisan 2028-ra szóló nyílt marketingtenderét kreatívügynökségek számára a Szerencsejáték Zrt.",
-      "tags": [
-        "Marketing",
-        "Tender",
-        "Szerencsejatek Zrt",
-        "Nyilt",
-        "Advertising"
-      ],
-      "rawTags": [
-        "marketing",
-        "tender",
-        "szerencsejatek-zrt",
-        "nyilt",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/s/z/e/r/e/szerencsejatek-zrt2-20260930-740-555-90-zc.webp",
-      "author": "T. R.",
-      "category": "",
-      "publishedAt": "2026-09-30T10:35:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "450ffccd",
-      "title": "Reklám-hatás-média: megjelent az új Kreatív!",
-      "url": "https://kreativ.hu/cikk/reklam-hatas-media-megjelent-az-uj-kreativ",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Megjelent a Kreatív magazin legújabb lapszáma. Nehéz volna találni olyan marketingkommunikációs topicot, amely ne kapna helyet valamilyen formában az újságban, ami kiemelten igaz azokra a…",
-      "fullSummary": "Megjelent a Kreatív magazin legújabb lapszáma. Nehéz volna találni olyan marketingkommunikációs topicot, amely ne kapna helyet valamilyen formában az újságban, ami kiemelten igaz azokra a…",
-      "tags": [
-        "Advertising",
-        "Media",
-        "Kozmedia",
-        "Magazin",
-        "Print",
-        "AI"
-      ],
-      "rawTags": [
-        "reklam",
-        "kreativ",
-        "media",
-        "kozmedia",
-        "magazin",
-        "print",
-        "ai"
-      ],
-      "image": "https://kreativ.hu/img-cache/c/h/a/t/g/chatgpt-kep-2026-szept-30-12-17-21-1-png-0-20260930-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-09-30T10:30:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "089f83a9",
-      "title": "Dolly Parton’s Cup of Ambition turns a ‘9 to 5’ lyric into a coffee brand",
-      "url": "https://www.famouscampaigns.com/2026/09/dolly-partons-cup-of-ambition-turns-a-9-to-5-lyric-into-a-coffee-brand/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Dolly Parton’s ‘Cup of Ambition’ coffee has launched nationwide with one of the final commercials filmed by the singer before her death, turning a famous lyric from “9 to 5” into a brand idea more than 40 years in the making. Parton filmed…",
-      "fullSummary": "Dolly Parton’s ‘Cup of Ambition’ coffee has launched nationwide with one of the final commercials filmed by the singer before her death, turning a famous lyric from “9 to 5” into a brand idea more than 40 years in the making. Parton filmed three commercials for the coffee line in July, a month before her […]",
-      "tags": [
-        "Celebrity",
-        "Food & Drink",
-        "Advertising",
-        "Branding"
-      ],
-      "rawTags": [
-        "Celebrity",
-        "Food & Drink"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/09/Dollys-Cup-of-Ambition-Available-Online-Today-In-Celebration-of-National-Coffee-Day.mp4",
-      "author": "Staff",
-      "category": "Celebrity",
-      "publishedAt": "2026-09-30T09:56:38Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "1b928765",
-      "title": "November végén megszűnik a One fizetős földfelszíni tévéje – egyre többen keresnek online alternatívát",
-      "url": "https://kreativ.hu/cikk/november-vegen-megszunik-a-one-fizetos-foldfelszini-teveje",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "November 30-án megszűnik a One Magyarország fizetős földfelszíni televíziós szolgáltatása, a korábbi mindigTV Prémium. Az ingyenes mindigTV-t nem érinti a változás. Az NMHH szerint 2025 közepén még…",
-      "fullSummary": "November 30-án megszűnik a One Magyarország fizetős földfelszíni televíziós szolgáltatása, a korábbi mindigTV Prémium. Az ingyenes mindigTV-t nem érinti a változás. Az NMHH szerint 2025 közepén még…",
-      "tags": [
-        "Online",
-        "Film & TV",
-        "Nmhh",
-        "One",
-        "Tarr",
-        "Mindigtv Premium"
-      ],
-      "rawTags": [
-        "online",
-        "tv",
-        "nmhh",
-        "streaming",
-        "one",
-        "tarr",
-        "mindigtv-premium",
-        "mindigtv"
-      ],
-      "image": "https://kreativ.hu/img-cache/g/l/e/n/n/glenn-carstens-peters-eoqhsffbhrk-unsplash-0-20260930-920-690-90-zc.webp",
-      "author": "T. R.",
-      "category": "",
-      "publishedAt": "2026-09-30T09:37:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "9ff3f790",
-      "title": "MarCom Executive Club néven újul meg az MMSZ marketingvezetői közössége",
-      "url": "https://kreativ.hu/cikk/marcom-executive-club-neven-ujul-meg-az-mmsz-marketingvezetoi-kozossege",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A Magyar Marketing Szövetség (MMSZ) tíz éve működő Marketing Döntéshozók Klubja új néven és megújult koncepcióval folytatja működését. A MarCom Executive Club évente hat zártkörű eseménnyel várja a…",
-      "fullSummary": "A Magyar Marketing Szövetség (MMSZ) tíz éve működő Marketing Döntéshozók Klubja új néven és megújult koncepcióval folytatja működését. A MarCom Executive Club évente hat zártkörű eseménnyel várja a…",
-      "tags": [
-        "Mmsz",
-        "Magyar Marketing Szovetseg",
-        "Marketing Donteshozok Klubja",
-        "Marcom Executive Club",
-        "Advertising"
-      ],
-      "rawTags": [
-        "mmsz",
-        "magyar-marketing-szovetseg",
-        "marketing-donteshozok-klubja",
-        "marcom-executive-club",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/s/m/a/l/l/small-laaktos-norbert-217-web-1753439100988-0-20260930-700-525-90-zc.webp",
-      "author": "T. R.",
-      "category": "",
-      "publishedAt": "2026-09-30T08:11:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "b0c6f7cd",
-      "title": "Aritzia turns its cult puffer jacket into a giant New York installation",
-      "url": "https://www.famouscampaigns.com/2026/09/aritzia-turns-its-cult-puffer-jacket-into-a-giant-new-york-installation/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Canadian fashion retailer Aritzia has turned one of its best-known products, the Super Puff winter jacket, into a street-scale installation on New York’s Lower East Side. The XL jacket has taken over 159 Ludlow Street to promote a…",
-      "fullSummary": "Canadian fashion retailer Aritzia has turned one of its best-known products, the Super Puff winter jacket, into a street-scale installation on New York’s Lower East Side. The XL jacket has taken over 159 Ludlow Street to promote a technical upgrade to the brand’s signature down coat. Open through October 1, the experiential marketing stunt celebrates […]",
-      "tags": [
-        "COOH",
-        "Fashion",
-        "Retail"
-      ],
-      "rawTags": [
-        "COOH",
-        "Fashion"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/09/super-puff-new-york.mp4",
-      "author": "Staff",
-      "category": "COOH",
-      "publishedAt": "2026-09-30T07:51:58Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "45a52611",
-      "title": "Kiválik az IAB a Magyar Reklámszövetségből",
-      "url": "https://kreativ.hu/cikk/kivalik-az-iab-a-magyar-reklamszovetsegbol",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A Magyar Reklámszövetség (MRSZ) tájékoztatása szerint a digitális hirdetési piacot képviselő IAB Hungary tagsága úgy döntött, hogy a szervezet a jövőben önálló, az MRSZ-től jogilag elkülönült szakmai…",
-      "fullSummary": "A Magyar Reklámszövetség (MRSZ) tájékoztatása szerint a digitális hirdetési piacot képviselő IAB Hungary tagsága úgy döntött, hogy a szervezet a jövőben önálló, az MRSZ-től jogilag elkülönült szakmai…",
-      "tags": [
-        "Advertising",
-        "Media",
-        "Interaktiv",
-        "Digitalis",
-        "Mrsz",
-        "Iab"
-      ],
-      "rawTags": [
-        "reklam",
-        "media",
-        "interaktiv",
-        "digitalis",
-        "mrsz",
-        "iab"
-      ],
-      "image": "https://kreativ.hu/img-cache/c/h/a/t/g/chatgpt-image-2026-szept-29-22-54-04-png-20260929-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-09-30T07:09:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "9ab50463",
-      "title": "Nívós külföldi verseny zsűrielnöke lesz Csirke Dániel",
-      "url": "https://kreativ.hu/cikk/nivos-kulfoldi-verseny-zsurielnoke-lesz-csirke-daniel",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Csirke Dánielt kérték fel a legnagyobb romániai digitális verseny, az Internetics zsűrielnöki posztjára. A Mediator kreatívigazgatója már számos nemzetközi reklámversenyen vett részt zsűritagként, a…",
-      "fullSummary": "Csirke Dánielt kérték fel a legnagyobb romániai digitális verseny, az Internetics zsűrielnöki posztjára. A Mediator kreatívigazgatója már számos nemzetközi reklámversenyen vett részt zsűritagként, a romániai versenyen ez az első szakmai fellépése.",
-      "tags": [
-        "Advertising",
-        "Verseny",
-        "Agencies",
-        "Mediator",
-        "Csirke Daniel",
-        "Media"
-      ],
-      "rawTags": [
-        "reklam",
-        "verseny",
-        "ugynokseg",
-        "mediator",
-        "csirke-daniel"
-      ],
-      "image": "https://kreativ.hu/img-cache/i/n/t/x/2/intx26-site3-20260929-549-75-733-90-zc.webp",
-      "author": "Sz. Sz.",
-      "category": "",
-      "publishedAt": "2026-09-30T06:55:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-01T03:25:09Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "7a8761f0",
-      "title": "Ma van az élelmiszer-pazarlás elleni világnap: hogy kommunikáltak erről hazai márkák?",
-      "url": "https://kreativ.hu/cikk/elelmiszerpazarlas-elleni-vilagnap-markakommunikacio-nebih-munch-aldi-tesco-auchan-wolt-elelmiszerbank",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az Aldi, az Auchan és a Tesco a Nébih útmutatóját juttatja el az online vásárlókhoz, a Munch a világnaphoz időzítve nyitott boltot Szegeden. A Lidl az Élelmiszerbankkal közös menzai ételmentő…",
-      "fullSummary": "Az Aldi, az Auchan és a Tesco a Nébih útmutatóját juttatja el az online vásárlókhoz, a Munch a világnaphoz időzítve nyitott boltot Szegeden. A Lidl az Élelmiszerbankkal közös menzai ételmentő…",
-      "tags": [
-        "Vilagnap",
-        "Elelmiszerbank Egyesulet",
-        "Nebih",
-        "Elelmiszermentes",
-        "Advertising",
-        "Branding"
-      ],
-      "rawTags": [
-        "vilagnap",
-        "elelmiszerbank-egyesulet",
-        "nebih",
-        "elelmiszermentes",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/c/h/a/t/g/chatgpt-kep-2026-szept-29-16-45-47-png-0-20260929-690-920-90-zc.webp",
-      "author": "L. B.",
-      "category": "",
-      "publishedAt": "2026-09-29T14:29:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-09-30T03:24:53Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "36e20a01",
-      "title": "Golden Drum: öt magyar nevezés a shortlisten!",
-      "url": "https://kreativ.hu/cikk/golden-drum-2026-shortlist-transparency-international-zewa-publicis-groupe-hungary",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Két, magyarországi ügynökség által készített kampány jutott a Golden Drum idei döntőjébe: a Publicis Groupe Hungary Korrupt tér című munkája négy, a The Spill című Zewa-kampány egy kategóriában…",
-      "fullSummary": "Két, magyarországi ügynökség által készített kampány jutott a Golden Drum idei döntőjébe: a Publicis Groupe Hungary Korrupt tér című munkája négy, a The Spill című Zewa-kampány egy kategóriában…",
-      "tags": [
-        "Golden Drum",
-        "Awards",
-        "Transparency International",
-        "Zewa",
-        "Publicis Groupe Hungary",
-        "Advertising"
-      ],
-      "rawTags": [
-        "golden-drum",
-        "shortlist",
-        "transparency-international",
-        "zewa",
-        "publicis-groupe-hungary",
-        "reklam",
-        "verseny"
-      ],
-      "image": "https://kreativ.hu/img-cache/c/h/a/t/g/chatgpt-kep-2026-szept-29-14-53-06-png-20260929-549-75-733-90-zc.webp",
-      "author": "L. B.",
-      "category": "",
-      "publishedAt": "2026-09-29T12:32:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-09-30T03:24:53Z",
       "enrichAttempts": 1
     }
   ]
