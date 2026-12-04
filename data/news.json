@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:01:22Z",
+  "generatedAt": "2026-12-04T04:07:42Z",
   "itemCount": 400,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "site": "https://www.thedrum.com/",
       "accent": "#00d1b2",
       "status": "error",
-      "error": "failed to fetch https://www.thedrum.com/: HTTP Error 403: Forbidden",
+      "error": "no JSON-LD itemListElement found on The Drum front page",
       "count": 0
     },
     {
@@ -18,7 +18,7 @@
       "accent": "#e8453c",
       "status": "ok",
       "error": null,
-      "count": 25
+      "count": 22
     },
     {
       "id": "creativereview",
@@ -49,6 +49,188 @@
     }
   ],
   "items": [
+    {
+      "id": "2ea47c12",
+      "title": "A Receptneked.hu csatlakozott az Adaptive Mediához",
+      "url": "https://kreativ.hu/cikk/a-receptneked-hu-csatlakozott-az-adaptive-mediahoz",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Január 1-jétől a Receptneked.hu az Adaptive Media portfólióját erősíti. A havonta átlagosan több, mint 600 ezer egyedi látogatót elérő recept- és gasztronómiai oldal csatlakozásával a sales house…",
+      "fullSummary": "Január 1-jétől a Receptneked.hu az Adaptive Media portfólióját erősíti. A havonta átlagosan több, mint 600 ezer egyedi látogatót elérő recept- és gasztronómiai oldal csatlakozásával a sales house tovább bővíti tematikus kínálatát.",
+      "tags": [
+        "Adaptive Media",
+        "Receptneked",
+        "Advertising",
+        "Media"
+      ],
+      "rawTags": [
+        "adaptive-media",
+        "receptneked",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/8/6/0/3/6/860369530-29702574692678050-1166534895274811596-n-jfif-20261203-511-38325-90-zc.webp",
+      "author": "F. V.",
+      "category": "",
+      "publishedAt": "2026-12-03T14:46:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-04T04:07:42Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "b9beb6e6",
+      "title": "Drawings By Thomas Cian",
+      "url": "https://theinspiration.com/2026/12/drawings-by-thomas-cian/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "Thomas Cian is a Milan-born artist and illustrator whose drawings move between precise portraiture and bold, almost abstract black forms. A graduate of the Brera Academy of Fine Arts, he has made drawing the constant thread of his life –…",
+      "fullSummary": "Thomas Cian is a Milan-born artist and illustrator whose drawings move between precise portraiture and bold, almost abstract black forms. A graduate of the Brera Academy of Fine Arts, he has made drawing the constant thread of his life – and it shows in every line. Alongside his studio-based personal work, Cian creates illustrations for… The post Drawings By Thomas Cian appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Art",
+        "Drawing",
+        "Illustration",
+        "Portraits"
+      ],
+      "rawTags": [
+        "Art",
+        "Drawing",
+        "Illustration",
+        "Portraits"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/thomas-cian-animaux-realisme-11.jpeg-20261203153036-wjwx-750x536.webp",
+      "author": "Daniel Ingvartsen",
+      "category": "Art",
+      "publishedAt": "2026-12-03T14:39:42Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-04T04:07:42Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "51c6ba64",
+      "title": "Összeállt a 2026-os Pixel Perfect Awards shortlistje, ők kerültek a legjobbak közé",
+      "url": "https://kreativ.hu/cikk/pixel-perfect-awards-2026-shortlist",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Idén 57 pályázat jutott a Pixel Perfect Awards döntőjébe.",
+      "fullSummary": "Idén 57 pályázat jutott a Pixel Perfect Awards döntőjébe.",
+      "tags": [
+        "Awards",
+        "Pixel Perfect Awards",
+        "2026",
+        "Verseny"
+      ],
+      "rawTags": [
+        "shortlist",
+        "pixel-perfect-awards",
+        "2026",
+        "verseny"
+      ],
+      "image": "https://kreativ.hu/img-cache/p/p/a/2/0/ppa2026-online-nevezes1-okt19-edm-header-640x3600-20261203-640-480-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-03T13:01:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-04T04:07:42Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "758f88d1",
+      "title": "A Sony a fotósoknak is lehetővé teszi képeik eredetének igazolását",
+      "url": "https://kreativ.hu/cikk/a-sony-a-fotosoknak-is-lehetove-teszi-kepeik-eredetenek-igazolasat",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Camera Verify segítségével a professzionális és egyéni fotósok is megoszthatják a felvételeik hitelességét igazoló jelentéseket.",
+      "fullSummary": "A Camera Verify segítségével a professzionális és egyéni fotósok is megoszthatják a felvételeik hitelességét igazoló jelentéseket.",
+      "tags": [
+        "Sony",
+        "Photography",
+        "Fotozas",
+        "Eredet",
+        "AI",
+        "Advertising"
+      ],
+      "rawTags": [
+        "sony",
+        "foto",
+        "fotozas",
+        "eredet",
+        "ai",
+        "reklam",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/c/a/m/e/r/camera-verify-20261202-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-03T10:39:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-04T04:07:42Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "5a0107d2",
+      "title": "Fotókon a Lollipop 2026 díjátadója",
+      "url": "https://kreativ.hu/cikk/fotokon-a-lollipop-2026-dijatadoja",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A legjobb BTL-megoldásokat díjazó reklámversenyünkön a fődíjak és a különdíj mellett 8 aranyat, 9 ezüstöt és 12 bronzot oszthattunk ki idén a shortlistre került pályázatok közül. Képgaléria…",
+      "fullSummary": "A legjobb BTL-megoldásokat díjazó reklámversenyünkön a fődíjak és a különdíj mellett 8 aranyat, 9 ezüstöt és 12 bronzot oszthattunk ki idén a shortlistre került pályázatok közül. Képgaléria következik!",
+      "tags": [
+        "Dijatado",
+        "Lollipop",
+        "Kepgaleria",
+        "2026",
+        "Verseny",
+        "Advertising"
+      ],
+      "rawTags": [
+        "kreativ",
+        "dijatado",
+        "lollipop",
+        "kepgaleria",
+        "2026",
+        "verseny"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/8/a/5/9/a8a59180-20261203-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-04T04:07:42Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "1e70e2b7",
+      "title": "Tízen indulnak az MTI vezérigazgatói posztjáért",
+      "url": "https://kreativ.hu/cikk/mti-palyazat-vezerigazgato",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Tízen jelentkeztek a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázatra kedd éjfélig, a határidő lejártáig – közölte a nemzeti hírügynökség tulajdonosi jogait gyakorló…",
+      "fullSummary": "Tízen jelentkeztek a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázatra kedd éjfélig, a határidő lejártáig – közölte a nemzeti hírügynökség tulajdonosi jogait gyakorló Független Közmédia Testület (FKT) a honlapján.",
+      "tags": [
+        "Awards",
+        "Mti",
+        "Vezerigazgato",
+        "Media"
+      ],
+      "rawTags": [
+        "palyazat",
+        "mti",
+        "vezerigazgato",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/8/9/0/7/1/890719276-122153881683058530-6154788544927551770-n-jfif-20261203-609-812-90-zc.webp",
+      "author": "F. V.",
+      "category": "",
+      "publishedAt": "2026-12-03T08:47:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-04T04:07:42Z",
+      "enrichAttempts": 1
+    },
     {
       "id": "9a0133ae",
       "title": "Ők lettek a Lollipop 2026 nyertesei",
@@ -88,8 +270,8 @@
       "source": "famouscampaigns",
       "sourceName": "Famous Campaigns",
       "accent": "#7c5cff",
-      "summary": "Every December since 2016, a few hundred million people have done Spotify’s advertising for it. They open the app, find out how many hours they gave to one artist, and post the evidence before lunch. Nobody gets paid and almost nobody…",
-      "fullSummary": "Every December since 2016, a few hundred million people have done Spotify’s advertising for it. They open the app, find out how many hours they gave to one artist, and post the evidence before lunch. Nobody gets paid and almost nobody complains. If a client asks me for the gold standard in marketing over the […]",
+      "summary": "When I was a teen, the battle for Christmas No.1 was the music moment everyone talked about. Now it’s Wrapped. Every December since 2016, a few hundred million people have done Spotify’s advertising for it. They open the app, find out how…",
+      "fullSummary": "When I was a teen, the battle for Christmas No.1 was the music moment everyone talked about. Now it’s Wrapped. Every December since 2016, a few hundred million people have done Spotify’s advertising for it. They open the app, find out how many hours they gave to one artist, and post the evidence before lunch. […]",
       "tags": [
         "Advertising",
         "Entertainment",
@@ -131,7 +313,7 @@
         "feat-1",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/v/e/r/a/-/vera-feat-tomi-thumbnail0-20261202-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/v/e/r/a/-/vera-feat-tomi-thumbnail0-20261202-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-02T15:06:00Z",
@@ -160,7 +342,7 @@
         "polyak-gabor",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-2040314636-2-jpeg-20261202-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-2040314636-2-jpeg-20261202-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-02T14:20:00Z",
@@ -178,10 +360,18 @@
       "summary": "Pantone has picked Aqua Splash as its Color of the Year for 2027 — a fresh blue-green shade inspired by the fluidity of water and the balance between nature, technology and wellbeing. More than just a colour forecast, the annual…",
       "fullSummary": "Pantone has picked Aqua Splash as its Color of the Year for 2027 — a fresh blue-green shade inspired by the fluidity of water and the balance between nature, technology and wellbeing. More than just a colour forecast, the annual announcement turns a single hue into a global creative platform, influencing everything from fashion and… The post Pantone — Color of the Year 2027 appeared first on THEINSPIRATION.COM .",
       "tags": [
-        "Design"
+        "Design",
+        "Creative Ideas",
+        "Design Inspiration",
+        "Product Design",
+        "Tech"
       ],
       "rawTags": [
-        "Design"
+        "Design",
+        "Creative Ideas",
+        "Design Inspiration",
+        "Product Design",
+        "Tech"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/usWn5P6TCsaaaVdwD9z7ak-20261202121134-6dwc-750x536.webp",
       "author": "René Kammersgaard",
@@ -199,7 +389,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Magyarországi Rendezvényszervezők és -szolgáltatók Szövetsége (MaReSz) új főtitkárt keres, aki az operatív feladatok irányítása mellett az elnökséggel, a tagozatokkal és a tagsággal együttműködve…",
-      "fullSummary": "A Magyarországi Rendezvényszervezők és -szolgáltatók Szövetsége (MaReSz) új főtitkárt keres, aki az operatív feladatok irányítása mellett az elnökséggel, a tagozatokkal és a tagsággal együttműködve erősíti tovább a szervezet szakmai és érdekképviseleti munkáját. A pozíció betöltését 2027. január 15-re tervezik.",
+      "fullSummary": "A Magyarországi Rendezvényszervezők és -szolgáltatók Szövetsége (MaReSz) új főtitkárt keres, aki az operatív feladatok irányítása mellett az elnökséggel, a tagozatokkal és a tagsággal együttműködve…",
       "tags": [
         "Maresz",
         "Fotitkar",
@@ -212,7 +402,7 @@
         "reklam",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/m/a/r/e/s/maresz1-jfif-20261202-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/m/a/r/e/s/maresz1-jfif-20261202-609-812-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-02T10:54:00Z",
@@ -241,7 +431,7 @@
         "publicis",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/e/u/r/o/b/eurobest-logo-jfif-20261202-200-150-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/e/u/r/o/b/eurobest-logo-jfif-20261202-1125-150-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-02T10:39:00Z",
@@ -270,7 +460,7 @@
         "reklam",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/e/g/-/p/n/eg-png-20261202-800-600-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/e/g/-/p/n/eg-png-20261202-4515-602-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-02T10:14:00Z",
@@ -286,7 +476,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Közel ötven filmmel 2027. január 23. és 31. között jön a 13. Budapest Nemzetközi Dokumentumfilm Fesztivál (BIDF). A filmeket Budapesten és 15 vidéki városban, összesen 250 vetítésen láthatja a…",
-      "fullSummary": "Közel ötven filmmel 2027. január 23. és 31. között jön a 13. Budapest Nemzetközi Dokumentumfilm Fesztivál (BIDF). A filmeket Budapesten és 15 vidéki városban, összesen 250 vetítésen láthatja a közönség. A fesztivál idei szolgenje: „A közös élmény összeköt.”",
+      "fullSummary": "Közel ötven filmmel 2027. január 23. és 31. között jön a 13. Budapest Nemzetközi Dokumentumfilm Fesztivál (BIDF). A filmeket Budapesten és 15 vidéki városban, összesen 250 vetítésen láthatja a…",
       "tags": [
         "Film & TV",
         "Bidf",
@@ -299,7 +489,7 @@
         "dokumentumfilm-fesztival",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/b/i/d/f/2/bidf2027-20261202-54975-733-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/b/i/d/f/2/bidf2027-20261202-920-690-90-zc.webp",
       "author": "S. D.",
       "category": "",
       "publishedAt": "2026-12-02T09:31:00Z",
@@ -332,7 +522,7 @@
         "languages",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/s/l/o/p/a/slopaganda0-20261201-41325-551-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/s/l/o/p/a/slopaganda0-20261201-733-54975-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-01T15:03:00Z",
@@ -574,12 +764,18 @@
       "fullSummary": "McDonald's Home Alone is the brand's global holiday campaign, created by Wieden+Kennedy Toronto together with 20th Century Studios. 36 years after Home Alone premiered in 1990, Macaulay Culkin steps back into the role of Kevin McCallister – only this time he finds himself alone in a snowed-in McDonald's after closing time instead of in the… The post McDonald’s — Home Alone appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
-        "Branding",
-        "Campaigns",
-        "Food & Drink"
+        "Architecture",
+        "Food & Drink",
+        "McDonald's",
+        "Video",
+        "Branding"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Architecture",
+        "Food & Drink",
+        "McDonald's",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/McDonaldsHomeAlone-20261130210127-uvps-750x536.webp",
       "author": "René Kammersgaard",
@@ -603,12 +799,19 @@
         "Design",
         "Movies",
         "AI",
+        "Drawing",
         "Film & TV"
       ],
       "rawTags": [
         "Art",
         "Design",
-        "Movies"
+        "Movies",
+        "AI",
+        "Drawing",
+        "Film",
+        "Light Art",
+        "Poster",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/artificial-poster2-20261130204717-9gqo-750x536.webp",
       "author": "René Kammersgaard",
@@ -1454,10 +1657,16 @@
       "summary": "Since 2017, IKEA Denmark has charted its own course for Black Friday. So how do we keep the tradition alive and still surprise people? This year, we took Black Friday quite literally. Introducing BLACK DEALS: black products on black…",
       "fullSummary": "Since 2017, IKEA Denmark has charted its own course for Black Friday. So how do we keep the tradition alive and still surprise people? This year, we took Black Friday quite literally. Introducing BLACK DEALS: black products on black backgrounds, presented in the familiar language of special offers, but at their usual low prices. A… The post IKEA — Black Deals By Marketsquare appeared first on THEINSPIRATION.COM .",
       "tags": [
-        "Advertising"
+        "Advertising",
+        "Campaigns",
+        "IKEA",
+        "Print"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Campaign",
+        "IKEA",
+        "Print"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/IKEA_BLACK-DEALS_OOH_2_Marketsqaure-20261125122316-saqx-750x536.webp",
       "author": "Daniel Ingvartsen",
@@ -2045,10 +2254,17 @@
       "fullSummary": "The Ordinary is turning Black Friday into a day of giving rather than shopping. For the seventh consecutive year, the skincare brand is closing its stores and website on the biggest shopping day of the year. But this time, it's taking the idea a step further by transforming selected stores in New York and Toronto… The post The Ordinary — The Ordinary Blood Drive appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
+        "Beauty",
+        "Campaigns",
+        "Health",
         "Branding"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Beauty",
+        "Campaign",
+        "Charity",
+        "Health"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/D61203-ORD-BVM-O-1-scaled-20261123093312-gjtv-750x536.webp",
       "author": "René Kammersgaard",
@@ -2068,10 +2284,16 @@
       "summary": "KitKat found a clever way to bring its iconic “Have a Break, Have a KitKat” message into the world of software developers. The idea starts with a simple visual observation: the two lines of an equals sign (=) look just like two KitKat…",
       "fullSummary": "KitKat found a clever way to bring its iconic “Have a Break, Have a KitKat” message into the world of software developers. The idea starts with a simple visual observation: the two lines of an equals sign (=) look just like two KitKat fingers. Working with AI coding assistants like Claude and Codex, Kit=Code tracks… The post KitKat — Kit=Code appeared first on THEINSPIRATION.COM .",
       "tags": [
-        "Advertising"
+        "Advertising",
+        "AI",
+        "Tech",
+        "Video"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "AI",
+        "Tech",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/01-KitCode-20261123092736-t1mi-750x536.webp",
       "author": "René Kammersgaard",
@@ -2373,11 +2595,20 @@
       "fullSummary": "Artist Rudy Willingham turned 245 Dune movie posters into a giant drive-by stop-motion animation, set to music from the Dune: Part Three soundtrack. The post Dune Posters Animation By Rudy Willingham appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Art",
+        "Animation",
+        "Craft",
         "Film & TV",
-        "Music"
+        "Photography",
+        "Poster"
       ],
       "rawTags": [
-        "Art"
+        "Art",
+        "Animation",
+        "Craft",
+        "Film",
+        "Photography",
+        "Poster",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/rudy-willingham-dune-posters-animation-20261119133430-aput-750x536.webp",
       "author": "Daniel Ingvartsen",
@@ -3152,10 +3383,15 @@
       "fullSummary": "James Blunt promotes his album Airplane Mode with a signed air-sickness bag – self-deprecating merch that turns the joke about his music into a collectible. The post James Blunt — Airplane Mode: The Signed Sick Bag appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
+        "Campaigns",
+        "Humor",
         "Music"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Campaign",
+        "Humor",
+        "Music"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/james-b-20261117110715-wfvd-750x536.webp",
       "author": "René Kammersgaard",
@@ -3298,10 +3534,16 @@
       "fullSummary": "Lebara introduces a chilled-out stop-motion capybara as its new brand mascot in It's All Good – great network, great service, great price, zero stress. The post Lebara — It’s All Good appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
+        "Animation",
+        "Campaigns",
+        "Video",
         "Branding"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Animation",
+        "Campaign",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/lebara-chilled-out-capybara.V9xKMBCV-20261116154654-0utm-750x536.webp",
       "author": "René Kammersgaard",
@@ -3508,11 +3750,18 @@
       "fullSummary": "The North Face takes its iconic puffer jacket outdoors in a creative out-of-home campaign. See the billboard execution and campaign images. The post The North Face — Puffer Jacket OOH appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
-        "Campaigns",
-        "OOH"
+        "CGI & 3d",
+        "Fashion",
+        "OOH",
+        "Photography",
+        "Campaigns"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "CGI & 3D",
+        "Fashion",
+        "OOH",
+        "Photography"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/the-north-face-nuptse-experiential-ooh-nyc-3-20261113125553-iaam-750x536.webp",
       "author": "Daniel Ingvartsen",
@@ -3533,10 +3782,16 @@
       "fullSummary": "Disney's Christmas ad The Invisible Horse follows Jack, a boy outgrowing his imagination – until an invisible horse brings the magic back. Watch the film. The post Disney — The Invisible Horse appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
+        "Campaigns",
+        "Christmas",
+        "Video",
         "Film & TV"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Campaign",
+        "Christmas",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/compose-20261113123137-ckyr-750x536.webp",
       "author": "René Kammersgaard",
@@ -3619,10 +3874,21 @@
       "summary": "LEGO's Christmas ad follows one brick through a magical holiday workshop to Daft Punk's One More Time – and the finished gift is hard to let go of. The post LEGO — The LEGO Holiday Workshop appeared first on THEINSPIRATION.COM .",
       "fullSummary": "LEGO's Christmas ad follows one brick through a magical holiday workshop to Daft Punk's One More Time – and the finished gift is hard to let go of. The post LEGO — The LEGO Holiday Workshop appeared first on THEINSPIRATION.COM .",
       "tags": [
-        "Advertising"
+        "Advertising",
+        "Animation",
+        "Architecture",
+        "Christmas",
+        "Humor",
+        "LEGO"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Animation",
+        "Architecture",
+        "Christmas",
+        "Humor",
+        "LEGO",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/lego-christmas-ad-daft-punk-2026-20261112191250-xxtg-750x536.webp",
       "author": "René Kammersgaard",
@@ -3643,10 +3909,16 @@
       "fullSummary": "Apple's holiday film The Dreamer: a boy stops drawing in public until his parents give him a MacBook Neo. With original artwork by Hebru Brantley. The post Apple — The Dreamer appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
+        "Apple",
+        "Campaigns",
+        "Video",
         "Film & TV"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Apple",
+        "Campaign",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/Apple-holiday-ad-UWP-PRW-20261112190536-ucsy-750x536.webp",
       "author": "René Kammersgaard",
@@ -3668,12 +3940,18 @@
       "tags": [
         "Advertising",
         "Art",
-        "Goodvertising"
+        "Goodvertising",
+        "Campaigns",
+        "Greenpeace",
+        "Ocean"
       ],
       "rawTags": [
         "Advertising",
         "Art",
-        "Goodvertising"
+        "Goodvertising",
+        "Campaign",
+        "Greenpeace",
+        "Ocean"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/greenpeace-attenboulder-20261112183817-ykyd-750x536.webp",
       "author": "René Kammersgaard",
@@ -3949,10 +4227,16 @@
       "fullSummary": "Netflix's Find the Thing You Never Knew You Needed: three films with an axolotl, an astronaut and a vampire celebrating the joy of unexpected discovery. The post Netflix — Find the Thing You Never Knew You Needed appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
-        "Film & TV"
+        "Film & TV",
+        "Space",
+        "Video"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Film",
+        "Netflix",
+        "Space",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/maxresdefault-20261112093159-zoyu-750x536.webp",
       "author": "René Kammersgaard",
@@ -5009,10 +5293,16 @@
       "summary": "Heidi Klum's Halloween costume – photos of the latest jaw-dropping transformation from the queen of Halloween. The post Heidi Klum Halloween Costume appeared first on THEINSPIRATION.COM .",
       "fullSummary": "Heidi Klum's Halloween costume – photos of the latest jaw-dropping transformation from the queen of Halloween. The post Heidi Klum Halloween Costume appeared first on THEINSPIRATION.COM .",
       "tags": [
-        "Design"
+        "Design",
+        "Halloween",
+        "Social Media",
+        "Tattoo"
       ],
       "rawTags": [
-        "Design"
+        "Design",
+        "Halloween",
+        "Social Media",
+        "Tattoo"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/heidi-klum-halloween-2026-main-5.jpg-20261106095416-ebp8-750x536.webp",
       "author": "Daniel Ingvartsen",
@@ -5033,11 +5323,20 @@
       "fullSummary": "John Lewis Christmas Advert 2026 – watch the British retailer's new festive ad, one of the most anticipated Christmas campaigns of the year. The post John Lewis Christmas Advert 2026 appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
-        "Campaigns",
-        "Retail"
+        "Animals",
+        "Christmas",
+        "Humor",
+        "Kids",
+        "Music"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Animals",
+        "Christmas",
+        "Humor",
+        "Kids",
+        "Music",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/2SR7VIP2UITFJTHXZ7AIFVZTNI-20261106095141-mepk-750x536.avif",
       "author": "Daniel Ingvartsen",
@@ -5058,10 +5357,19 @@
       "fullSummary": "Barbour and Aardman team up for another festive film with Wallace & Gromit. In Warm Wishes, Wallace gives Gromit a Barbour wax dog coat so the two can head out for a Christmas Day walk – but of course Wallace has invented something to make the outing easier. The Walk-o-matic is his favourite armchair mounted… The post Barbour x Wallace & Gromit — Barbour Christmas Film 2026 appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
-        "Film & TV"
+        "Animals",
+        "Animation",
+        "Christmas",
+        "Humor",
+        "Video"
       ],
       "rawTags": [
-        "Advertising"
+        "Advertising",
+        "Animals",
+        "Animation",
+        "Christmas",
+        "Humor",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/imadfxfgddfgges.webp",
       "author": "Daniel Ingvartsen",
@@ -5995,12 +6303,17 @@
         "Advertising",
         "Art",
         "Movies",
-        "Film & TV"
+        "Film & TV",
+        "Health",
+        "Video"
       ],
       "rawTags": [
         "Advertising",
         "Art",
-        "Movies"
+        "Movies",
+        "Film",
+        "Health",
+        "Video"
       ],
       "image": "https://theinspiration.com/wp-content/uploads/cq9o6q8d6wyh1-750x536.webp",
       "author": "René Kammersgaard",
@@ -11609,191 +11922,6 @@
       "publishedAt": "2026-10-05T08:03:00Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "77a6c2a0",
-      "title": "Merre tovább, közmédia? 125 szakmai javaslat érkezett",
-      "url": "https://kreativ.hu/cikk/merre-tovabb-kozmedia-125-szakmai-javaslat-erkezett",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A szakmai egyeztetés 500 oldalnyi beadvány után zárult, a javaslatokat az új vezetés is felhasználhatja.",
-      "fullSummary": "A szakmai egyeztetés 500 oldalnyi beadvány után zárult, a javaslatokat az új vezetés is felhasználhatja.",
-      "tags": [
-        "Kozmedia",
-        "Szakmai",
-        "Parbeszed",
-        "Fuggetlen Kozmedia Testulet",
-        "Media"
-      ],
-      "rawTags": [
-        "kozmedia",
-        "szakmai",
-        "parbeszed",
-        "fuggetlen-kozmedia-testulet",
-        "magyar-radio-es-televizio-nonprofit-zrt",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/a/j/e/e/t/ajeet-mestry-ubhpoihnazm-unsplash-0-20261002-690-920-90-zc.webp",
-      "author": "T. R.",
-      "category": "",
-      "publishedAt": "2026-10-02T14:40:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-03T03:28:21Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "d0a22e6e",
-      "title": "Data & AI igazgatót nevezett ki a Yettel",
-      "url": "https://kreativ.hu/cikk/data-ai-igazgatot-nevezett-ki-a-yettel",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Október 1-től Saranyik Csaba tölti be a Yettel Magyarország Data & AI igazgatói pozícióját.",
-      "fullSummary": "Október 1-től Saranyik Csaba tölti be a Yettel Magyarország Data & AI igazgatói pozícióját.",
-      "tags": [
-        "Mobil",
-        "Data",
-        "AI",
-        "Tech",
-        "Yettel",
-        "Media"
-      ],
-      "rawTags": [
-        "mobil",
-        "data",
-        "ai",
-        "tech",
-        "yettel",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/s/a/r/a/n/saranyik-csaba-yettel-jpeg-20261002-920-690-90-zc.webp",
-      "author": "Sz. Sz.",
-      "category": "",
-      "publishedAt": "2026-10-02T12:21:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-03T03:28:21Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "29d03e19",
-      "title": "Kell-e magyar nyelvre magyar modell?",
-      "url": "https://kreativ.hu/cikk/hungpt-magyar-nagy-nyelvi-modell-llm",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Kell-e HunGPT? – Avagy szükség van-e kifejezetten magyar nyelvű nagy nyelvi modellekre? A válasz nem olyan egyértelmű, mint elsőre gondolnánk. Bár a legismertebb nyelvi modellek már kiválóan kezelik…",
-      "fullSummary": "Kell-e HunGPT? – Avagy szükség van-e kifejezetten magyar nyelvű nagy nyelvi modellekre? A válasz nem olyan egyértelmű, mint elsőre gondolnánk. Bár a legismertebb nyelvi modellek már kiválóan kezelik…",
-      "tags": [
-        "Magyar",
-        "AI",
-        "Hungpt",
-        "Nagy Nyelvi Modell",
-        "Media"
-      ],
-      "rawTags": [
-        "magyar",
-        "llm",
-        "hungpt",
-        "nagy-nyelvi-modell",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/n/y/e/l/v/nyelv-chatgpt-image-2026-szept-30-08-18-41-v2-png-20260930-920-690-90-zc.webp",
-      "author": "Szakács Benedek",
-      "category": "",
-      "publishedAt": "2026-10-02T12:00:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-03T03:28:21Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "120c0a2a",
-      "title": "Csoportos létszámleépítés jöhet a közmédiánál",
-      "url": "https://kreativ.hu/cikk/csoportos-letszamleepites-johet-a-kozmedianal",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Több hírportál – Telex, 24.hu – is arról értesült, hogy a közmédia átmeneti vezetősége csoportos létszámleépítést jelentett be a dolgozóknak, a Duna Médiaszolgáltató már értesítette a szakszervezetet…",
-      "fullSummary": "Több hírportál – Telex, 24.hu – is arról értesült, hogy a közmédia átmeneti vezetősége csoportos létszámleépítést jelentett be a dolgozóknak, a Duna Médiaszolgáltató már értesítette a szakszervezetet…",
-      "tags": [
-        "Leepites",
-        "Media",
-        "Kozmedia",
-        "Mtva"
-      ],
-      "rawTags": [
-        "leepites",
-        "media",
-        "kozmedia",
-        "mtva"
-      ],
-      "image": "https://kreativ.hu/img-cache/k/o/s/z/t/koszticsak-szilard-mti-mtva-jpeg-20260728-1620-0-90-cr-webp-20261002-920-690-90-zc.webp",
-      "author": "Sz. Sz.",
-      "category": "",
-      "publishedAt": "2026-10-02T11:59:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-03T03:28:21Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "4b586339",
-      "title": "Pachert Balázs is mentor lesz az OTP Junior Piacralépőkben",
-      "url": "https://kreativ.hu/cikk/pachert-balazs-is-mentor-lesz-az-otp-junior-piacralepokben",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az OTP Bank idén októberben folytatja a fiataloknak szóló üzleti reality műsorát. Az OTP Junior Piacralépők második évadában a versenyzők saját vállalkozásukat mutatják be, miközben szakmai mentorok…",
-      "fullSummary": "Az OTP Bank idén októberben folytatja a fiataloknak szóló üzleti reality műsorát. Az OTP Junior Piacralépők második évadában a versenyzők saját vállalkozásukat mutatják be, miközben szakmai mentorok…",
-      "tags": [
-        "Otp",
-        "Viasat",
-        "Balazskicks",
-        "Media"
-      ],
-      "rawTags": [
-        "otp",
-        "viasat",
-        "balazskicks",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/n/e/o/n/z/neonzold-fenyekkel-korulolelt-uzleti-trio-png-20261002-549-75-733-90-zc.webp",
-      "author": "Sz. Sz.",
-      "category": "",
-      "publishedAt": "2026-10-02T09:28:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-03T03:28:21Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "be73f4cd",
-      "title": "Oknyomozó újságírók számára hasznos eszközt hozott ki az Opten",
-      "url": "https://kreativ.hu/cikk/oknyomozo-ujsagirok-szamara-hasznos-eszkozt-hozott-ki-az-opten",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az Opten bemutatta új fejlesztését, az Opten AI-t, amelynek segítségével ígéretük szerint akár több száz céget összekötő kapcsolati hálót is pillanatok alatt lehet elemezni. A szolgáltatás a cég…",
-      "fullSummary": "Az Opten bemutatta új fejlesztését, az Opten AI-t, amelynek segítségével ígéretük szerint akár több száz céget összekötő kapcsolati hálót is pillanatok alatt lehet elemezni. A szolgáltatás a cég…",
-      "tags": [
-        "Uzlet",
-        "Opten",
-        "Ujsagiras",
-        "AI",
-        "Media"
-      ],
-      "rawTags": [
-        "uzlet",
-        "opten",
-        "ujsagiras",
-        "ai",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/h/a/l/f/-/half-vertical-2-v1790670404-png-20261002-549-75-733-90-zc.webp",
-      "author": "Sz. Sz.",
-      "category": "",
-      "publishedAt": "2026-10-02T08:08:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-03T03:28:21Z",
       "enrichAttempts": 1
     }
   ]
