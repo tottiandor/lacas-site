@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:07:42Z",
+  "generatedAt": "2026-12-05T11:47:44Z",
   "itemCount": 400,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "site": "https://www.thedrum.com/",
       "accent": "#00d1b2",
       "status": "error",
-      "error": "no JSON-LD itemListElement found on The Drum front page",
+      "error": "failed to fetch https://www.thedrum.com/: HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -18,7 +18,7 @@
       "accent": "#e8453c",
       "status": "ok",
       "error": null,
-      "count": 22
+      "count": 25
     },
     {
       "id": "creativereview",
@@ -50,6 +50,362 @@
   ],
   "items": [
     {
+      "id": "6ee08c74",
+      "title": "Heinz turns its logo into a beard trim for burger lovers",
+      "url": "https://www.famouscampaigns.com/2026/12/heinz-turns-its-logo-into-a-beard-trim-for-burger-lovers/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Heinz has teamed up with a São Paulo barber to give burger fans a free beard trim designed to keep ketchup off their chins. There’s a catch for anyone taking a seat in the chair. They’ll leave with facial hair shaped like the Heinz label.…",
+      "fullSummary": "Heinz has teamed up with a São Paulo barber to give burger fans a free beard trim designed to keep ketchup off their chins. There’s a catch for anyone taking a seat in the chair. They’ll leave with facial hair shaped like the Heinz label. Created by Africa Creative, the Heinz Trim keeps the moustache […]",
+      "tags": [
+        "Experiential",
+        "Food & Drink",
+        "PR",
+        "Branding",
+        "Design"
+      ],
+      "rawTags": [
+        "Experiential",
+        "Food & Drink",
+        "PR"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/heinz-beard.mp4",
+      "author": "James Herring",
+      "category": "Experiential",
+      "publishedAt": "2026-12-05T10:34:04Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "b05954a9",
+      "title": "A kulturális tárca és a Médiatanács közösen készíti elő a médiatörvény módosítását",
+      "url": "https://kreativ.hu/cikk/a-kulturalis-tarca-es-a-mediatanacs-kozosen-kesziti-elo-a-mediatorveny-modositasat",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Szakmai és társadalmi egyeztetést indít a kulturális tárca és a Médiatanács a médiatörvény tervezett átfogó módosításáról. Erről december 3-án állapodott meg Tarr Zoltán miniszter és a Polyák Gábor…",
+      "fullSummary": "Szakmai és társadalmi egyeztetést indít a kulturális tárca és a Médiatanács a médiatörvény tervezett átfogó módosításáról. Erről december 3-án állapodott meg Tarr Zoltán miniszter és a Polyák Gábor vezette testület az NMHH közleménye szerint. A dezinformáció elleni fellépésről külön kerekasztalt terveznek.",
+      "tags": [
+        "Nmhh",
+        "Mediatorveny",
+        "Media",
+        "Politics"
+      ],
+      "rawTags": [
+        "nmhh",
+        "mediatorveny",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/n/m/h/h/-/nmhh-cover-20261204-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-04T15:09:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "afc303fe",
+      "title": "Kulturális tagozatot alapított a Magyar Marketing Szövetség",
+      "url": "https://kreativ.hu/cikk/kulturalis-tagozatot-alapitott-a-magyar-marketing-szovetseg",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A kulturális intézmények marketingjének fejlesztésére és a vállalati együttműködések erősítésére hozta létre Kulturális Tagozatát a Magyar Marketing Szövetség (MMSZ). A december 2-i alakuló ülésnek a…",
+      "fullSummary": "A kulturális intézmények marketingjének fejlesztésére és a vállalati együttműködések erősítésére hozta létre Kulturális Tagozatát a Magyar Marketing Szövetség (MMSZ). A december 2-i alakuló ülésnek a Néprajzi Múzeum adott otthont. A tagozat alapító elnöke Novák Gabriella, a múzeum marketing-főosztályvezetője.",
+      "tags": [
+        "Mmsz",
+        "Mmsz Kulturalis Tagozat",
+        "Advertising"
+      ],
+      "rawTags": [
+        "mmsz",
+        "mmsz-kulturalis-tagozat",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/2/4/8/a/0/248a0247-20261204-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-04T13:02:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "1ea4d6f4",
+      "title": "Fenntarthatósági filmes fődíjat nyert Marokkóban A Stáb Szuhafőn forgatott filmje",
+      "url": "https://kreativ.hu/cikk/greenworking-global-awardot-nyert-a-stab-szuhafon-forgatott-filmje",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Stáb Szuhafőn forgatott filmje, az Előre a jövőbe. Vissza a természethez. az egyetlen magyar alkotás az idei World Tourism Film Awards díjazottjai között. A GinGin számára készült film a…",
+      "fullSummary": "A Stáb Szuhafőn forgatott filmje, az Előre a jövőbe. Vissza a természethez. az egyetlen magyar alkotás az idei World Tourism Film Awards díjazottjai között. A GinGin számára készült film a GreenWorking Awards összesített elismerését, a Global Awardot kapta meg, amely a fenntarthatósági üzenet és a filmkészítés módjának összhangját díjazza. Idén két produkció nyerte el az elismerést, melyet a marokkói Dakhlában adtak át a tegnap véget ért World…",
+      "tags": [
+        "Film & TV",
+        "Sustainability",
+        "Fodij",
+        "Turisztikai Kommunikacios Verseny",
+        "Advertising",
+        "Popkult"
+      ],
+      "rawTags": [
+        "film",
+        "fenntarthatosag",
+        "fodij",
+        "turisztikai-kommunikacios-verseny",
+        "reklam",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/c/i/f/f/t/cifft-dhakla-1-12-greenworkingforum-919-20261204-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-04T12:42:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "a4fbae6b",
+      "title": "M1 Híradó: négy vizsgált napon 26 jogsértést állapított meg a Médiatanács",
+      "url": "https://kreativ.hu/cikk/m1-hirado-negy-vizsgalt-napon-26-jogsertest-allapitott-meg-a-mediatanacs",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Jogerős bírósági ítéletek nyomán három megismételt eljárásban hozott határozatot december 1-jén a Médiatanács. A testület szerint az M1 Híradója négy vizsgált 2025-ös napon összesen 26 alkalommal…",
+      "fullSummary": "Jogerős bírósági ítéletek nyomán három megismételt eljárásban hozott határozatot december 1-jén a Médiatanács. A testület szerint az M1 Híradója négy vizsgált 2025-ös napon összesen 26 alkalommal sértette meg a politikai hírek és a vélemények elválasztására vonatkozó szabályokat. A jogsértésekről a Duna Médiaszolgáltató jogutódjának kell közleményt közzétennie.",
+      "tags": [
+        "Jogsertes",
+        "Mediatanacs",
+        "Kozmedia",
+        "Hirado",
+        "Media"
+      ],
+      "rawTags": [
+        "jogsertes",
+        "mediatanacs",
+        "kozmedia",
+        "hirado",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-1890211936-jpeg0-20261204-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-04T11:32:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "bbf0eb17",
+      "title": "Alkotmánybírósághoz fordulnak a közterületi reklámcégek az új szabályozás miatt",
+      "url": "https://kreativ.hu/cikk/alkotmanybirosaghoz-fordulnak-a-kozteruleti-reklamcegek-az-uj-szabalyozas-miatt",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Magyar Reklámszövetség közterületi tagozatának érintett vállalatai alkotmánybírósági jogorvoslatot kezdeményeznek a reklámeszközök elhelyezését szigorító előírások miatt. A jogszabályoknak meg nem…",
+      "fullSummary": "A Magyar Reklámszövetség közterületi tagozatának érintett vállalatai alkotmánybírósági jogorvoslatot kezdeményeznek a reklámeszközök elhelyezését szigorító előírások miatt. A jogszabályoknak meg nem felelő eszközöket a tulajdonosoknak legkésőbb december 31-ig, saját költségükön kell eltávolítaniuk.",
+      "tags": [
+        "Mrsz",
+        "Kozteruleti Reklam",
+        "OOH",
+        "Advertising"
+      ],
+      "rawTags": [
+        "mrsz",
+        "kozteruleti-reklam",
+        "ooh",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/u/r/e/s/-/ures-oriasplakat-a-varosszelen-png0-20261204-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-04T10:46:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "f379b12e",
+      "title": "Helsinki Airport invites passengers to drop their emotional baggage",
+      "url": "https://www.famouscampaigns.com/2026/12/helsinki-airport-invites-passengers-to-drop-their-emotional-baggage/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Helsinki Airport has opened an ‘Emotional Baggage Drop’ in arrivals, where passengers can write down whatever’s bothering them and put it through a shredder before heading into the city. There’s even a baggage handler. His name is Lauri,…",
+      "fullSummary": "Helsinki Airport has opened an ‘Emotional Baggage Drop’ in arrivals, where passengers can write down whatever’s bothering them and put it through a shredder before heading into the city. There’s even a baggage handler. His name is Lauri, and his job is to hand travellers an Emotional Baggage Form. An ex you’re still thinking about? […]",
+      "tags": [
+        "Experiential",
+        "PR",
+        "Travel"
+      ],
+      "rawTags": [
+        "Experiential",
+        "PR",
+        "Travel"
+      ],
+      "image": null,
+      "author": "James Herring",
+      "category": "Experiential",
+      "publishedAt": "2026-12-04T09:42:08Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "1ac071ac",
+      "title": "Celebrations ads catch gift-givers raiding the tub",
+      "url": "https://www.famouscampaigns.com/2026/12/celebrations-ads-catch-gift-givers-raiding-the-tub/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Mars has a Christmas campaign for anyone who’s ever bought someone a tub of Celebrations and helped themselves on the way over. In ‘Everyone Has Their Favourite’, the person handing over the chocolates has already had first pick. Created…",
+      "fullSummary": "Mars has a Christmas campaign for anyone who’s ever bought someone a tub of Celebrations and helped themselves on the way over. In ‘Everyone Has Their Favourite’, the person handing over the chocolates has already had first pick. Created by adam&eve\\TBWA and shot by photographer Ale Burset, the four posters each catch a tub changing […]",
+      "tags": [
+        "Advertising",
+        "Food & Drink",
+        "Campaigns"
+      ],
+      "rawTags": [
+        "Advertising",
+        "Food & Drink"
+      ],
+      "image": null,
+      "author": "James Herring",
+      "category": "Advertising",
+      "publishedAt": "2026-12-04T08:57:49Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "47a0ee6f",
+      "title": "Állásajánlat is gazdára talált a METU Sas István Reklámversenyén, ahol 150 hallgató dolgozott a Gyermelyi briefjén",
+      "url": "https://kreativ.hu/cikk/a-metu-sas-istvan-reklamversenyen-150-hallgato-dolgozott-a-gyermelyi-briefjen",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Gyermelyi briefje alapján készült reklámfilmekkel és Instagram Reels-videókkal nevezhettek idén a Budapesti Metropolitan Egyetem (METU) hallgatói. Az egyetem szerint rekordot jelentő 150 hallgató…",
+      "fullSummary": "A Gyermelyi briefje alapján készült reklámfilmekkel és Instagram Reels-videókkal nevezhettek idén a Budapesti Metropolitan Egyetem (METU) hallgatói. Az egyetem szerint rekordot jelentő 150 hallgató indult 32 csapatban, közülük hat csapat jutott a november 27-i döntőbe. A díjak mellett az egyik hallgató egy állásajánlatot is bezsebelt.",
+      "tags": [
+        "Verseny",
+        "Sas Istvan",
+        "Gyermelyi",
+        "Metu",
+        "Advertising",
+        "Social Media"
+      ],
+      "rawTags": [
+        "verseny",
+        "sas-istvan",
+        "gyermelyi",
+        "metu",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/m/e/t/u/-/metu-gyermelyi-reklamverseny0-20261204-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-04T08:46:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "6a9b24c1",
+      "title": "Spotify — Wrapped 2026 Visual Design",
+      "url": "https://theinspiration.com/2026/12/spotify-wrapped-2026-visual-design/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "Spotify Wrapped 2026 has landed, and its visual design is one of the most considered in the campaign's history. For this year's edition, Spotify's in-house team, led by global executive creative director Jeremy Wirth, looked to the globe…",
+      "fullSummary": "Spotify Wrapped 2026 has landed, and its visual design is one of the most considered in the campaign's history. For this year's edition, Spotify's in-house team, led by global executive creative director Jeremy Wirth, looked to the globe itself: the identity borrows the flowing contour lines of topographic maps, turning a year of listening into… The post Spotify — Wrapped 2026 Visual Design appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Design",
+        "Music",
+        "OOH",
+        "Video",
+        "Campaigns"
+      ],
+      "rawTags": [
+        "Design",
+        "Music",
+        "OOH",
+        "Video"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63192-91db9b14.jpg",
+      "author": "Daniel Ingvartsen",
+      "category": "Design",
+      "publishedAt": "2026-12-04T07:52:16Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "dc591c67",
+      "title": "Magyar kampány kapta az Euro Effie új kategóriájának legmagasabb díját",
+      "url": "https://kreativ.hu/cikk/euro-effie-ezust-acg-de-akciokozosseg",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A DE! Akcióközösség A szavazat ára című dokumentumfilmje és a köré épülő kampány ezüstöt kapott a brüsszeli Effie Awards Europe gálán. Az idén először meghirdetett Civic Engagement & Democracy…",
+      "fullSummary": "A DE! Akcióközösség A szavazat ára című dokumentumfilmje és a köré épülő kampány ezüstöt kapott a brüsszeli Effie Awards Europe gálán. Az idén először meghirdetett Civic Engagement & Democracy kategóriában az ezüst volt a legmagasabb odaítélt díj. Az ACG közleménye szerint ez az első ezüst, amelyet magyar kampány nyert a versenyen.",
+      "tags": [
+        "Acg",
+        "Euro Effie",
+        "Ezust Dij",
+        "De Akciokozosseg",
+        "A Szavazat Ara",
+        "Advertising"
+      ],
+      "rawTags": [
+        "acg",
+        "euro-effie",
+        "ezust-dij",
+        "de-akciokozosseg",
+        "a-szavazat-ara",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/e/u/r/o/-/euro-effie-awards-01-20261204-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-04T07:46:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "09a73253",
+      "title": "Apple — Features to make parenting more accessible",
+      "url": "https://theinspiration.com/2026/12/apple-features-to-make-parenting-more-accessible/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "Apple's newest accessibility film puts parents front and centre. Set to IDLES' raw, energetic version of \"The Wheels on the Bus\", the spot follows parents with disabilities through the busy, everyday moments of family life – and shows how…",
+      "fullSummary": "Apple's newest accessibility film puts parents front and centre. Set to IDLES' raw, energetic version of \"The Wheels on the Bus\", the spot follows parents with disabilities through the busy, everyday moments of family life – and shows how Apple accessibility features already built into iPhone and Apple Watch help them keep up with it… The post Apple — Features to make parenting more accessible appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Advertising",
+        "Apple",
+        "Diversity & Inclusion",
+        "Video",
+        "Film & TV",
+        "Diversity"
+      ],
+      "rawTags": [
+        "Advertising",
+        "Apple",
+        "Diversity & Inclusion",
+        "Video"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63181-f13008fb.jpg",
+      "author": "Daniel Ingvartsen",
+      "category": "Advertising",
+      "publishedAt": "2026-12-04T07:37:08Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-05T11:47:44Z",
+      "enrichAttempts": 0
+    },
+    {
       "id": "2ea47c12",
       "title": "A Receptneked.hu csatlakozott az Adaptive Mediához",
       "url": "https://kreativ.hu/cikk/a-receptneked-hu-csatlakozott-az-adaptive-mediahoz",
@@ -57,7 +413,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Január 1-jétől a Receptneked.hu az Adaptive Media portfólióját erősíti. A havonta átlagosan több, mint 600 ezer egyedi látogatót elérő recept- és gasztronómiai oldal csatlakozásával a sales house…",
-      "fullSummary": "Január 1-jétől a Receptneked.hu az Adaptive Media portfólióját erősíti. A havonta átlagosan több, mint 600 ezer egyedi látogatót elérő recept- és gasztronómiai oldal csatlakozásával a sales house tovább bővíti tematikus kínálatát.",
+      "fullSummary": "Január 1-jétől a Receptneked.hu az Adaptive Media portfólióját erősíti. A havonta átlagosan több, mint 600 ezer egyedi látogatót elérő recept- és gasztronómiai oldal csatlakozásával a sales house…",
       "tags": [
         "Adaptive Media",
         "Receptneked",
@@ -98,7 +454,7 @@
         "Illustration",
         "Portraits"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/thomas-cian-animaux-realisme-11.jpeg-20261203153036-wjwx-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/58714-1f81a541.jpg",
       "author": "Daniel Ingvartsen",
       "category": "Art",
       "publishedAt": "2026-12-03T14:39:42Z",
@@ -127,7 +483,7 @@
         "2026",
         "verseny"
       ],
-      "image": "https://kreativ.hu/img-cache/p/p/a/2/0/ppa2026-online-nevezes1-okt19-edm-header-640x3600-20261203-640-480-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/p/p/a/2/0/ppa2026-online-nevezes1-okt19-edm-header-640x3600-20261203-36075-481-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-03T13:01:00Z",
@@ -161,7 +517,7 @@
         "reklam",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/c/a/m/e/r/camera-verify-20261202-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/c/a/m/e/r/camera-verify-20261202-54975-733-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-03T10:39:00Z",
@@ -177,7 +533,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A legjobb BTL-megoldásokat díjazó reklámversenyünkön a fődíjak és a különdíj mellett 8 aranyat, 9 ezüstöt és 12 bronzot oszthattunk ki idén a shortlistre került pályázatok közül. Képgaléria…",
-      "fullSummary": "A legjobb BTL-megoldásokat díjazó reklámversenyünkön a fődíjak és a különdíj mellett 8 aranyat, 9 ezüstöt és 12 bronzot oszthattunk ki idén a shortlistre került pályázatok közül. Képgaléria következik!",
+      "fullSummary": "A legjobb BTL-megoldásokat díjazó reklámversenyünkön a fődíjak és a különdíj mellett 8 aranyat, 9 ezüstöt és 12 bronzot oszthattunk ki idén a shortlistre került pályázatok közül. Képgaléria…",
       "tags": [
         "Dijatado",
         "Lollipop",
@@ -194,7 +550,7 @@
         "2026",
         "verseny"
       ],
-      "image": "https://kreativ.hu/img-cache/a/8/a/5/9/a8a59180-20261203-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/8/a/5/9/a8a59180-20261203-690-920-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-03T09:30:00Z",
@@ -210,7 +566,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Tízen jelentkeztek a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázatra kedd éjfélig, a határidő lejártáig – közölte a nemzeti hírügynökség tulajdonosi jogait gyakorló…",
-      "fullSummary": "Tízen jelentkeztek a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázatra kedd éjfélig, a határidő lejártáig – közölte a nemzeti hírügynökség tulajdonosi jogait gyakorló Független Közmédia Testület (FKT) a honlapján.",
+      "fullSummary": "Tízen jelentkeztek a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázatra kedd éjfélig, a határidő lejártáig – közölte a nemzeti hírügynökség tulajdonosi jogait gyakorló…",
       "tags": [
         "Awards",
         "Mti",
@@ -373,7 +729,7 @@
         "Product Design",
         "Tech"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/usWn5P6TCsaaaVdwD9z7ak-20261202121134-6dwc-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/57706-70dd8b96.jpg",
       "author": "René Kammersgaard",
       "category": "Design",
       "publishedAt": "2026-12-02T11:11:58Z",
@@ -402,7 +758,7 @@
         "reklam",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/m/a/r/e/s/maresz1-jfif-20261202-609-812-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/m/a/r/e/s/maresz1-jfif-20261202-920-690-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-02T10:54:00Z",
@@ -431,7 +787,7 @@
         "publicis",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/e/u/r/o/b/eurobest-logo-jfif-20261202-1125-150-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/e/u/r/o/b/eurobest-logo-jfif-20261202-200-150-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-02T10:39:00Z",
@@ -777,7 +1133,7 @@
         "McDonald's",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/McDonaldsHomeAlone-20261130210127-uvps-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/56091-2d573ee4.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-30T20:01:52Z",
@@ -813,7 +1169,7 @@
         "Poster",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/artificial-poster2-20261130204717-9gqo-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/56083-25c4e0ec.jpg",
       "author": "René Kammersgaard",
       "category": "Art",
       "publishedAt": "2026-11-30T19:47:25Z",
@@ -1668,7 +2024,7 @@
         "IKEA",
         "Print"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/IKEA_BLACK-DEALS_OOH_2_Marketsqaure-20261125122316-saqx-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/55320-a5c3d88c.jpg",
       "author": "Daniel Ingvartsen",
       "category": "Advertising",
       "publishedAt": "2026-11-25T11:27:58Z",
@@ -2266,7 +2622,7 @@
         "Charity",
         "Health"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/D61203-ORD-BVM-O-1-scaled-20261123093312-gjtv-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54959-e42e4c0b.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-23T08:35:00Z",
@@ -2295,7 +2651,7 @@
         "Tech",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/01-KitCode-20261123092736-t1mi-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54948-4756ae8b.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-23T08:30:27Z",
@@ -2610,7 +2966,7 @@
         "Poster",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/rudy-willingham-dune-posters-animation-20261119133430-aput-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54874-01d609b4.jpg",
       "author": "Daniel Ingvartsen",
       "category": "Art",
       "publishedAt": "2026-11-19T12:35:06Z",
@@ -3393,7 +3749,7 @@
         "Humor",
         "Music"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/james-b-20261117110715-wfvd-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54831-d2dd4683.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-17T10:08:53Z",
@@ -3545,7 +3901,7 @@
         "Campaign",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/lebara-chilled-out-capybara.V9xKMBCV-20261116154654-0utm-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54824-3508465e.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-16T14:47:04Z",
@@ -3763,7 +4119,7 @@
         "OOH",
         "Photography"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/the-north-face-nuptse-experiential-ooh-nyc-3-20261113125553-iaam-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54821-60f69ce6.jpg",
       "author": "Daniel Ingvartsen",
       "category": "Advertising",
       "publishedAt": "2026-11-13T11:56:47Z",
@@ -3793,7 +4149,7 @@
         "Christmas",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/compose-20261113123137-ckyr-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54817-d6887430.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-13T11:31:48Z",
@@ -3890,7 +4246,7 @@
         "LEGO",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/lego-christmas-ad-daft-punk-2026-20261112191250-xxtg-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54811-1893c206.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-12T18:15:10Z",
@@ -3920,7 +4276,7 @@
         "Campaign",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/Apple-holiday-ad-UWP-PRW-20261112190536-ucsy-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54807-d0833089.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-12T18:05:56Z",
@@ -3953,7 +4309,7 @@
         "Greenpeace",
         "Ocean"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/greenpeace-attenboulder-20261112183817-ykyd-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54804-94fba277.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-12T17:39:32Z",
@@ -4238,7 +4594,7 @@
         "Space",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/maxresdefault-20261112093159-zoyu-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54799-00097e90.jpg",
       "author": "René Kammersgaard",
       "category": "Advertising",
       "publishedAt": "2026-11-12T08:32:11Z",
@@ -5304,7 +5660,7 @@
         "Social Media",
         "Tattoo"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/heidi-klum-halloween-2026-main-5.jpg-20261106095416-ebp8-750x536.webp",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54793-53b5e712.jpg",
       "author": "Daniel Ingvartsen",
       "category": "Design",
       "publishedAt": "2026-11-06T08:55:16Z",
@@ -5338,7 +5694,7 @@
         "Music",
         "Video"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/2SR7VIP2UITFJTHXZ7AIFVZTNI-20261106095141-mepk-750x536.avif",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/54787-a0a99527.jpg",
       "author": "Daniel Ingvartsen",
       "category": "Advertising",
       "publishedAt": "2026-11-06T08:51:48Z",
@@ -11588,340 +11944,6 @@
       "publishedAt": "2026-10-06T07:43:00Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-07T03:26:14Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "c3d3b91b",
-      "title": "Wet Ones turns hands into bottoms for ads too cheeky for the subway",
-      "url": "https://www.famouscampaigns.com/2026/10/wet-ones-turns-hands-into-bottoms-for-ads-too-cheeky-for-the-subway/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Wet Ones has filled New York with photographs of hands that look like bare bottoms, reminding customers its wipes are “Just For Hands”. Created by BBH USA and shot by photographer Ale Burset, the campaign turns fingers, palms and knuckles…",
-      "fullSummary": "Wet Ones has filled New York with photographs of hands that look like bare bottoms, reminding customers its wipes are “Just For Hands”. Created by BBH USA and shot by photographer Ale Burset, the campaign turns fingers, palms and knuckles into deceptively cheeky close-ups. The idea follows a OnePulse study which, according to the brand, […]",
-      "tags": [
-        "Advertising",
-        "Health & Beauty",
-        "Campaigns",
-        "Photography"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Health & Beauty"
-      ],
-      "image": null,
-      "author": "James Herring",
-      "category": "Advertising",
-      "publishedAt": "2026-10-06T06:43:25Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-07T03:26:14Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "8b9e03a2",
-      "title": "A Népszabadsághoz igazol Réti Dóra",
-      "url": "https://kreativ.hu/cikk/a-nepszabadsaghoz-igazol-reti-dora",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "AZ ATV Csoport távozó kommunikációs igazgatója lesz a Népszabadság PR vezetője.",
-      "fullSummary": "AZ ATV Csoport távozó kommunikációs igazgatója lesz a Népszabadság PR vezetője.",
-      "tags": [
-        "Kommunikacio",
-        "Nepszabadsag",
-        "Atv",
-        "Media"
-      ],
-      "rawTags": [
-        "kommunikacio",
-        "nepszabadsag",
-        "atv",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/r/e/t/i/-/reti-d-png-20261006-800-600-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-06T04:41:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-07T03:26:14Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "63417bca",
-      "title": "Magyar designer a BOLIA Design Awards döntősei között",
-      "url": "https://kreativ.hu/cikk/magyar-designer-a-bolia-design-awards-dontosei-kozott",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Horváth Máté Root Chair nevű munkájával bekerült a dán Bolia Design Awards idei közönségszavazásos shortlistjére.",
-      "fullSummary": "Horváth Máté Root Chair nevű munkájával bekerült a dán Bolia Design Awards idei közönségszavazásos shortlistjére.",
-      "tags": [
-        "Design",
-        "Verseny",
-        "Awards"
-      ],
-      "rawTags": [
-        "design",
-        "verseny"
-      ],
-      "image": "https://kreativ.hu/img-cache/m/a/t/e/-/mate-horvath-3-20261006-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-06T03:37:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-07T03:26:14Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "02f40033",
-      "title": "A nevető tehén nem nevet többé – országos mozgalom indult a mosolyáért",
-      "url": "https://kreativ.hu/cikk/the-laughing-cow-neveto-tehen-kampany",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Több mint száz év után először tűnt el a híres mosoly a Laughing Cow (Nevető Tehén) arcáról. Az élelmiszeripar egyik legismertebb figurája különös kampány középpontjába került, amely egyszerre zajlik…",
-      "fullSummary": "Több mint száz év után először tűnt el a híres mosoly a Laughing Cow (Nevető Tehén) arcáról. Az élelmiszeripar egyik legismertebb figurája különös kampány középpontjába került, amely egyszerre zajlik…",
-      "tags": [
-        "Sajt",
-        "Campaigns",
-        "Tehen",
-        "Advertising"
-      ],
-      "rawTags": [
-        "sajt",
-        "kampany",
-        "tehen",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/3/5/2/4/0/352400487-642098277789160-7833287852098454123-n-jfif-20261005-354-472-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-05T14:18:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "0f276d01",
-      "title": "CALM gives men 14 lines to say what they can’t",
-      "url": "https://www.famouscampaigns.com/2026/10/calm-gives-men-14-lines-to-say-what-they-cant/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Suicide prevention charity CALM marked National Poetry Day with Life Lines, a poetry anthology made with Ogilvy Health UK. It gives men poems about difficult feelings to read, then leaves space for them to write their own. Every poem runs…",
-      "fullSummary": "Suicide prevention charity CALM marked National Poetry Day with Life Lines, a poetry anthology made with Ogilvy Health UK. It gives men poems about difficult feelings to read, then leaves space for them to write their own. Every poem runs to exactly 14 lines, one for each of the 14 men the campaign estimates die […]",
-      "tags": [
-        "Cause Related",
-        "OOH",
-        "Health"
-      ],
-      "rawTags": [
-        "Cause Related",
-        "OOH"
-      ],
-      "image": null,
-      "author": "Staff",
-      "category": "Cause Related",
-      "publishedAt": "2026-10-05T13:54:43Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "b7c9befa",
-      "title": "Oat Cult gives tiramisu the medieval horror treatment",
-      "url": "https://www.famouscampaigns.com/2026/10/oat-cult-gives-tiramisu-the-medieval-horror-treatment/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Probiotic breakfast brand Oat Cult has turned tiramisu into overnight oats, and is launching the limited-edition flavour with a black-and-white brand film set in 15th-century Italy. In it, a hole in the ground swallows the villagers’ most…",
-      "fullSummary": "Probiotic breakfast brand Oat Cult has turned tiramisu into overnight oats, and is launching the limited-edition flavour with a black-and-white brand film set in 15th-century Italy. In it, a hole in the ground swallows the villagers’ most prized possessions and pays them back by spraying coffee-and-chocolate oats into their faces. Independent agency Thingy & Thingy […]",
-      "tags": [
-        "Advertising",
-        "Food & Drink",
-        "Branding",
-        "Film & TV"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Food & Drink"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/oat-cult-2.mp4",
-      "author": "Staff",
-      "category": "Advertising",
-      "publishedAt": "2026-10-05T13:19:19Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "8d5a7c54",
-      "title": "A szabályozási bizonytalanság már most károkat okoz a közterületi reklámpiacon – az MRSZ OHH Tagozata továbbra is érdemi egyeztetést kezdeményez",
-      "url": "https://kreativ.hu/cikk/mrsz-ohh-kozteruleti-reklampiac",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az MRSZ OOH Tagozata nyilvánosságra hozza szakmai javaslatait, és továbbra is érdemi egyeztetést kezdeményez. A Kreatívnak elküldött közleményben azt írják, hogy az október 1-jei szabályozási…",
-      "fullSummary": "Az MRSZ OOH Tagozata nyilvánosságra hozza szakmai javaslatait, és továbbra is érdemi egyeztetést kezdeményez. A Kreatívnak elküldött közleményben azt írják, hogy az október 1-jei szabályozási…",
-      "tags": [
-        "Mrsz",
-        "Kozteruleti Reklam",
-        "Mrsz Ohh",
-        "Advertising",
-        "OOH"
-      ],
-      "rawTags": [
-        "mrsz",
-        "kozteruleti-reklam",
-        "mrsz-ohh",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-timothy-huliselan-205951426-27467330-1-0-20261005-690-920-90-zc.webp",
-      "author": "F. V.",
-      "category": "",
-      "publishedAt": "2026-10-05T11:28:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "775f3b02",
-      "title": "San Jose Sharks turn their ice rink into a shark tank",
-      "url": "https://www.famouscampaigns.com/2026/10/san-jose-sharks-turn-their-ice-rink-into-a-shark-tank/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "The San Jose Sharks have taken their name literally, creating the illusion of sharks swimming beneath the ice as players enter the rink at SAP Center in California. The pregame display transforms the playing surface into rippling water,…",
-      "fullSummary": "The San Jose Sharks have taken their name literally, creating the illusion of sharks swimming beneath the ice as players enter the rink at SAP Center in California. The pregame display transforms the playing surface into rippling water, with sharks moving beneath it. As the hockey team skates out, the rink appears to have become […]",
-      "tags": [
-        "COOH",
-        "Sport"
-      ],
-      "rawTags": [
-        "COOH",
-        "Sport"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/AQNXc2l4Hagx4pxfgm4LqAdpL3ZKVO3bVyckN7HMrEmtkC3haLdHVASh6goQpKjmNGmBgTAv1VVuP16TcVTatWzDJNO-Z_bVSoVhPNo.mp4",
-      "author": "Staff",
-      "category": "COOH",
-      "publishedAt": "2026-10-05T09:27:40Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "19cb39f8",
-      "title": "Sundance nagydíjas filmtől a revizionista westernig – hamarosan jön a BIFF",
-      "url": "https://kreativ.hu/cikk/sundance-nagydijas-filmtol-a-revizionista-westernig",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Október 24. és november 1. között újra a legnagyobb fesztiválsikereket begyűjtő nemzetközi filmeké lesz a főszerep Budapesten, a Corvin moziban. A fesztivált idén harmadik alkalommal rendezik meg, a…",
-      "fullSummary": "Október 24. és november 1. között újra a legnagyobb fesztiválsikereket begyűjtő nemzetközi filmeké lesz a főszerep Budapesten, a Corvin moziban. A fesztivált idén harmadik alkalommal rendezik meg, a…",
-      "tags": [
-        "Biff",
-        "Popkult"
-      ],
-      "rawTags": [
-        "budapest-international-film-festival",
-        "biff",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/b/i/f/f/2/biff2026-logo-png-20261005-609-812-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-05T09:21:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "bc13465b",
-      "title": "„Minél jobban dolgozom, annál előbb szűnik meg a pozícióm”",
-      "url": "https://kreativ.hu/cikk/grosz-judit-interju-kozmedia-atalakitas-mtva-mti-duna-fuggetlen-kozmedia-testulet-kozszolgalati-tanacs",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A közmédia átalakítása történelmi projekt, amelynek végén egy független, átlátható és propagandamentes intézménynek kell létrejönnie – mondta a Kreatívnak Grósz Judit, a közmédia…",
-      "fullSummary": "A közmédia átalakítása történelmi projekt, amelynek végén egy független, átlátható és propagandamentes intézménynek kell létrejönnie – mondta a Kreatívnak Grósz Judit, a közmédia…",
-      "tags": [
-        "Interju",
-        "Duna",
-        "Mti",
-        "Atalakitas",
-        "Kozmedia",
-        "Mtva"
-      ],
-      "rawTags": [
-        "interju",
-        "duna",
-        "mti",
-        "atalakitas",
-        "kozmedia",
-        "mtva",
-        "grosz-judit",
-        "fuggetlen-kozmedia-testulet"
-      ],
-      "image": "https://kreativ.hu/img-cache/s/z/r/4/5/szr4564-0-20261008-920-690-90-zc.webp",
-      "author": "Tiszóczi Roland",
-      "category": "",
-      "publishedAt": "2026-10-05T08:25:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "70eb913b",
-      "title": "Urban Pixel By Scoobafish",
-      "url": "https://theinspiration.com/2026/10/urban-pixel-by-scoobafish/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Italian artist Maurizio Sergiusti, aka Scoobafish, turns decommissioned road signs collected in Sardinia into monumental artworks that only reveal themselves from the sky. Called Urban Pixel, the project uses each dented, scratched or…",
-      "fullSummary": "Italian artist Maurizio Sergiusti, aka Scoobafish, turns decommissioned road signs collected in Sardinia into monumental artworks that only reveal themselves from the sky. Called Urban Pixel, the project uses each dented, scratched or rusted sign as a physical pixel – never painted, cut or cleaned of its past life. Concerto 0 brought together 127 signs […]",
-      "tags": [
-        "Art"
-      ],
-      "rawTags": [
-        "Art"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/urban-pixel-scoobafish-1-1-750x536.webp",
-      "author": "Daniel Ingvartsen",
-      "category": "Art",
-      "publishedAt": "2026-10-05T08:14:44Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "1625bed7",
-      "title": "Mészáros Lőrinc cégbirodalma állhatott a Megafon bevételeinek harmada mögött",
-      "url": "https://kreativ.hu/cikk/megafon-meszaros-lorinc-bevetel-tamogatas",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Legalább 4,5 milliárd forinttal támogatták Mészáros Lőrinc érdekeltségei a Megafont 2022 óta – írja a Direkt36 a birtokába jutott belső céges dokumentumok alapján. A szervezet bevételeinek mintegy…",
-      "fullSummary": "Legalább 4,5 milliárd forinttal támogatták Mészáros Lőrinc érdekeltségei a Megafont 2022 óta – írja a Direkt36 a birtokába jutott belső céges dokumentumok alapján. A szervezet bevételeinek mintegy…",
-      "tags": [
-        "Tamogatas",
-        "Business",
-        "Meszaros Lorinc",
-        "Megafon",
-        "Media"
-      ],
-      "rawTags": [
-        "tamogatas",
-        "bevetel",
-        "meszaros-lorinc",
-        "megafon",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/n/e/v/t/e/nevtelen-0-20261005-522-696-90-zc.webp",
-      "author": "F. V.",
-      "category": "",
-      "publishedAt": "2026-10-05T08:03:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-06T03:24:13Z",
       "enrichAttempts": 1
     }
   ]
