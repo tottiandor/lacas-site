@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:47:44Z",
+  "generatedAt": "2026-12-06T11:44:50Z",
   "itemCount": 400,
   "sources": [
     {
@@ -50,6 +50,58 @@
   ],
   "items": [
     {
+      "id": "4adfa29a",
+      "title": "German gallery turns its art collection into a gym",
+      "url": "https://www.famouscampaigns.com/2026/12/german-gallery-turns-its-art-collection-into-a-gym/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "At the Kunstpalast in Düsseldorf, your gym membership now gets you close enough to a Rubens to do crunches in front of it. The museum has installed more than 70 pieces of exercise equipment among its permanent collection and accepts an…",
+      "fullSummary": "At the Kunstpalast in Düsseldorf, your gym membership now gets you close enough to a Rubens to do crunches in front of it. The museum has installed more than 70 pieces of exercise equipment among its permanent collection and accepts an Urban Sports Club membership at the door. The Kunstpalast says GYM. Fit with Art […]",
+      "tags": [
+        "Entertainment",
+        "Experiential",
+        "Health & Beauty"
+      ],
+      "rawTags": [
+        "Entertainment",
+        "Experiential",
+        "Health & Beauty"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/GYM.-Fit-mit-Kunst-Introfilm.mp4",
+      "author": "James Herring",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-06T10:49:31Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-06T11:44:50Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "1447ed38",
+      "title": "Intermarché brings back its billion-view wolf for a Christmas sequel",
+      "url": "https://www.famouscampaigns.com/2026/12/intermarche-brings-back-its-billion-view-wolf-for-a-christmas-sequel/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Last Christmas, more than a billion views went to a French supermarket ad about a wolf who gave up eating his neighbours so he could make some friends, according to Le Parisien. Intermarché’s original film even sent streams of Claude…",
+      "fullSummary": "Last Christmas, more than a billion views went to a French supermarket ad about a wolf who gave up eating his neighbours so he could make some friends, according to Le Parisien. Intermarché’s original film even sent streams of Claude François’s 1974 hit Le Mal-Aimé up 342% in four days. This year, the wolf is […]",
+      "tags": [
+        "Christmas",
+        "Film & TV",
+        "Retail"
+      ],
+      "rawTags": [
+        "Christmas"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/wolf-with-subs.mp4",
+      "author": "James Herring",
+      "category": "Christmas",
+      "publishedAt": "2026-12-06T08:11:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-06T11:44:50Z",
+      "enrichAttempts": 0
+    },
+    {
       "id": "6ee08c74",
       "title": "Heinz turns its logo into a beard trim for burger lovers",
       "url": "https://www.famouscampaigns.com/2026/12/heinz-turns-its-logo-into-a-beard-trim-for-burger-lovers/",
@@ -86,7 +138,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Szakmai és társadalmi egyeztetést indít a kulturális tárca és a Médiatanács a médiatörvény tervezett átfogó módosításáról. Erről december 3-án állapodott meg Tarr Zoltán miniszter és a Polyák Gábor…",
-      "fullSummary": "Szakmai és társadalmi egyeztetést indít a kulturális tárca és a Médiatanács a médiatörvény tervezett átfogó módosításáról. Erről december 3-án állapodott meg Tarr Zoltán miniszter és a Polyák Gábor vezette testület az NMHH közleménye szerint. A dezinformáció elleni fellépésről külön kerekasztalt terveznek.",
+      "fullSummary": "Szakmai és társadalmi egyeztetést indít a kulturális tárca és a Médiatanács a médiatörvény tervezett átfogó módosításáról. Erről december 3-án állapodott meg Tarr Zoltán miniszter és a Polyák Gábor…",
       "tags": [
         "Nmhh",
         "Mediatorveny",
@@ -114,7 +166,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A kulturális intézmények marketingjének fejlesztésére és a vállalati együttműködések erősítésére hozta létre Kulturális Tagozatát a Magyar Marketing Szövetség (MMSZ). A december 2-i alakuló ülésnek a…",
-      "fullSummary": "A kulturális intézmények marketingjének fejlesztésére és a vállalati együttműködések erősítésére hozta létre Kulturális Tagozatát a Magyar Marketing Szövetség (MMSZ). A december 2-i alakuló ülésnek a Néprajzi Múzeum adott otthont. A tagozat alapító elnöke Novák Gabriella, a múzeum marketing-főosztályvezetője.",
+      "fullSummary": "A kulturális intézmények marketingjének fejlesztésére és a vállalati együttműködések erősítésére hozta létre Kulturális Tagozatát a Magyar Marketing Szövetség (MMSZ). A december 2-i alakuló ülésnek a…",
       "tags": [
         "Mmsz",
         "Mmsz Kulturalis Tagozat",
@@ -135,13 +187,13 @@
     },
     {
       "id": "1ea4d6f4",
-      "title": "Fenntarthatósági filmes fődíjat nyert Marokkóban A Stáb Szuhafőn forgatott filmje",
+      "title": "GreenWorking Global Awardot nyert A Stáb Szuhafőn forgatott filmje",
       "url": "https://kreativ.hu/cikk/greenworking-global-awardot-nyert-a-stab-szuhafon-forgatott-filmje",
       "source": "kreativ",
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Stáb Szuhafőn forgatott filmje, az Előre a jövőbe. Vissza a természethez. az egyetlen magyar alkotás az idei World Tourism Film Awards díjazottjai között. A GinGin számára készült film a…",
-      "fullSummary": "A Stáb Szuhafőn forgatott filmje, az Előre a jövőbe. Vissza a természethez. az egyetlen magyar alkotás az idei World Tourism Film Awards díjazottjai között. A GinGin számára készült film a GreenWorking Awards összesített elismerését, a Global Awardot kapta meg, amely a fenntarthatósági üzenet és a filmkészítés módjának összhangját díjazza. Idén két produkció nyerte el az elismerést, melyet a marokkói Dakhlában adtak át a tegnap véget ért World…",
+      "fullSummary": "A Stáb Szuhafőn forgatott filmje, az Előre a jövőbe. Vissza a természethez. az egyetlen magyar alkotás az idei World Tourism Film Awards díjazottjai között. A GinGin számára készült film a…",
       "tags": [
         "Film & TV",
         "Sustainability",
@@ -174,7 +226,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Jogerős bírósági ítéletek nyomán három megismételt eljárásban hozott határozatot december 1-jén a Médiatanács. A testület szerint az M1 Híradója négy vizsgált 2025-ös napon összesen 26 alkalommal…",
-      "fullSummary": "Jogerős bírósági ítéletek nyomán három megismételt eljárásban hozott határozatot december 1-jén a Médiatanács. A testület szerint az M1 Híradója négy vizsgált 2025-ös napon összesen 26 alkalommal sértette meg a politikai hírek és a vélemények elválasztására vonatkozó szabályokat. A jogsértésekről a Duna Médiaszolgáltató jogutódjának kell közleményt közzétennie.",
+      "fullSummary": "Jogerős bírósági ítéletek nyomán három megismételt eljárásban hozott határozatot december 1-jén a Médiatanács. A testület szerint az M1 Híradója négy vizsgált 2025-ös napon összesen 26 alkalommal…",
       "tags": [
         "Jogsertes",
         "Mediatanacs",
@@ -205,7 +257,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Magyar Reklámszövetség közterületi tagozatának érintett vállalatai alkotmánybírósági jogorvoslatot kezdeményeznek a reklámeszközök elhelyezését szigorító előírások miatt. A jogszabályoknak meg nem…",
-      "fullSummary": "A Magyar Reklámszövetség közterületi tagozatának érintett vállalatai alkotmánybírósági jogorvoslatot kezdeményeznek a reklámeszközök elhelyezését szigorító előírások miatt. A jogszabályoknak meg nem felelő eszközöket a tulajdonosoknak legkésőbb december 31-ig, saját költségükön kell eltávolítaniuk.",
+      "fullSummary": "A Magyar Reklámszövetség közterületi tagozatának érintett vállalatai alkotmánybírósági jogorvoslatot kezdeményeznek a reklámeszközök elhelyezését szigorító előírások miatt. A jogszabályoknak meg nem…",
       "tags": [
         "Mrsz",
         "Kozteruleti Reklam",
@@ -287,7 +339,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Gyermelyi briefje alapján készült reklámfilmekkel és Instagram Reels-videókkal nevezhettek idén a Budapesti Metropolitan Egyetem (METU) hallgatói. Az egyetem szerint rekordot jelentő 150 hallgató…",
-      "fullSummary": "A Gyermelyi briefje alapján készült reklámfilmekkel és Instagram Reels-videókkal nevezhettek idén a Budapesti Metropolitan Egyetem (METU) hallgatói. Az egyetem szerint rekordot jelentő 150 hallgató indult 32 csapatban, közülük hat csapat jutott a november 27-i döntőbe. A díjak mellett az egyik hallgató egy állásajánlatot is bezsebelt.",
+      "fullSummary": "A Gyermelyi briefje alapján készült reklámfilmekkel és Instagram Reels-videókkal nevezhettek idén a Budapesti Metropolitan Egyetem (METU) hallgatói. Az egyetem szerint rekordot jelentő 150 hallgató…",
       "tags": [
         "Verseny",
         "Sas Istvan",
@@ -349,7 +401,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A DE! Akcióközösség A szavazat ára című dokumentumfilmje és a köré épülő kampány ezüstöt kapott a brüsszeli Effie Awards Europe gálán. Az idén először meghirdetett Civic Engagement & Democracy…",
-      "fullSummary": "A DE! Akcióközösség A szavazat ára című dokumentumfilmje és a köré épülő kampány ezüstöt kapott a brüsszeli Effie Awards Europe gálán. Az idén először meghirdetett Civic Engagement & Democracy kategóriában az ezüst volt a legmagasabb odaítélt díj. Az ACG közleménye szerint ez az első ezüst, amelyet magyar kampány nyert a versenyen.",
+      "fullSummary": "A DE! Akcióközösség A szavazat ára című dokumentumfilmje és a köré épülő kampány ezüstöt kapott a brüsszeli Effie Awards Europe gálán. Az idén először meghirdetett Civic Engagement & Democracy…",
       "tags": [
         "Acg",
         "Euro Effie",
@@ -11882,66 +11934,6 @@
       "author": "S. D.",
       "category": "",
       "publishedAt": "2026-10-06T09:38:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-07T03:26:14Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "8e5483c6",
-      "title": "Nyolcezer nevezés közül a legjobb tíz közé: Oscarért versenyez a Never Give Up!",
-      "url": "https://kreativ.hu/cikk/oscar-oscar-dij-never-give-up-juno-topolanszky-tamas",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Topolánszky Tamás Yvan rövidfilmje a los angelesi HollyShorts Film Festivalon mintegy 8000 nevezés közül került be a tíz legjobb rövidfilm közé, Oscar-kvalifikációt szerzett, és versenyben van a 99.…",
-      "fullSummary": "Topolánszky Tamás Yvan rövidfilmje a los angelesi HollyShorts Film Festivalon mintegy 8000 nevezés közül került be a tíz legjobb rövidfilm közé, Oscar-kvalifikációt szerzett, és versenyben van a 99.…",
-      "tags": [
-        "Rovidfilm",
-        "Oscar",
-        "Topolanszky Tamas",
-        "Popkult",
-        "Film & TV",
-        "Awards"
-      ],
-      "rawTags": [
-        "rovidfilm",
-        "oscar",
-        "topolanszky-tamas",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/n/e/v/e/r/never-20261006-690-920-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-06T08:32:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-07T03:26:14Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "373e644b",
-      "title": "A TikTok már azt is megmondja, melyik ügynökség ért hozzá igazán",
-      "url": "https://kreativ.hu/cikk/a-tiktok-mar-azt-is-megmondja-melyik-ugynokseg-ert-hozza-igazan",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A TikTok átalakította ügynökségi partnerprogramját: az eddigi egyszintű Agency Partner-rendszert két kategóriára bontotta.",
-      "fullSummary": "A TikTok átalakította ügynökségi partnerprogramját: az eddigi egyszintű Agency Partner-rendszert két kategóriára bontotta.",
-      "tags": [
-        "Ugynoksegek",
-        "Social Media",
-        "Advertising",
-        "Agencies"
-      ],
-      "rawTags": [
-        "ugynoksegek",
-        "social-media",
-        "tiktok",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-382769229-editorial-use-only-jpeg-20261006-549-75-733-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-06T07:43:00Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-07T03:26:14Z",
       "enrichAttempts": 1
