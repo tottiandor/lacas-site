@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:13:29Z",
+  "generatedAt": "2026-12-09T16:26:45Z",
   "itemCount": 400,
   "sources": [
     {
@@ -50,19 +50,413 @@
   ],
   "items": [
     {
+      "id": "c6f3ffb2",
+      "title": "Dudás Gergely újságírót, az Index volt főszerkesztőjét választották az MTI vezérigazgatójának",
+      "url": "https://kreativ.hu/cikk/mti-vezerigazgato-valasztas-dudas-gergely-fkt-hirugynokseg",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Dudás Gergely meghallgatásán az MTI megújítását, a tény- és adatalapú újságírás megerősítését, a szakpolitikai témák nagyobb arányú megjelenítését és a nyilvánosság közvetlen elérésének bővítését…",
+      "fullSummary": "Dudás Gergely meghallgatásán az MTI megújítását, a tény- és adatalapú újságírás megerősítését, a szakpolitikai témák nagyobb arányú megjelenítését és a nyilvánosság közvetlen elérésének bővítését nevezte fontos feladatnak. Úgy látja, a hírügynökség jelenleg alulfinanszírozott és létszámhiányos, újjászervezéséhez pedig új intézményi kultúrára és többletforrásokra is szükség lehet.",
+      "tags": [
+        "Mti",
+        "Politics",
+        "Vezerigazgato",
+        "Hirugynokseg",
+        "Dudas Gergely",
+        "Fkt"
+      ],
+      "rawTags": [
+        "mti",
+        "valasztas",
+        "vezerigazgato",
+        "hirugynokseg",
+        "dudas-gergely",
+        "fkt",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/d/u/d/a/s/dudas10-20261209-800-600-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-09T15:35:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "1deec56b",
+      "title": "Woman’s Trust prints abusers empty promises on wrapping paper",
+      "url": "https://www.famouscampaigns.com/2026/12/womans-trust-prints-abusers-empty-promises-on-wrapping-paper/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Woman’s Trust and creative PR agency Pangolin have replaced the festive greetings on Christmas wrapping paper with the apologies, excuses and promises to change that abusive partners use to maintain control. Among the stars and snowflakes…",
+      "fullSummary": "Woman’s Trust and creative PR agency Pangolin have replaced the festive greetings on Christmas wrapping paper with the apologies, excuses and promises to change that abusive partners use to maintain control. Among the stars and snowflakes on the red paper, one line reads “I swear things will be different this time.” A few words along […]",
+      "tags": [
+        "Cause Related",
+        "PR",
+        "Agencies"
+      ],
+      "rawTags": [
+        "Cause Related",
+        "PR"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/Wrapping-In-Promises-Womans-Trust.mp4",
+      "author": "Staff",
+      "category": "Cause Related",
+      "publishedAt": "2026-12-09T13:34:41Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "5d80cf39",
+      "title": "Egyre drágább a korhatárszabályok áthágása: 12 milliót fizet a Rádió 1, 16 milliót a TV2",
+      "url": "https://kreativ.hu/cikk/mediatanacs-birsag-radio-1-tv2-korhatar-besorolas-szabalysertes-burkolt-reklam",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Médiatanács december 7-i ülésén több műsorról megállapította, hogy a médiaszolgáltatók a szükségesnél alacsonyabb korhatár-kategóriába sorolták. Az ülésen elhangzott: a besorolás határait olykor a…",
+      "fullSummary": "A Médiatanács december 7-i ülésén több műsorról megállapította, hogy a médiaszolgáltatók a szükségesnél alacsonyabb korhatár-kategóriába sorolták. Az ülésen elhangzott: a besorolás határait olykor a hallgatottság növeléséért lépik át, ami megengedhetetlen. A testület olyan mértékű bírságokat szabott ki, amelyeknek már lehet visszatartó erejük, és rászoríthatják az érintetteket a korhatár-kategóriák helyes alkalmazására.",
+      "tags": [
+        "Birsag",
+        "Tv2",
+        "Mediatanacs",
+        "Besorolas",
+        "Korhatar",
+        "Szabalysertes"
+      ],
+      "rawTags": [
+        "birsag",
+        "tv2",
+        "mediatanacs",
+        "besorolas",
+        "korhatar",
+        "szabalysertes",
+        "radio-1",
+        "burkolt-reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/i/s/r/a/e/israel-palacio-y20jj-ddy9m-unsplash0-20261209-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-09T13:14:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "bf42f8b8",
+      "title": "Bedfordshire Police send Christmas cards to their most wanted",
+      "url": "https://www.famouscampaigns.com/2026/12/bedfordshire-police-send-christmas-cards-to-their-most-wanted/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Bedfordshire Police are sending Christmas cards to some of the county’s most wanted, asking them to hand themselves in before officers come knocking. The cards are part of ‘Operation Advent’, which Bedfordshire Police launched this week to…",
+      "fullSummary": "Bedfordshire Police are sending Christmas cards to some of the county’s most wanted, asking them to hand themselves in before officers come knocking. The cards are part of ‘Operation Advent’, which Bedfordshire Police launched this week to bring in people wanted on outstanding warrants, including those who have missed court appearances, as well as people […]",
+      "tags": [
+        "PR"
+      ],
+      "rawTags": [
+        "PR"
+      ],
+      "image": null,
+      "author": "James Herring",
+      "category": "PR",
+      "publishedAt": "2026-12-09T11:29:10Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "5680ce75",
+      "title": "KAI – Water Culture House By Kengo Kuma",
+      "url": "https://theinspiration.com/2026/12/kai-water-culture-house-by-kengo-kuma/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "KAI – Water Culture House (Vandkulturhuset), designed by renowned Japanese architect Kengo Kuma & Associates, is a landmark waterfront public bath and recreational facility located on Paper Island (Papirøen) in Copenhagen, Denmark. Set…",
+      "fullSummary": "KAI – Water Culture House (Vandkulturhuset), designed by renowned Japanese architect Kengo Kuma & Associates, is a landmark waterfront public bath and recreational facility located on Paper Island (Papirøen) in Copenhagen, Denmark. Set directly along the inner harbor, the project exemplifies Kuma’s philosophy of dissolving boundaries between architecture, nature, and human experience—treating water not merely… The post KAI – Water Culture House…",
+      "tags": [
+        "Architecture",
+        "Design Inspiration",
+        "Interior Design",
+        "Design"
+      ],
+      "rawTags": [
+        "Architecture",
+        "Design Inspiration",
+        "Interior Design"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63282-7c258a58.jpg",
+      "author": "Daniel Ingvartsen",
+      "category": "Architecture",
+      "publishedAt": "2026-12-09T11:18:34Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "4f9218e0",
+      "title": "A futball-világbajnokságtól a cseresznyebefőttig: ez érdekelte 2026-ban a magyarokat a Google szerint",
+      "url": "https://kreativ.hu/cikk/google-year-in-search-keresesi-trendek-2026",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Google év végi „Year in Search” összeállítása idén is a keresési trendek tükrében mutatja be, hogy mi keltette fel leginkább a felhasználók kíváncsiságát. A 2026-os lista ismét izgalmas lenyomatát…",
+      "fullSummary": "A Google év végi „Year in Search” összeállítása idén is a keresési trendek tükrében mutatja be, hogy mi keltette fel leginkább a felhasználók kíváncsiságát. A 2026-os lista ismét izgalmas lenyomatát adja az év meghatározó sporteseményeinek, közéleti történéseinek, kulturális és szórakoztatóipari trendjeinek, miközben a magyarok hétköznapi érdeklődéséről és kíváncsiságáról is sokat elárul.",
+      "tags": [
+        "Google",
+        "Keresesi Trendek",
+        "2026",
+        "Year In Search",
+        "Advertising",
+        "Popkult"
+      ],
+      "rawTags": [
+        "google",
+        "keresesi-trendek",
+        "2026",
+        "year-in-search",
+        "reklam",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/s/o/l/e/n/solen-feyissa-uwvjadvxw-c-unsplash-20261209-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-09T11:02:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "e9c7835f",
+      "title": "Scopely — MONOPOLY GO! Friendship Pays",
+      "url": "https://theinspiration.com/2026/12/scopely-monopoly-go-friendship-pays/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "MONOPOLY GO! brings real-life best friends Scarlett Johansson and Chris Evans back together, with Will Ferrell returning as the iconic Mr. Monopoly, for the latest chapter of its ‘Friendship Pays’ campaign. The campaign kicks off with ‘The…",
+      "fullSummary": "MONOPOLY GO! brings real-life best friends Scarlett Johansson and Chris Evans back together, with Will Ferrell returning as the iconic Mr. Monopoly, for the latest chapter of its ‘Friendship Pays’ campaign. The campaign kicks off with ‘The Rent Collector’, a parody movie trailer marking Mr. Monopoly’s directorial debut. Scarlett plays a woman whose seemingly perfect… The post Scopely — MONOPOLY GO! Friendship Pays appeared first on…",
+      "tags": [
+        "Advertising",
+        "Campaigns",
+        "Film & TV",
+        "Video"
+      ],
+      "rawTags": [
+        "Advertising",
+        "Campaign",
+        "Film",
+        "Video"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63271-172c046f.jpg",
+      "author": "René Kammersgaard",
+      "category": "Advertising",
+      "publishedAt": "2026-12-09T10:25:18Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "1303b504",
+      "title": "Mire vágysz a jövő héten? Az AI-jal felturbózott neuroreklám megmondja?",
+      "url": "https://kreativ.hu/cikk/neuroreklam-ai-mesterseges-intelligencia-biometrikus-adatok-reklam-marketing",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A biometrikus adatok, a neurológiai mérések és a mesterséges intelligencia találkozása új korszakot nyit a reklámozásban: már nemcsak azt elemzi, hogyan reagáltunk egy üzenetre, hanem a várható…",
+      "fullSummary": "A biometrikus adatok, a neurológiai mérések és a mesterséges intelligencia találkozása új korszakot nyit a reklámozásban: már nemcsak azt elemzi, hogyan reagáltunk egy üzenetre, hanem a várható reakcióinkat is megpróbálhatja előre jelezni. Bár a „buy button”, vagyis az agyunkba rejtett vásárlási gomb igencsak távol áll a valóságtól, így is érdemes tisztázni: meddig mehet el a hirdető abban, hogy fürkésszen bennünket?",
+      "tags": [
+        "Marketing",
+        "Advertising",
+        "AI",
+        "Neuroreklam",
+        "Biometrikus Adatok"
+      ],
+      "rawTags": [
+        "marketing",
+        "reklam",
+        "mesterseges-intelligencia",
+        "ai",
+        "neuroreklam",
+        "biometrikus-adatok"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-21520010170-20261209-920-690-90-zc.webp",
+      "author": "Tiszóczi Roland",
+      "category": "",
+      "publishedAt": "2026-12-09T09:40:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "3a5b5dc4",
+      "title": "Intermarché — The Christmas Wolf Returns",
+      "url": "https://theinspiration.com/2026/12/intermarche-the-christmas-wolf-returns/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "After becoming a global sensation with more than a billion views, Intermarché’s much-loved vegetarian wolf is back for a second Christmas adventure. This time, he takes in a lost little wolf cub who has a very different appetite and sets…",
+      "fullSummary": "After becoming a global sensation with more than a billion views, Intermarché’s much-loved vegetarian wolf is back for a second Christmas adventure. This time, he takes in a lost little wolf cub who has a very different appetite and sets out to teach him the joys of eating well. Set to another classic French song,… The post Intermarché — The Christmas Wolf Returns appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Advertising",
+        "Animation",
+        "Christmas",
+        "Emotional",
+        "Video"
+      ],
+      "rawTags": [
+        "Advertising",
+        "Animation",
+        "Christmas",
+        "Emotional",
+        "Video"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63263-b9f60426.jpg",
+      "author": "René Kammersgaard",
+      "category": "Advertising",
+      "publishedAt": "2026-12-09T09:36:39Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "0ff079de",
+      "title": "Twix — The Christmas Compensation Scheme",
+      "url": "https://theinspiration.com/2026/12/63256/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "Twix is taking on one of Christmas’ most overlooked injustices: being born during the festive season and ending up with one combined birthday and Christmas present. Fronted by Louis Tomlinson, who has a Christmas Eve birthday himself, the…",
+      "fullSummary": "Twix is taking on one of Christmas’ most overlooked injustices: being born during the festive season and ending up with one combined birthday and Christmas present. Fronted by Louis Tomlinson, who has a Christmas Eve birthday himself, the brand is offering 300 people born between Christmas Eve and Boxing Day a compensation package including Twix… The post Twix — The Christmas Compensation Scheme appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Advertising",
+        "Campaigns",
+        "Christmas",
+        "Video"
+      ],
+      "rawTags": [
+        "Advertising",
+        "Campaign",
+        "Christmas",
+        "Video"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63259-0d68e691.jpg",
+      "author": "René Kammersgaard",
+      "category": "Advertising",
+      "publishedAt": "2026-12-09T09:22:35Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "ca0a6efa",
+      "title": "Túl szép a karácsony az Instagramon, de a valóság érdekesebb",
+      "url": "https://kreativ.hu/cikk/tul-szep-a-karacsony-az-instagramon-de-a-valosag-erdekesebb",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Miközben a közösségi médiában sokszor a tökéletes családi ünnepek képe uralkodik, a valóságban a magyarok rugalmasabban kezelik a karácsonyt. A Yettel friss kutatása szerint alkalmazkodunk a menühöz,…",
+      "fullSummary": "Miközben a közösségi médiában sokszor a tökéletes családi ünnepek képe uralkodik, a valóságban a magyarok rugalmasabban kezelik a karácsonyt. A Yettel friss kutatása szerint alkalmazkodunk a menühöz, a programokhoz és egymás időbeosztásához is, az ajándékozás terén viszont továbbra sem szeretünk kompromisszumot kötni. Ebbe a sokszínűségbe illeszkedik a Yettel új pozíciója is: a cég már nemcsak mobilszolgáltatóként, hanem teljes otthoni és…",
+      "tags": [
+        "Kutatas",
+        "Campaigns",
+        "Karacsony",
+        "Yettel",
+        "Tamogatott Tartalom",
+        "Social Media"
+      ],
+      "rawTags": [
+        "kutatas",
+        "kampany",
+        "karacsony",
+        "yettel",
+        "tamogatott-tartalom"
+      ],
+      "image": "https://kreativ.hu/img-cache/c/o/v/e/r/cover-image-1920x730-fam0-20261208-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "112501f9",
+      "title": "Élőben követhető az MTI vezérigazgató-jelöltek ma kezdődött meghallgatása",
+      "url": "https://kreativ.hu/cikk/eloben-kovetheto-az-mti-vezerigazgato-jeloltek-ma-kezdodott-meghallgatasa",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Megkezdődött szerda reggel a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázat azon hat indulójának meghallgatása, akinek az anyagát érvényesnek találta a tulajdonosi…",
+      "fullSummary": "Megkezdődött szerda reggel a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázat azon hat indulójának meghallgatása, akinek az anyagát érvényesnek találta a tulajdonosi jogokat gyakorló Független Közmédia Testület (FKT).",
+      "tags": [
+        "Mti",
+        "Vezerigazgato",
+        "Meghallgatas",
+        "Elo Kozvetites",
+        "Palyazok",
+        "Jeloltek"
+      ],
+      "rawTags": [
+        "mti",
+        "vezerigazgato",
+        "meghallgatas",
+        "elo-kozvetites",
+        "palyazok",
+        "jeloltek",
+        "fkt",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/m/t/i/-/u/mti-uj-logo-20261209-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-09T08:16:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "b050cdfc",
+      "title": "A LinkedIn-bejegyzések több mint 40%-át AI által generáltnak jelölték",
+      "url": "https://kreativ.hu/cikk/a-linkedin-bejegyzesek-tobb-mint-40-at-ai-altal-generaltnak-jeloltek",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A GPTZero friss jelentése szerint míg a közösségimédia-tartalmak nagyjából 20 százaléka készül mesterséges intelligenciával, a LinkedInen kétszer ennyi az AI slop.",
+      "fullSummary": "A GPTZero friss jelentése szerint míg a közösségimédia-tartalmak nagyjából 20 százaléka készül mesterséges intelligenciával, a LinkedInen kétszer ennyi az AI slop.",
+      "tags": [
+        "AI",
+        "Linkedin",
+        "Media"
+      ],
+      "rawTags": [
+        "mesterseges-intelligencia",
+        "linkedin",
+        "ai",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-zulfugarkarimov-334401490-20261208-920-690-90-zc.webp",
+      "author": "F. V.",
+      "category": "",
+      "publishedAt": "2026-12-08T14:58:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-09T16:26:45Z",
+      "enrichAttempts": 1
+    },
+    {
       "id": "08358c87",
-      "title": "Távozik a WWF Magyarország kommunikációs és forrásteremtési igazgatója, Klacsán Csaba",
+      "title": "Elköszönt a WWF Magyarország kommunikációs és forrásteremtési igazgatója, Klacsán Csaba",
       "url": "https://kreativ.hu/cikk/wwf-magyarorszag-kommunikacios-es-forrasteremtesi-igazgato-klacsan-csaba",
       "source": "kreativ",
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Október végén elköszönt a WWF Magyarországtól Klacsán Csaba, aki 2019 óta kommunikációs vezetőként, majd 2021-től kommunikációs és forrásteremtési igazgatóként támogatta a szervezet munkáját és…",
-      "fullSummary": "Október végén elköszönt a WWF Magyarországtól Klacsán Csaba, aki 2019 óta kommunikációs vezetőként, majd 2021-től kommunikációs és forrásteremtési igazgatóként támogatta a szervezet munkáját és küldetését.",
+      "fullSummary": "Október végén elköszönt a WWF Magyarországtól Klacsán Csaba, aki 2019 óta kommunikációs vezetőként, majd 2021-től kommunikációs és forrásteremtési igazgatóként támogatta a szervezet munkáját és…",
       "tags": [
         "Wwf",
         "Kommunikacios Igazgato",
-        "Advertising",
-        "Careers"
+        "Advertising"
       ],
       "rawTags": [
         "wwf",
@@ -96,7 +490,7 @@
         "magyar-katolikus-radio",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/s/t/u/d/i/studio-iris-podcast-7876792-1920-20261208-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/s/t/u/d/i/studio-iris-podcast-7876792-1920-20261208-690-920-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-08T12:13:00Z",
@@ -125,7 +519,7 @@
         "indamedia",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/v/a/s/z/i/vaszilym-20261208-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/v/a/s/z/i/vaszilym-20261208-690-920-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-08T11:11:00Z",
@@ -196,7 +590,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Bár a hagyományos televíziózás visszaszorulóban van, maga a tévés logika nem tűnt el, sőt, ma már bizonyos értelemben az internetet és a videómegosztókat is uralja. Guld Ádám médiakutatóval arról…",
-      "fullSummary": "Bár a hagyományos televíziózás visszaszorulóban van, maga a tévés logika nem tűnt el, sőt, ma már bizonyos értelemben az internetet és a videómegosztókat is uralja. Guld Ádám médiakutatóval arról beszélgettünk, hogyan alakult át a tartalomfogyasztásunk a háttérben szóló tévéműsoroktól a Z generáció telefonhasználati szokásain át addig, hogy egyáltalán kérdésként merüljön fel: mi mentheti meg a tévés műsorgyártást a következő évtizedekben.",
+      "fullSummary": "Bár a hagyományos televíziózás visszaszorulóban van, maga a tévés logika nem tűnt el, sőt, ma már bizonyos értelemben az internetet és a videómegosztókat is uralja. Guld Ádám médiakutatóval arról…",
       "tags": [
         "Online",
         "Film & TV",
@@ -268,7 +662,7 @@
         "ort",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/t/a/r/s/s/tarsszab-talalkozo-2-png0-20261207-791-59325-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/t/a/r/s/s/tarsszab-talalkozo-2-png0-20261207-44625-595-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-07T14:25:00Z",
@@ -284,7 +678,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Pirosra cserélte jellegzetes türkiz színét a Nosalty. Az új arculat tükrözi azt a változást is, amelyen a Central Médiacsoport gasztromagazinja az elmúlt években keresztülment: a bevált receptek…",
-      "fullSummary": "Pirosra cserélte jellegzetes türkiz színét a Nosalty. Az új arculat tükrözi azt a változást is, amelyen a Central Médiacsoport gasztromagazinja az elmúlt években keresztülment: a bevált receptek mellett ma már bemutat új sütési-főzési trendeket és alapanyagokat, saját videósorozatokat gyárt, valamint közösségi programokra hívja olvasóit.",
+      "fullSummary": "Pirosra cserélte jellegzetes türkiz színét a Nosalty. Az új arculat tükrözi azt a változást is, amelyen a Central Médiacsoport gasztromagazinja az elmúlt években keresztülment: a bevált receptek…",
       "tags": [
         "Arculatvaltas",
         "Nosalty",
@@ -296,7 +690,7 @@
         "nosalty",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/0/1/-/2/0/01-20261207-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/0/1/-/2/0/01-20261207-690-920-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-07T14:17:00Z",
@@ -312,7 +706,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A januártól visszatérő reklámadó többletköltségeit a médiavállalkozások részben vagy egészben háríthatják át a hirdetőkre ez pedig átrendezheti a médiapiacot - véli a Niveus tanácsadó cég, amely tíz…",
-      "fullSummary": "A januártól visszatérő reklámadó többletköltségeit a médiavállalkozások részben vagy egészben háríthatják át a hirdetőkre ez pedig átrendezheti a médiapiacot - véli a Niveus tanácsadó cég, amely tíz ország gyakorlatát vetette össze a hazaival.",
+      "fullSummary": "A januártól visszatérő reklámadó többletköltségeit a médiavállalkozások részben vagy egészben háríthatják át a hirdetőkre ez pedig átrendezheti a médiapiacot - véli a Niveus tanácsadó cég, amely tíz…",
       "tags": [
         "Advertising",
         "Media",
@@ -326,7 +720,7 @@
         "niveus",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-210030546-jpeg-20261207-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-210030546-jpeg-20261207-54975-733-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-07T14:05:00Z",
@@ -336,13 +730,13 @@
     },
     {
       "id": "64ed53f1",
-      "title": "A YouTube kizárja a teljesen AI-generált zenéket a jogdíjkifizetésekből",
+      "title": "A YouTube is kizárja a teljesen AI-generált zenéket a jogdíjkifizetésekből",
       "url": "https://kreativ.hu/cikk/a-youtube-is-kizarja-a-teljesen-ai-generalt-zeneket-a-jogdijkifizetesekbol",
       "source": "kreativ",
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A mesterséges intelligenciával teljes egészében előállított zeneszámok után a jövőben nem fizet előfizetői jogdíjat a YouTube. A platform emellett olyan technológiát vezet be, amellyel az előadók…",
-      "fullSummary": "A mesterséges intelligenciával teljes egészében előállított zeneszámok után a jövőben nem fizet előfizetői jogdíjat a YouTube. A platform emellett olyan technológiát vezet be, amellyel az előadók felismerhetik, ha valaki mesterséges intelligencia segítségével engedély nélkül klónozta az énekhangjukat. A lépéssel a Spotify és más streamingplatformok után a YouTube is szigorúbb intézkedéseket vezet be az AI-generált zenékkel szemben.",
+      "fullSummary": "A mesterséges intelligenciával teljes egészében előállított zeneszámok után a jövőben nem fizet előfizetői jogdíjat a YouTube. A platform emellett olyan technológiát vezet be, amellyel az előadók…",
       "tags": [
         "Music",
         "AI",
@@ -361,7 +755,7 @@
         "streamingplatform",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/m/a/r/c/i/marcin-sajur-adytk46ytzi-unsplash0-20261207-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/m/a/r/c/i/marcin-sajur-adytk46ytzi-unsplash0-20261207-690-920-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-07T13:24:00Z",
@@ -450,7 +844,7 @@
         "stream",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-334487622-jpeg-20261207-54975-733-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-334487622-jpeg-20261207-920-690-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-07T10:56:00Z",
@@ -11581,356 +11975,6 @@
       "publishedAt": "2026-10-09T05:55:08Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-10T03:24:34Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "0754d617",
-      "title": "Ōura — Wear Your Best Life",
-      "url": "https://theinspiration.com/2026/10/oura-wear-your-best-life/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Ōura challenges the one-size-fits-all idea of wellness by celebrating the many different ways people live their best lives. Instead of relying on AI-generated visuals, the campaign brings its message to life through a handcrafted miniature…",
-      "fullSummary": "Ōura challenges the one-size-fits-all idea of wellness by celebrating the many different ways people live their best lives. Instead of relying on AI-generated visuals, the campaign brings its message to life through a handcrafted miniature city in Prague, where real performers’ hands become the characters navigating everyday life. With intricate sets, tiny working details and […] The post Ōura — Wear Your Best Life appeared first on…",
-      "tags": [
-        "Advertising",
-        "AI",
-        "Campaigns"
-      ],
-      "rawTags": [
-        "Advertising"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/oura-bts-7-750x536.webp",
-      "author": "René Kammersgaard",
-      "category": "Advertising",
-      "publishedAt": "2026-10-09T05:39:33Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-10T03:24:34Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "f0953bf0",
-      "title": "Street Fighter picks a fight with London’s street signs",
-      "url": "https://www.famouscampaigns.com/2026/10/street-fighter-picks-a-fight-with-londons-street-signs/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Street Fighter has found a handy shortcut to promoting its new film: London already has half the title on its street signs. Images shared by Paramount on its Instagram feed show signs for Oxford Street, Regent Street, Baker Street and King…",
-      "fullSummary": "Street Fighter has found a handy shortcut to promoting its new film: London already has half the title on its street signs. Images shared by Paramount on its Instagram feed show signs for Oxford Street, Regent Street, Baker Street and King Street with “Fighter” added beneath “Street” in the franchise’s distinctive orange lettering. The familiar […]",
-      "tags": [
-        "COOH",
-        "Entertainment",
-        "Film & TV",
-        "Social Media"
-      ],
-      "rawTags": [
-        "COOH",
-        "Entertainment"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/street-fighter-video-FC.mp4",
-      "author": "Staff",
-      "category": "COOH",
-      "publishedAt": "2026-10-08T17:21:10Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "4dbc210b",
-      "title": "Dalszerzők napja: az AI-zenék szabályozását sürgeti az Artisjus és az EJI",
-      "url": "https://kreativ.hu/cikk/dalszerzok-napja-generativ-ai-manifeszto-zene-artisjus-eji",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A zenegenerátorok betanítását és a megnevezett művészek utánzását is engedélyhez kötné az Artisjus és az Előadóművészi Jogvédő Iroda (EJI) közös AI Manifesztója. A mai dalszerzők napjára időzített…",
-      "fullSummary": "A zenegenerátorok betanítását és a megnevezett művészek utánzását is engedélyhez kötné az Artisjus és az Előadóművészi Jogvédő Iroda (EJI) közös AI Manifesztója. A mai dalszerzők napjára időzített…",
-      "tags": [
-        "Artisjus",
-        "Brody Janos",
-        "AI",
-        "Dalszerzok Napja",
-        "Eji",
-        "Popkult"
-      ],
-      "rawTags": [
-        "artisjus",
-        "brody-janos",
-        "ai",
-        "dalszerzok-napja",
-        "eji",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/b/r/o/d/y/brody-janos-kredit-edocs-balint-bb-pictures-0-20261008-920-690-90-zc.webp",
-      "author": "L. B.",
-      "category": "",
-      "publishedAt": "2026-10-08T15:10:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "d88e64e2",
-      "title": "Hont András lett az Index vezérigazgatója",
-      "url": "https://kreativ.hu/cikk/indamedia-hont-andras-bokor-klara-vezetovaltas",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az Indamedia közleményeben tudatta, hogy átalakul a cégcsoport vezetése. Starcz Ákos új feladatkörben folytatja, az Index.hu Zrt. vezérigazgatói feladatait Hont András veszi át. Az Index…",
-      "fullSummary": "Az Indamedia közleményeben tudatta, hogy átalakul a cégcsoport vezetése. Starcz Ákos új feladatkörben folytatja, az Index.hu Zrt. vezérigazgatói feladatait Hont András veszi át. Az Index…",
-      "tags": [
-        "Vezetovaltas",
-        "Indamedia",
-        "Indanext",
-        "Media"
-      ],
-      "rawTags": [
-        "vezetovaltas",
-        "indamedia",
-        "indanext",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/3/3/9/7/6/339766330-527880186216514-766684283514361935-n-1-png-0-20261008-462-75-617-90-zc.webp",
-      "author": "Kreatív,Sz. Sz.",
-      "category": "",
-      "publishedAt": "2026-10-08T13:52:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "83f60eef",
-      "title": "Subway serves up a taste of getting your own way",
-      "url": "https://www.famouscampaigns.com/2026/10/subway-serves-up-a-taste-of-getting-your-own-way/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Subway is turning highly specific sandwich orders into a broader licence to be demanding in “Get Your Own Way”, a new EMEA campaign created by Saatchi & Saatchi. A series of TV spots follow customers whose confidence spills beyond the…",
-      "fullSummary": "Subway is turning highly specific sandwich orders into a broader licence to be demanding in “Get Your Own Way”, a new EMEA campaign created by Saatchi & Saatchi. A series of TV spots follow customers whose confidence spills beyond the sandwich counter: changing the channel during football at the pub, or stopping for supermarket essentials […]",
-      "tags": [
-        "ALL",
-        "Campaigns",
-        "Film & TV"
-      ],
-      "rawTags": [
-        "ALL"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/subway_-_get_your_own_way_driving_instructor-720p.mp4",
-      "author": "James Herring",
-      "category": "ALL",
-      "publishedAt": "2026-10-08T13:45:38Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "acbad8c5",
-      "title": "Megkezdte működését az új Médiatanács – nyilvánossá teszi a voksokat",
-      "url": "https://kreativ.hu/cikk/megkezdte-mukodeset-az-uj-mediatanacs-nyilvanossa-teszi-a-voksokat",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Új ügyrendet fogadott el első ülésén a Polyák Gábor vezette Médiatanács: a név szerinti szavazási eredmények és a különvélemények is nyilvánosak lesznek. A testület a napirendjén szereplő lejáró…",
-      "fullSummary": "Új ügyrendet fogadott el első ülésén a Polyák Gábor vezette Médiatanács: a név szerinti szavazási eredmények és a különvélemények is nyilvánosak lesznek. A testület a napirendjén szereplő lejáró…",
-      "tags": [
-        "Nmhh",
-        "Mediatanacs",
-        "Polyak Gabor",
-        "Media"
-      ],
-      "rawTags": [
-        "nmhh",
-        "mediatanacs",
-        "polyak-gabor",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/m/t/-/u/l/mt-ules-1006-nmhh-0-20261008-690-920-90-zc.webp",
-      "author": "L. B.",
-      "category": "",
-      "publishedAt": "2026-10-08T12:51:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "37943e69",
-      "title": "Ki marad a virális videó után? – beszámoló az első Community Culture eseményről",
-      "url": "https://kreativ.hu/cikk/the-good-persona-community-culture-beszamolo",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Mit ér a virális videó, ha nem marad utána közösség, és mit számláz egy ügynökség, ha az AI felgyorsítja a munkáját? A The Good Persona által szervezett Community Culture eseményen a márkaépítés…",
-      "fullSummary": "Mit ér a virális videó, ha nem marad utána közösség, és mit számláz egy ügynökség, ha az AI felgyorsítja a munkáját? A The Good Persona által szervezett Community Culture eseményen a márkaépítés…",
-      "tags": [
-        "Advertising",
-        "AI",
-        "Agencies",
-        "Branding"
-      ],
-      "rawTags": [
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/t/g/p/-/c/tgp-cc-15-20261008-920-690-90-zc.webp",
-      "author": "Lakos Boglárka",
-      "category": "",
-      "publishedAt": "2026-10-08T10:21:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "13354ab6",
-      "title": "„A hiányzó nevezés az egész szakmának veszteség” – Prizma zsűrielnöki páros interjú",
-      "url": "https://kreativ.hu/cikk/a-hianyzo-nevezes-az-egesz-szakmanak-veszteseg-prizma-2026-zsurielnok-interju-hives-beata-horvath-magyary-voljc-nora",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A Kreatív által 2009-ben indított Prizma PR-verseny a kiemelkedő hazai PR-megoldásokat ismeri el; idei két zsűrielnöke Híves Beáta, a Next9 Communications társalapítója és ügyvezető igazgatója,…",
-      "fullSummary": "A Kreatív által 2009-ben indított Prizma PR-verseny a kiemelkedő hazai PR-megoldásokat ismeri el; idei két zsűrielnöke Híves Beáta, a Next9 Communications társalapítója és ügyvezető igazgatója,…",
-      "tags": [
-        "Prizma Kreativ PR Dij",
-        "Verseny",
-        "Awards"
-      ],
-      "rawTags": [
-        "prizma-kreativ-pr-dij",
-        "verseny"
-      ],
-      "image": "https://kreativ.hu/img-cache/p/r/i/z/m/prizma-poszt-1080x1080px-png-0-20261008-920-690-90-zc.webp",
-      "author": "Lakos Boglárka",
-      "category": "",
-      "publishedAt": "2026-10-08T07:24:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "23bc6907",
-      "title": "Disney+ — Hu Dis?",
-      "url": "https://theinspiration.com/2026/10/disney-hu-dis/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Disney+ chopped up its iconic logo to create a simple visual joke: combining Hulu’s “Hu” with Disney’s “Dis” to form “Hu Dis?” — a playful way of telling Canadians that Hulu shows are now available on Disney+. By letting its instantly…",
-      "fullSummary": "Disney+ chopped up its iconic logo to create a simple visual joke: combining Hulu’s “Hu” with Disney’s “Dis” to form “Hu Dis?” — a playful way of telling Canadians that Hulu shows are now available on Disney+. By letting its instantly recognisable brand assets do all the talking, the campaign turns a tiny logo hack […]",
-      "tags": [
-        "Advertising",
-        "Branding"
-      ],
-      "rawTags": [
-        "Advertising"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/Hu-Dis-750x536.webp",
-      "author": "René Kammersgaard",
-      "category": "Advertising",
-      "publishedAt": "2026-10-08T06:59:42Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "fc96cea8",
-      "title": "Aritzia — Super Giant Puff",
-      "url": "https://theinspiration.com/2026/10/aritzia-super-giant-puff/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Aritzia turned its cult Super Puff jacket into a giant New York installation to launch an upgrade to the iconic product. By making the jacket enormous, the brand transformed a technical product benefit — more warmth with less weight — into…",
-      "fullSummary": "Aritzia turned its cult Super Puff jacket into a giant New York installation to launch an upgrade to the iconic product. By making the jacket enormous, the brand transformed a technical product benefit — more warmth with less weight — into something impossible to miss. The simple act of scaling up the product turned a […]",
-      "tags": [
-        "Advertising",
-        "Branding"
-      ],
-      "rawTags": [
-        "Advertising"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/Skaermbillede-2026-10-08-kl.-08.57.29-750x536.webp",
-      "author": "René Kammersgaard",
-      "category": "Advertising",
-      "publishedAt": "2026-10-08T06:58:20Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-09T03:26:02Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "9e704f1d",
-      "title": "Közös gondolkodásra hívja a szakmát az Artificial Group",
-      "url": "https://kreativ.hu/cikk/artificial-group-kovacs-andras-peter-szakmai-beszelgetes",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Október végére szakmai beszélgetést szervez Kovács András Péter, az Artificial Group stratégiai vezetője, amelyen ügyfél- és ügynökségi oldali szakemberekkel vitatnák meg a reklámipar előtt álló…",
-      "fullSummary": "Október végére szakmai beszélgetést szervez Kovács András Péter, az Artificial Group stratégiai vezetője, amelyen ügyfél- és ügynökségi oldali szakemberekkel vitatnák meg a reklámipar előtt álló…",
-      "tags": [
-        "Artificial Group",
-        "Kovacs Andras Peter",
-        "Szakmai Beszelgetes",
-        "Advertising",
-        "Agencies",
-        "Strategy"
-      ],
-      "rawTags": [
-        "artificial-group",
-        "kovacs-andras-peter",
-        "szakmai-beszelgetes",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/k/o/v/a/c/kovacs-andras-peter-artificial-group-jpeg-0-20261007-451-5-602-90-zc.webp",
-      "author": "T. R.",
-      "category": "",
-      "publishedAt": "2026-10-07T14:33:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-08T03:25:52Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "7c619b50",
-      "title": "Sour Patch Kids tear into Oreo’s billboards",
-      "url": "https://www.famouscampaigns.com/2026/10/sour-patch-kids-tear-into-oreos-billboards-in-first-uk-ad-campaign/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Sour Patch Kids are making their UK advertising debut by destroying someone else’s ads. Created by VCCP, ‘Not As Sweet As They Look’ sees the sweets attack neighbouring Oreo posters in London and Bristol. Four special-build sites take the…",
-      "fullSummary": "Sour Patch Kids are making their UK advertising debut by destroying someone else’s ads. Created by VCCP, ‘Not As Sweet As They Look’ sees the sweets attack neighbouring Oreo posters in London and Bristol. Four special-build sites take the brands’ social media feud onto the streets, turning the Sour Patch Kids’ habit of roasting Oreo […]",
-      "tags": [
-        "Advertising",
-        "Food & Drink",
-        "OOH"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Food & Drink",
-        "OOH"
-      ],
-      "image": null,
-      "author": "Staff",
-      "category": "Advertising",
-      "publishedAt": "2026-10-07T14:16:26Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-08T03:25:52Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "a299aa77",
-      "title": "Visit Sweden — The Introvert Travel Agency",
-      "url": "https://theinspiration.com/2026/10/visit-sweden-the-introvert-travel-agency/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Visit Sweden has opened The Introvert Travel Agency – a travel agency for people who would rather skip the small talk. The idea builds on research showing that 67% of travelers prefer destinations where social interaction is optional, and…",
-      "fullSummary": "Visit Sweden has opened The Introvert Travel Agency – a travel agency for people who would rather skip the small talk. The idea builds on research showing that 67% of travelers prefer destinations where social interaction is optional, and that 53% would pay extra for peace, privacy and fewer crowds. Through an online booking platform […]",
-      "tags": [
-        "Advertising",
-        "Agencies"
-      ],
-      "rawTags": [
-        "Advertising"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/visit-sweden-introvert-travel-agency-1-750x536.webp",
-      "author": "Daniel Ingvartsen",
-      "category": "Advertising",
-      "publishedAt": "2026-10-07T13:18:50Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-08T03:25:52Z",
       "enrichAttempts": 0
     }
   ]
