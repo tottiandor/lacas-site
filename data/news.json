@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:26:45Z",
+  "generatedAt": "2026-12-10T17:58:57Z",
   "itemCount": 400,
   "sources": [
     {
@@ -50,6 +50,251 @@
   ],
   "items": [
     {
+      "id": "93c340f6",
+      "title": "Magyar AI-fejlesztést díjaztak a kínai audiovizuális iparág innovációs versenyén",
+      "url": "https://kreativ.hu/cikk/magyar-ai-fejlesztest-dijaztak-a-kinai-audiovizualis-iparag-innovacios-versenyen",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Harmadik díjat kapott a magyar tulajdonú E-Group pekingi leányvállalata, a Yigu a kínai Hunan tartomány Malanshan Kupa innovációs és vállalkozói versenyén. A VisionCraft nevű platform a mesterséges…",
+      "fullSummary": "Harmadik díjat kapott a magyar tulajdonú E-Group pekingi leányvállalata, a Yigu a kínai Hunan tartomány Malanshan Kupa innovációs és vállalkozói versenyén. A VisionCraft nevű platform a mesterséges intelligenciával előállított filmes tartalmak gyártását és minőségellenőrzését támogatja, elsősorban a mikrodrámák piacán.",
+      "tags": [
+        "Media",
+        "Popkult",
+        "Verseny",
+        "AI"
+      ],
+      "rawTags": [
+        "media",
+        "popkult",
+        "verseny"
+      ],
+      "image": "https://kreativ.hu/img-cache/v/i/s/i/o/visioncraft010-20261210-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-10T15:33:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-10T17:58:57Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "c982597b",
+      "title": "AOTY CEE: magyar ügynökségek is versenyezhetnek a Campaign új regionális díjaiért",
+      "url": "https://kreativ.hu/cikk/aoty-cee-magyar-ugynoksegek-is-versenyezhetnek-a-campaign-uj-regionalis-dijaiert",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Megnyílt a nevezés a Campaign Agency of the Year CEE 2027-es versenyére, amelyen magyar, cseh, lengyel, román és szlovák ügynökségek, produkciós cégek és kommunikációs szakemberek indulhatnak. A 25…",
+      "fullSummary": "Megnyílt a nevezés a Campaign Agency of the Year CEE 2027-es versenyére, amelyen magyar, cseh, lengyel, román és szlovák ügynökségek, produkciós cégek és kommunikációs szakemberek indulhatnak. A 25 regionális kategóriából 18-nak van közvetlen megfelelője a Campaign globális díjprogramjában. Az eredményhirdetést márciusban, Budapesten tartják.",
+      "tags": [
+        "Verseny",
+        "Campaigns",
+        "Advertising",
+        "Agencies",
+        "Awards"
+      ],
+      "rawTags": [
+        "verseny",
+        "campaign",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/o/t/y/-/aoty-cee-2027-press-16x9-50-20261210-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-10T14:53:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-10T17:58:57Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "6307dc77",
+      "title": "Magyarok a világ filmiparában – elindult a CineMap Hungary interaktív térképe",
+      "url": "https://kreativ.hu/cikk/magyarok-a-vilag-filmiparaban-elindult-a-cinemap-hungary-interaktiv-terkepe",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "CineMap Hungary néven indított digitális kutatási és ismeretterjesztő platformot a Nemzeti Filmintézet (NFI). A magyar és angol nyelven elérhető adatbázis több mint hétszáz filmes életútján keresztül…",
+      "fullSummary": "CineMap Hungary néven indított digitális kutatási és ismeretterjesztő platformot a Nemzeti Filmintézet (NFI). A magyar és angol nyelven elérhető adatbázis több mint hétszáz filmes életútján keresztül mutatja be, hogyan járultak hozzá a Magyarországról elvándorolt alkotók a nemzetközi filmipar fejlődéséhez.",
+      "tags": [
+        "Filmipar",
+        "Interaktiv Terkep",
+        "Magyar Film",
+        "Nfi",
+        "Media",
+        "Popkult"
+      ],
+      "rawTags": [
+        "filmipar",
+        "interaktiv-terkep",
+        "magyar-film",
+        "nfi",
+        "media",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/c/i/n/e/m/cinemap-nfi-filmarchivum-20261210-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-10T13:51:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-10T17:58:57Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "6101675b",
+      "title": "Pert vesztett a Meta a Facebook és az Instagram célzott hirdetéseinek adatkezelése miatt",
+      "url": "https://kreativ.hu/cikk/pert-vesztett-a-meta-a-facebook-es-az-instagram-celzott-hirdeteseinek-adatkezelese-miatt",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Az Európai Unió Törvényszéke jogszerűnek ítélte az Európai Adatvédelmi Testület 2023-as határozatát, amely korlátozta a Facebook- és Instagram-felhasználók személyes adatainak hirdetési célú…",
+      "fullSummary": "Az Európai Unió Törvényszéke jogszerűnek ítélte az Európai Adatvédelmi Testület 2023-as határozatát, amely korlátozta a Facebook- és Instagram-felhasználók személyes adatainak hirdetési célú kezelését. A döntés a Meta korábbi adatkezelési gyakorlatára vonatkozik, nem jelenti a személyre szabott hirdetések általános betiltását.",
+      "tags": [
+        "Facebook",
+        "Meta",
+        "Adatkezeles",
+        "Social Media",
+        "Hirdetesek",
+        "Advertising"
+      ],
+      "rawTags": [
+        "facebook",
+        "meta",
+        "adatkezeles",
+        "instagram",
+        "hirdetesek",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-1775494499-jpeg-20261210-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-10T12:47:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-10T17:58:57Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "90e178c8",
+      "title": "Médiaügynökség híján elmaradhatnak a Visit Hungary év eleji országimázskampányai",
+      "url": "https://kreativ.hu/cikk/mediaugynokseg-hijan-elmaradhatnak-a-visit-hungary-ev-eleji-orszagimazs-kampanyai",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Visszavonta a médiaügynökségi és piackutatási feladatokra kiírt közbeszerzését a Visit Hungary. A Magyar Turisztikai Ügynökséghez tartozó társaság az új partner kiválasztásáig nem indít külső…",
+      "fullSummary": "Visszavonta a médiaügynökségi és piackutatási feladatokra kiírt közbeszerzését a Visit Hungary. A Magyar Turisztikai Ügynökséghez tartozó társaság az új partner kiválasztásáig nem indít külső médiaügynökségi közreműködést igénylő kampányokat. A tender kiírását a New Land Media körül kialakult pénzügyi és jogi helyzettel indokolták.",
+      "tags": [
+        "Orszagimazs",
+        "Visit Hungary",
+        "Advertising",
+        "Agencies",
+        "Media"
+      ],
+      "rawTags": [
+        "orszagimazs",
+        "visit-hungary",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-247811965-jpeg0-20261210-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-10T12:27:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-10T17:58:57Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "79e44a35",
+      "title": "Újra Cannes-ba juthatnak a fiatal magyar kreatívok - indul a YCL válogatója!",
+      "url": "https://kreativ.hu/cikk/ujra-cannes-ba-juthatnak-a-fiatal-magyar-kreativok-indul-a-ycl-valogatoja",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Hat kategóriában várja a fiatal kommunikációs és marketingszakemberek jelentkezését a Magyarországi Kommunikációs Ügynökségek Szövetsége (MAKSZ). A hazai válogató győztesei a 2027. június 21–25.…",
+      "fullSummary": "Hat kategóriában várja a fiatal kommunikációs és marketingszakemberek jelentkezését a Magyarországi Kommunikációs Ügynökségek Szövetsége (MAKSZ). A hazai válogató győztesei a 2027. június 21–25. között megrendezett Cannes Lions International Festival of Creativity keretében képviselhetik Magyarországot.",
+      "tags": [
+        "Maksz",
+        "Awards",
+        "Young Cannes Lions",
+        "Advertising",
+        "Verseny",
+        "Agencies"
+      ],
+      "rawTags": [
+        "maksz",
+        "nevezes",
+        "young-cannes-lions",
+        "reklam",
+        "verseny"
+      ],
+      "image": "https://kreativ.hu/img-cache/s/z/i/n/e/szines-young-lions-versenyplakat-oroszlannal-png0-20261210-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-10T10:27:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-10T17:58:57Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "e1bae3a1",
+      "title": "Sticky-vel kampányol az online bántalmazás ellen a Safer Internet Center",
+      "url": "https://kreativ.hu/cikk/sticky-vel-kampanyol-az-online-bantalmazas-ellen-a-safer-internet-center",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Négy videóban mutatja be az online bántalmazás különböző formáit a Nemzetközi Gyermekmentő Szolgálat által működtetett Safer Internet Center. A közösségimédia-kampányban a mesterséges…",
+      "fullSummary": "Négy videóban mutatja be az online bántalmazás különböző formáit a Nemzetközi Gyermekmentő Szolgálat által működtetett Safer Internet Center. A közösségimédia-kampányban a mesterséges intelligenciával előállított képekkel való visszaélésekkel is foglalkoznak.",
+      "tags": [
+        "Safer Internet Program",
+        "Online Zaklatas",
+        "Cyberbullying",
+        "Advertising",
+        "Popkult",
+        "Campaigns"
+      ],
+      "rawTags": [
+        "safer-internet-program",
+        "online-zaklatas",
+        "cyberbullying",
+        "reklam",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/p/l/a/k/a/plakat-saferinternet-png0-20261210-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-10T10:25:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-10T17:58:57Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "c0dd1503",
+      "title": "Pizsamaparti, galambok és babevés – ezt jósolja 2027-re a Pinterest",
+      "url": "https://kreativ.hu/cikk/pinterest-trend-2027",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Pinterest éves trendelőrejelzése szerint a háztartásokra nehezedő anyagi nyomás az emberek mood boardjain is megmutatkozhat. A Pinterest Predicts 2027-re huszonegy nemzetközi trendet jósolt meg,…",
+      "fullSummary": "A Pinterest éves trendelőrejelzése szerint a háztartásokra nehezedő anyagi nyomás az emberek mood boardjain is megmutatkozhat. A Pinterest Predicts 2027-re huszonegy nemzetközi trendet jósolt meg, köztük a babevést, a felnőtt ottalvós bulikat és a madárszerű öltözködést.",
+      "tags": [
+        "Trend",
+        "Pinterest",
+        "2027",
+        "Popkult"
+      ],
+      "rawTags": [
+        "trend",
+        "pinterest",
+        "2027",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-cottonbro-47529970-20261209-920-690-90-zc.webp",
+      "author": "F. V.",
+      "category": "",
+      "publishedAt": "2026-12-10T09:15:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-10T17:58:57Z",
+      "enrichAttempts": 1
+    },
+    {
       "id": "c6f3ffb2",
       "title": "Dudás Gergely újságírót, az Index volt főszerkesztőjét választották az MTI vezérigazgatójának",
       "url": "https://kreativ.hu/cikk/mti-vezerigazgato-valasztas-dudas-gergely-fkt-hirugynokseg",
@@ -57,7 +302,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Dudás Gergely meghallgatásán az MTI megújítását, a tény- és adatalapú újságírás megerősítését, a szakpolitikai témák nagyobb arányú megjelenítését és a nyilvánosság közvetlen elérésének bővítését…",
-      "fullSummary": "Dudás Gergely meghallgatásán az MTI megújítását, a tény- és adatalapú újságírás megerősítését, a szakpolitikai témák nagyobb arányú megjelenítését és a nyilvánosság közvetlen elérésének bővítését nevezte fontos feladatnak. Úgy látja, a hírügynökség jelenleg alulfinanszírozott és létszámhiányos, újjászervezéséhez pedig új intézményi kultúrára és többletforrásokra is szükség lehet.",
+      "fullSummary": "Dudás Gergely meghallgatásán az MTI megújítását, a tény- és adatalapú újságírás megerősítését, a szakpolitikai témák nagyobb arányú megjelenítését és a nyilvánosság közvetlen elérésének bővítését…",
       "tags": [
         "Mti",
         "Politics",
@@ -75,7 +320,7 @@
         "fkt",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/d/u/d/a/s/dudas10-20261209-800-600-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/d/u/d/a/s/dudas10-20261209-4515-602-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-09T15:35:00Z",
@@ -117,7 +362,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Médiatanács december 7-i ülésén több műsorról megállapította, hogy a médiaszolgáltatók a szükségesnél alacsonyabb korhatár-kategóriába sorolták. Az ülésen elhangzott: a besorolás határait olykor a…",
-      "fullSummary": "A Médiatanács december 7-i ülésén több műsorról megállapította, hogy a médiaszolgáltatók a szükségesnél alacsonyabb korhatár-kategóriába sorolták. Az ülésen elhangzott: a besorolás határait olykor a hallgatottság növeléséért lépik át, ami megengedhetetlen. A testület olyan mértékű bírságokat szabott ki, amelyeknek már lehet visszatartó erejük, és rászoríthatják az érintetteket a korhatár-kategóriák helyes alkalmazására.",
+      "fullSummary": "A Médiatanács december 7-i ülésén több műsorról megállapította, hogy a médiaszolgáltatók a szükségesnél alacsonyabb korhatár-kategóriába sorolták. Az ülésen elhangzott: a besorolás határait olykor a…",
       "tags": [
         "Birsag",
         "Tv2",
@@ -136,7 +381,7 @@
         "radio-1",
         "burkolt-reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/i/s/r/a/e/israel-palacio-y20jj-ddy9m-unsplash0-20261209-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/i/s/r/a/e/israel-palacio-y20jj-ddy9m-unsplash0-20261209-690-920-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-09T13:14:00Z",
@@ -203,7 +448,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Google év végi „Year in Search” összeállítása idén is a keresési trendek tükrében mutatja be, hogy mi keltette fel leginkább a felhasználók kíváncsiságát. A 2026-os lista ismét izgalmas lenyomatát…",
-      "fullSummary": "A Google év végi „Year in Search” összeállítása idén is a keresési trendek tükrében mutatja be, hogy mi keltette fel leginkább a felhasználók kíváncsiságát. A 2026-os lista ismét izgalmas lenyomatát adja az év meghatározó sporteseményeinek, közéleti történéseinek, kulturális és szórakoztatóipari trendjeinek, miközben a magyarok hétköznapi érdeklődéséről és kíváncsiságáról is sokat elárul.",
+      "fullSummary": "A Google év végi „Year in Search” összeállítása idén is a keresési trendek tükrében mutatja be, hogy mi keltette fel leginkább a felhasználók kíváncsiságát. A 2026-os lista ismét izgalmas lenyomatát…",
       "tags": [
         "Google",
         "Keresesi Trendek",
@@ -220,7 +465,7 @@
         "reklam",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/s/o/l/e/n/solen-feyissa-uwvjadvxw-c-unsplash-20261209-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/s/o/l/e/n/solen-feyissa-uwvjadvxw-c-unsplash-20261209-690-920-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-09T11:02:00Z",
@@ -265,7 +510,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A biometrikus adatok, a neurológiai mérések és a mesterséges intelligencia találkozása új korszakot nyit a reklámozásban: már nemcsak azt elemzi, hogyan reagáltunk egy üzenetre, hanem a várható…",
-      "fullSummary": "A biometrikus adatok, a neurológiai mérések és a mesterséges intelligencia találkozása új korszakot nyit a reklámozásban: már nemcsak azt elemzi, hogyan reagáltunk egy üzenetre, hanem a várható reakcióinkat is megpróbálhatja előre jelezni. Bár a „buy button”, vagyis az agyunkba rejtett vásárlási gomb igencsak távol áll a valóságtól, így is érdemes tisztázni: meddig mehet el a hirdető abban, hogy fürkésszen bennünket?",
+      "fullSummary": "A biometrikus adatok, a neurológiai mérések és a mesterséges intelligencia találkozása új korszakot nyit a reklámozásban: már nemcsak azt elemzi, hogyan reagáltunk egy üzenetre, hanem a várható…",
       "tags": [
         "Marketing",
         "Advertising",
@@ -281,7 +526,7 @@
         "neuroreklam",
         "biometrikus-adatok"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-21520010170-20261209-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-21520010170-20261209-690-920-90-zc.webp",
       "author": "Tiszóczi Roland",
       "category": "",
       "publishedAt": "2026-12-09T09:40:00Z",
@@ -357,7 +602,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Miközben a közösségi médiában sokszor a tökéletes családi ünnepek képe uralkodik, a valóságban a magyarok rugalmasabban kezelik a karácsonyt. A Yettel friss kutatása szerint alkalmazkodunk a menühöz,…",
-      "fullSummary": "Miközben a közösségi médiában sokszor a tökéletes családi ünnepek képe uralkodik, a valóságban a magyarok rugalmasabban kezelik a karácsonyt. A Yettel friss kutatása szerint alkalmazkodunk a menühöz, a programokhoz és egymás időbeosztásához is, az ajándékozás terén viszont továbbra sem szeretünk kompromisszumot kötni. Ebbe a sokszínűségbe illeszkedik a Yettel új pozíciója is: a cég már nemcsak mobilszolgáltatóként, hanem teljes otthoni és…",
+      "fullSummary": "Miközben a közösségi médiában sokszor a tökéletes családi ünnepek képe uralkodik, a valóságban a magyarok rugalmasabban kezelik a karácsonyt. A Yettel friss kutatása szerint alkalmazkodunk a menühöz,…",
       "tags": [
         "Kutatas",
         "Campaigns",
@@ -389,7 +634,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Megkezdődött szerda reggel a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázat azon hat indulójának meghallgatása, akinek az anyagát érvényesnek találta a tulajdonosi…",
-      "fullSummary": "Megkezdődött szerda reggel a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázat azon hat indulójának meghallgatása, akinek az anyagát érvényesnek találta a tulajdonosi jogokat gyakorló Független Közmédia Testület (FKT).",
+      "fullSummary": "Megkezdődött szerda reggel a Magyar Távirati Iroda Nonprofit Zrt. vezérigazgatói tisztségére kiírt pályázat azon hat indulójának meghallgatása, akinek az anyagát érvényesnek találta a tulajdonosi…",
       "tags": [
         "Mti",
         "Vezerigazgato",
@@ -408,7 +653,7 @@
         "fkt",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/m/t/i/-/u/mti-uj-logo-20261209-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/m/t/i/-/u/mti-uj-logo-20261209-690-920-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-09T08:16:00Z",
@@ -436,7 +681,7 @@
         "ai",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-zulfugarkarimov-334401490-20261208-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-zulfugarkarimov-334401490-20261208-690-920-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-08T14:58:00Z",
@@ -490,7 +735,7 @@
         "magyar-katolikus-radio",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/s/t/u/d/i/studio-iris-podcast-7876792-1920-20261208-690-920-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/s/t/u/d/i/studio-iris-podcast-7876792-1920-20261208-920-690-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-08T12:13:00Z",
@@ -11736,246 +11981,6 @@
       "datePrecise": true,
       "firstSeenAt": "2026-10-12T10:39:30Z",
       "enrichAttempts": 1
-    },
-    {
-      "id": "1720d90a",
-      "title": "Karrier: Lead Creative lett Tóth Máté az Artificial Groupnál",
-      "url": "https://kreativ.hu/cikk/karrier-lead-creative-lett-toth-mate-az-artificial-groupnal",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az előléptetése azután történt, hogy idén Lénárd Enikővel bronzérmet szereztek a Young Lions nemzetközi döntőjének Film kategóriájában. A Kreatív megkeresésére elmondta, hogyan készült az új…",
-      "fullSummary": "Az előléptetése azután történt, hogy idén Lénárd Enikővel bronzérmet szereztek a Young Lions nemzetközi döntőjének Film kategóriájában. A Kreatív megkeresésére elmondta, hogyan készült az új…",
-      "tags": [
-        "Artificial Group",
-        "Karrierhir",
-        "Eloleptetes",
-        "Advertising",
-        "Film & TV",
-        "Careers"
-      ],
-      "rawTags": [
-        "artificial-group",
-        "karrierhir",
-        "eloleptetes",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/w/l/f/3/3/wlf3323-1080-20261012-690-920-90-zc.webp",
-      "author": "Lakos Boglárka",
-      "category": "",
-      "publishedAt": "2026-10-12T09:16:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-12T10:39:30Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "4781bd99",
-      "title": "Visit Oslo turns its famous grump into a Christmas musical",
-      "url": "https://www.famouscampaigns.com/2026/10/visit-oslo-turns-its-famous-grump-into-a-christmas-musical/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Visit Oslo has brought back Halfdan, the deadpan local who spent 2024 telling tourists not to bother, and this time the city answers him in a Christmas musical. It’s Totally Even a City is a winter sequel to the film that asked whether…",
-      "fullSummary": "Visit Oslo has brought back Halfdan, the deadpan local who spent 2024 telling tourists not to bother, and this time the city answers him in a Christmas musical. It’s Totally Even a City is a winter sequel to the film that asked whether Oslo qualified as a city at all. Halfdan, again played by Bendik […]",
-      "tags": [
-        "Advertising",
-        "Travel",
-        "Film & TV",
-        "Music"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Travel"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/Its-totally-even-a-city.mp4",
-      "author": "James Herring",
-      "category": "Advertising",
-      "publishedAt": "2026-10-12T09:03:15Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-12T10:39:30Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "717dfa8d",
-      "title": "Trosits Balázs: Változó PR-es idők",
-      "url": "https://kreativ.hu/cikk/trosits-balazs-valtozo-pr-es-idok",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "„Az elmúlt hónapokban sokadszor fordult elő velem, hogy kiküldtem egy, a saját szakmai értékítéletem szerint érdekes, hírértékű céges sajtóanyagot, amire szinte automatikusan érkezett az adott…",
-      "fullSummary": "„Az elmúlt hónapokban sokadszor fordult elő velem, hogy kiküldtem egy, a saját szakmai értékítéletem szerint érdekes, hírértékű céges sajtóanyagot, amire szinte automatikusan érkezett az adott…",
-      "tags": [
-        "PR",
-        "PR Ugynokseg 1",
-        "Media",
-        "Sajtokapcsolat",
-        "Hirertek"
-      ],
-      "rawTags": [
-        "pr",
-        "pr-ugynokseg-1",
-        "sajto",
-        "sajtokapcsolat",
-        "hirertek",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/i/m/g/-/6/img-6040-20261012-225-75-301-90-zc.webp",
-      "author": "Trosits Balázs",
-      "category": "",
-      "publishedAt": "2026-10-11T05:13:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-12T10:39:30Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "a9f1e080",
-      "title": "A reklám- és médiaipar AI-megoldásait is várja a STRIX Award",
-      "url": "https://kreativ.hu/cikk/a-reklam-es-mediaipar-ai-megoldasait-is-varja-a-strix-award",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Idén második alkalommal érkezik a STRIX Award, a PPH Media mesterséges intelligenciával kapcsolatos hazai szakmai versenye. A reklám-, marketing- és médiaipari vállalkozások többek között AI-alapú…",
-      "fullSummary": "Idén második alkalommal érkezik a STRIX Award, a PPH Media mesterséges intelligenciával kapcsolatos hazai szakmai versenye. A reklám-, marketing- és médiaipari vállalkozások többek között AI-alapú…",
-      "tags": [
-        "Advertising",
-        "Verseny",
-        "Media",
-        "Digitalis",
-        "Awards",
-        "AI"
-      ],
-      "rawTags": [
-        "reklam",
-        "verseny",
-        "media",
-        "digitalis",
-        "award",
-        "ai",
-        "strix-award",
-        "strix"
-      ],
-      "image": "https://kreativ.hu/img-cache/n/y/i/t/o/nyito2-0-20261010-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-10T07:22:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-11T03:25:36Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "02aeabd5",
-      "title": "Alig érkezett panasz reklámokra Magyarországon – Európában viszont egyre több",
-      "url": "https://kreativ.hu/cikk/alig-erkezett-panasz-reklamokra-magyarorszagon-europaban-viszont-egyre-tobb",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Több mint 55 ezer reklámpanaszt kezeltek 2025-ben az európai önszabályozó szervezetek, miközben jelentősen nőtt a reklámok előzetes véleményezése iránti igény. Magyarországon mindössze 15 fogyasztói…",
-      "fullSummary": "Több mint 55 ezer reklámpanaszt kezeltek 2025-ben az európai önszabályozó szervezetek, miközben jelentősen nőtt a reklámok előzetes véleményezése iránti igény. Magyarországon mindössze 15 fogyasztói…",
-      "tags": [
-        "Advertising",
-        "Nmhh",
-        "Ort",
-        "Reklamjog",
-        "Reklamszabalyozas"
-      ],
-      "rawTags": [
-        "reklam",
-        "nmhh",
-        "ort",
-        "reklamjog",
-        "reklamszabalyozas"
-      ],
-      "image": "https://kreativ.hu/img-cache/f/e/s/z/u/feszultseg-a-retro-nappaliban-png-20261009-549-75-733-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-09T10:58:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-10T03:24:34Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "bf373abd",
-      "title": "Amerikában nyert szakmai díjat az Örvényesvölgy Fesztivál",
-      "url": "https://kreativ.hu/cikk/amerikaban-nyert-szakmai-dijat-az-orvenyesvolgy-fesztival",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Külföldön a fenntartható termékfejlesztésért, itthon a videós tartalomstratégiáért díjazták az Örvényesvölgy Fesztivált.",
-      "fullSummary": "Külföldön a fenntartható termékfejlesztésért, itthon a videós tartalomstratégiáért díjazták az Örvényesvölgy Fesztivált.",
-      "tags": [
-        "Innovacio",
-        "Fesztival",
-        "Rendezveny",
-        "Event",
-        "Popkult"
-      ],
-      "rawTags": [
-        "innovacio",
-        "fesztival",
-        "rendezveny",
-        "event",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/o/r/v/e/n/orvenyesvolgy-20261009-549-75-733-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-09T10:08:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-10T03:24:34Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "2fc5ee5a",
-      "title": "124 millió forinttal támogat hét új tévéfilmet a Nemzeti Filmintézet",
-      "url": "https://kreativ.hu/cikk/124-millio-forinttal-tamogat-het-uj-tevefilmet-a-nemzeti-filmintezet",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Öt dokumentumfilm és két animációs film gyártását támogatja a Nemzeti Filmintézet (NFI), összesen 124 millió forint értékben. A támogatott produkciók között az Artpool történetét, roma ökölvívók…",
-      "fullSummary": "Öt dokumentumfilm és két animációs film gyártását támogatja a Nemzeti Filmintézet (NFI), összesen 124 millió forint értékben. A támogatott produkciók között az Artpool történetét, roma ökölvívók…",
-      "tags": [
-        "Film & TV",
-        "Tevefilm",
-        "Nfi",
-        "Media"
-      ],
-      "rawTags": [
-        "televizio",
-        "tv",
-        "tevefilm",
-        "nfi",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/n/f/i/-/2/nfi-20261009-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-09T08:27:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-10T03:24:34Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "07fec2f3",
-      "title": "Ramp — Tony Stock: Pro Trader",
-      "url": "https://theinspiration.com/2026/10/ramp-tony-stock-pro-trader/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Ramp turned finance software into an unexpected love letter to skateboarding culture. When Tony Hawk finds himself targeted by the skate mafia, he enters witness protection and is hidden in the last place anyone would expect: a Wall Street…",
-      "fullSummary": "Ramp turned finance software into an unexpected love letter to skateboarding culture. When Tony Hawk finds himself targeted by the skate mafia, he enters witness protection and is hidden in the last place anyone would expect: a Wall Street trading floor, under the name Anthony Stock. Blending the “you look like Tony Hawk” meme with […] The post Ramp — Tony Stock: Pro Trader appeared first on THEINSPIRATION.COM .",
-      "tags": [
-        "Advertising"
-      ],
-      "rawTags": [
-        "Advertising"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/Skaermbillede-2026-10-09-kl.-07.52.29-750x536.webp",
-      "author": "René Kammersgaard",
-      "category": "Advertising",
-      "publishedAt": "2026-10-09T05:55:08Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-10T03:24:34Z",
-      "enrichAttempts": 0
     }
   ]
 }
