@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:58:57Z",
+  "generatedAt": "2026-12-11T19:21:37Z",
   "itemCount": 400,
   "sources": [
     {
@@ -50,6 +50,217 @@
   ],
   "items": [
     {
+      "id": "f1303cd0",
+      "title": "Elhunyt Lehoczky Attila, a VML Head of Art kollégája",
+      "url": "https://kreativ.hu/cikk/elhunyt-lehoczky-attila-a-vml-head-of-art-kollegaja",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "\"Mély szomorúsággal tudatjuk, hogy a Lehoczky Attila kollégánk váratlanul elhunyt. Több mint huszonöt évet töltött a hazai reklámszakmában, ebből közel másfél évtizedet velünk.\"",
+      "fullSummary": "\"Mély szomorúsággal tudatjuk, hogy a Lehoczky Attila kollégánk váratlanul elhunyt. Több mint huszonöt évet töltött a hazai reklámszakmában, ebből közel másfél évtizedet velünk.\"",
+      "tags": [
+        "Gyaszhir",
+        "Vml",
+        "Media",
+        "Advertising"
+      ],
+      "rawTags": [
+        "gyaszhir",
+        "vml",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/i/m/a/g/e/image-13-20261211-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-11T15:52:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-11T19:21:37Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "c8f4861c",
+      "title": "Két nap alatt forgatták le az első magyar gyártású élő szereplős mikrodráma-sorozatot",
+      "url": "https://kreativ.hu/cikk/ket-nap-alatt-forgattak-le-az-elso-magyar-gyartasu-elo-szereplos-mikrodrama-sorozatot",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Az Ózon Love a mátrai Hotel Ózonban játszódik, az első rész már látható a TikTokon.",
+      "fullSummary": "Az Ózon Love a mátrai Hotel Ózonban játszódik, az első rész már látható a TikTokon.",
+      "tags": [
+        "Markazott Tartalom",
+        "Social Media",
+        "Mikrodrama",
+        "Advertising",
+        "Popkult",
+        "Film & TV"
+      ],
+      "rawTags": [
+        "markazott-tartalom",
+        "tiktok",
+        "mikrodrama",
+        "reklam",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/o/z/o/n/-/ozon-love-werkfoto2-20261211-920-690-90-zc.webp",
+      "author": "S. D.",
+      "category": "",
+      "publishedAt": "2026-12-11T13:40:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-11T19:21:37Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "119fd2d7",
+      "title": "Ritmusérzék nélkül nincs jó PR",
+      "url": "https://kreativ.hu/cikk/ritmuserzek-nelkul-nincs-jo-pr",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A hírek és a trendek nem várják meg a heti meetinget. Hogyan lehet felkészülni a tervezhetetlenre, mit adhat egy márka a mémeken túl, és mikor jobb inkább csendben maradni? Pálffy-Bernáth Zsófi…",
+      "fullSummary": "A hírek és a trendek nem várják meg a heti meetinget. Hogyan lehet felkészülni a tervezhetetlenre, mit adhat egy márka a mémeken túl, és mikor jobb inkább csendben maradni? Pálffy-Bernáth Zsófi PR-szakember véleménycikke.",
+      "tags": [
+        "Kommunikacio",
+        "PR",
+        "Media",
+        "PR Cikk 2",
+        "Branding"
+      ],
+      "rawTags": [
+        "kommunikacio",
+        "pr",
+        "media",
+        "pr-cikk-2"
+      ],
+      "image": "https://kreativ.hu/img-cache/p/a/l/f/f/palffybernathzsofi-20261211-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-11T12:14:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-11T19:21:37Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "ea6d79ab",
+      "title": "„Sok lehetőséget látok abban, hogy a hazai vállalkozások Magyarországon túlra terjeszkedjenek” – Elmer Elizabet, Aleph Digital",
+      "url": "https://kreativ.hu/cikk/aleph-google-seo-digitalis-online-marketing-interju",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A márkaépítés és a performance marketing összekapcsolása, a hazai vállalkozások nemzetközi terjeszkedése és a mesterséges intelligencia tudatos alkalmazása – Elmer Elizabet szerint ezekben rejlenek a…",
+      "fullSummary": "A márkaépítés és a performance marketing összekapcsolása, a hazai vállalkozások nemzetközi terjeszkedése és a mesterséges intelligencia tudatos alkalmazása – Elmer Elizabet szerint ezekben rejlenek a legnagyobb növekedési lehetőségek a magyar hirdetők számára. Az Aleph magyarországi és szlovákiai Google-partnerségének vezetőjével arról beszélgettünk, hogyan támogatja a cég a hazai hirdetőket és ügynökségeket, és milyen feltételekkel vehetők…",
+      "tags": [
+        "Interju",
+        "Google",
+        "Digitalis",
+        "Online Marketing",
+        "Aleph",
+        "Tamogatott Tartalom"
+      ],
+      "rawTags": [
+        "interju",
+        "google",
+        "digitalis",
+        "online-marketing",
+        "aleph",
+        "tamogatott-tartalom"
+      ],
+      "image": "https://kreativ.hu/img-cache/l/i/n/k/e/linkedin-banner-2-1920x730-png-20261210-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-11T11:12:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-11T19:21:37Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "f6c06973",
+      "title": "Oscar-díjas rendező is szerepel az idei Budapest Nemzetközi Dokumentumfilm Fesztivál zsűrijében",
+      "url": "https://kreativ.hu/cikk/ujra-orszagos-fesztival-lesz-a-budapest-nemzetkozi-dokumentumfilm-fesztival",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Pavel Talankin érkezik a BIDF zsűrijébe; a fesztivál filmjeit 15 magyar városban mutatják be.",
+      "fullSummary": "Pavel Talankin érkezik a BIDF zsűrijébe; a fesztivál filmjeit 15 magyar városban mutatják be.",
+      "tags": [
+        "Bidf",
+        "Bidf 2026",
+        "Dokumentumfilm Fesztival",
+        "Popkult",
+        "Film & TV",
+        "Awards"
+      ],
+      "rawTags": [
+        "bidf",
+        "bidf-2026",
+        "dokumentumfilm-fesztival",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/b/i/d/f/2/bidf2027-20261211-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-11T11:00:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-11T19:21:37Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "6d2976ac",
+      "title": "Kolumbiában hozott létre production hubot a Paprika Studios",
+      "url": "https://kreativ.hu/cikk/kolumbiaban-hozott-letre-production-hubot-a-paprika-studios",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Paprika a brit ITV Studiosszal együttműködve dolgozik a Celeb vagyok ments ki innen! reality-formátumon.",
+      "fullSummary": "A Paprika a brit ITV Studiosszal együttműködve dolgozik a Celeb vagyok ments ki innen! reality-formátumon.",
+      "tags": [
+        "Celeb",
+        "Paprika Studios",
+        "Media",
+        "Popkult"
+      ],
+      "rawTags": [
+        "celeb",
+        "paprika-studios",
+        "media",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/c/e/l/e/b/celeb1-20261211-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-11T10:00:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-11T19:21:37Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "253c3a8c",
+      "title": "Új uniós szabályok: útmutatót készített a lapkiadóknak az MLE az MI-tartalmak jelöléséről",
+      "url": "https://kreativ.hu/cikk/uj-unios-szabalyok-utmutatot-keszitett-a-lapkiadoknak-az-mle-az-mi-tartalmak-jeloleserol",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A mesterséges intelligenciával (MI) előállított vagy módosított tartalmak átláthatóságára vonatkozó új uniós szabályok alkalmazásához nyújt gyakorlati segítséget a Magyar Lapkiadók Egyesülete…",
+      "fullSummary": "A mesterséges intelligenciával (MI) előállított vagy módosított tartalmak átláthatóságára vonatkozó új uniós szabályok alkalmazásához nyújt gyakorlati segítséget a Magyar Lapkiadók Egyesülete (MLE).",
+      "tags": [
+        "AI",
+        "Mle",
+        "Media"
+      ],
+      "rawTags": [
+        "mesterseges-intelligencia",
+        "mle",
+        "ai",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-557443709-jpeg0-20261211-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-11T08:52:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-11T19:21:37Z",
+      "enrichAttempts": 1
+    },
+    {
       "id": "93c340f6",
       "title": "Magyar AI-fejlesztést díjaztak a kínai audiovizuális iparág innovációs versenyén",
       "url": "https://kreativ.hu/cikk/magyar-ai-fejlesztest-dijaztak-a-kinai-audiovizualis-iparag-innovacios-versenyen",
@@ -57,7 +268,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Harmadik díjat kapott a magyar tulajdonú E-Group pekingi leányvállalata, a Yigu a kínai Hunan tartomány Malanshan Kupa innovációs és vállalkozói versenyén. A VisionCraft nevű platform a mesterséges…",
-      "fullSummary": "Harmadik díjat kapott a magyar tulajdonú E-Group pekingi leányvállalata, a Yigu a kínai Hunan tartomány Malanshan Kupa innovációs és vállalkozói versenyén. A VisionCraft nevű platform a mesterséges intelligenciával előállított filmes tartalmak gyártását és minőségellenőrzését támogatja, elsősorban a mikrodrámák piacán.",
+      "fullSummary": "Harmadik díjat kapott a magyar tulajdonú E-Group pekingi leányvállalata, a Yigu a kínai Hunan tartomány Malanshan Kupa innovációs és vállalkozói versenyén. A VisionCraft nevű platform a mesterséges…",
       "tags": [
         "Media",
         "Popkult",
@@ -85,7 +296,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Megnyílt a nevezés a Campaign Agency of the Year CEE 2027-es versenyére, amelyen magyar, cseh, lengyel, román és szlovák ügynökségek, produkciós cégek és kommunikációs szakemberek indulhatnak. A 25…",
-      "fullSummary": "Megnyílt a nevezés a Campaign Agency of the Year CEE 2027-es versenyére, amelyen magyar, cseh, lengyel, román és szlovák ügynökségek, produkciós cégek és kommunikációs szakemberek indulhatnak. A 25 regionális kategóriából 18-nak van közvetlen megfelelője a Campaign globális díjprogramjában. Az eredményhirdetést márciusban, Budapesten tartják.",
+      "fullSummary": "Megnyílt a nevezés a Campaign Agency of the Year CEE 2027-es versenyére, amelyen magyar, cseh, lengyel, román és szlovák ügynökségek, produkciós cégek és kommunikációs szakemberek indulhatnak. A 25…",
       "tags": [
         "Verseny",
         "Campaigns",
@@ -98,7 +309,7 @@
         "campaign",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/a/o/t/y/-/aoty-cee-2027-press-16x9-50-20261210-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/o/t/y/-/aoty-cee-2027-press-16x9-50-20261210-54975-733-90-zc.webp",
       "author": "L. B.",
       "category": "",
       "publishedAt": "2026-12-10T14:53:00Z",
@@ -114,7 +325,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "CineMap Hungary néven indított digitális kutatási és ismeretterjesztő platformot a Nemzeti Filmintézet (NFI). A magyar és angol nyelven elérhető adatbázis több mint hétszáz filmes életútján keresztül…",
-      "fullSummary": "CineMap Hungary néven indított digitális kutatási és ismeretterjesztő platformot a Nemzeti Filmintézet (NFI). A magyar és angol nyelven elérhető adatbázis több mint hétszáz filmes életútján keresztül mutatja be, hogyan járultak hozzá a Magyarországról elvándorolt alkotók a nemzetközi filmipar fejlődéséhez.",
+      "fullSummary": "CineMap Hungary néven indított digitális kutatási és ismeretterjesztő platformot a Nemzeti Filmintézet (NFI). A magyar és angol nyelven elérhető adatbázis több mint hétszáz filmes életútján keresztül…",
       "tags": [
         "Filmipar",
         "Interaktiv Terkep",
@@ -131,7 +342,7 @@
         "media",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/c/i/n/e/m/cinemap-nfi-filmarchivum-20261210-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/c/i/n/e/m/cinemap-nfi-filmarchivum-20261210-54975-733-90-zc.webp",
       "author": "L. B.",
       "category": "",
       "publishedAt": "2026-12-10T13:51:00Z",
@@ -147,7 +358,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Az Európai Unió Törvényszéke jogszerűnek ítélte az Európai Adatvédelmi Testület 2023-as határozatát, amely korlátozta a Facebook- és Instagram-felhasználók személyes adatainak hirdetési célú…",
-      "fullSummary": "Az Európai Unió Törvényszéke jogszerűnek ítélte az Európai Adatvédelmi Testület 2023-as határozatát, amely korlátozta a Facebook- és Instagram-felhasználók személyes adatainak hirdetési célú kezelését. A döntés a Meta korábbi adatkezelési gyakorlatára vonatkozik, nem jelenti a személyre szabott hirdetések általános betiltását.",
+      "fullSummary": "Az Európai Unió Törvényszéke jogszerűnek ítélte az Európai Adatvédelmi Testület 2023-as határozatát, amely korlátozta a Facebook- és Instagram-felhasználók személyes adatainak hirdetési célú…",
       "tags": [
         "Facebook",
         "Meta",
@@ -164,7 +375,7 @@
         "hirdetesek",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-1775494499-jpeg-20261210-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-1775494499-jpeg-20261210-690-920-90-zc.webp",
       "author": "L. B.",
       "category": "",
       "publishedAt": "2026-12-10T12:47:00Z",
@@ -174,18 +385,19 @@
     },
     {
       "id": "90e178c8",
-      "title": "Médiaügynökség híján elmaradhatnak a Visit Hungary év eleji országimázskampányai",
+      "title": "Médiaügynökség híján elmaradhatnak a Visit Hungary év eleji országimázs-kampányai",
       "url": "https://kreativ.hu/cikk/mediaugynokseg-hijan-elmaradhatnak-a-visit-hungary-ev-eleji-orszagimazs-kampanyai",
       "source": "kreativ",
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Visszavonta a médiaügynökségi és piackutatási feladatokra kiírt közbeszerzését a Visit Hungary. A Magyar Turisztikai Ügynökséghez tartozó társaság az új partner kiválasztásáig nem indít külső…",
-      "fullSummary": "Visszavonta a médiaügynökségi és piackutatási feladatokra kiírt közbeszerzését a Visit Hungary. A Magyar Turisztikai Ügynökséghez tartozó társaság az új partner kiválasztásáig nem indít külső médiaügynökségi közreműködést igénylő kampányokat. A tender kiírását a New Land Media körül kialakult pénzügyi és jogi helyzettel indokolták.",
+      "fullSummary": "Visszavonta a médiaügynökségi és piackutatási feladatokra kiírt közbeszerzését a Visit Hungary. A Magyar Turisztikai Ügynökséghez tartozó társaság az új partner kiválasztásáig nem indít külső…",
       "tags": [
         "Orszagimazs",
         "Visit Hungary",
         "Advertising",
         "Agencies",
+        "Campaigns",
         "Media"
       ],
       "rawTags": [
@@ -193,7 +405,7 @@
         "visit-hungary",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-247811965-jpeg0-20261210-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-247811965-jpeg0-20261210-690-920-90-zc.webp",
       "author": "L. B.",
       "category": "",
       "publishedAt": "2026-12-10T12:27:00Z",
@@ -209,7 +421,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Hat kategóriában várja a fiatal kommunikációs és marketingszakemberek jelentkezését a Magyarországi Kommunikációs Ügynökségek Szövetsége (MAKSZ). A hazai válogató győztesei a 2027. június 21–25.…",
-      "fullSummary": "Hat kategóriában várja a fiatal kommunikációs és marketingszakemberek jelentkezését a Magyarországi Kommunikációs Ügynökségek Szövetsége (MAKSZ). A hazai válogató győztesei a 2027. június 21–25. között megrendezett Cannes Lions International Festival of Creativity keretében képviselhetik Magyarországot.",
+      "fullSummary": "Hat kategóriában várja a fiatal kommunikációs és marketingszakemberek jelentkezését a Magyarországi Kommunikációs Ügynökségek Szövetsége (MAKSZ). A hazai válogató győztesei a 2027. június 21–25.…",
       "tags": [
         "Maksz",
         "Awards",
@@ -225,7 +437,7 @@
         "reklam",
         "verseny"
       ],
-      "image": "https://kreativ.hu/img-cache/s/z/i/n/e/szines-young-lions-versenyplakat-oroszlannal-png0-20261210-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/s/z/i/n/e/szines-young-lions-versenyplakat-oroszlannal-png0-20261210-690-920-90-zc.webp",
       "author": "L. B.",
       "category": "",
       "publishedAt": "2026-12-10T10:27:00Z",
@@ -241,7 +453,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Négy videóban mutatja be az online bántalmazás különböző formáit a Nemzetközi Gyermekmentő Szolgálat által működtetett Safer Internet Center. A közösségimédia-kampányban a mesterséges…",
-      "fullSummary": "Négy videóban mutatja be az online bántalmazás különböző formáit a Nemzetközi Gyermekmentő Szolgálat által működtetett Safer Internet Center. A közösségimédia-kampányban a mesterséges intelligenciával előállított képekkel való visszaélésekkel is foglalkoznak.",
+      "fullSummary": "Négy videóban mutatja be az online bántalmazás különböző formáit a Nemzetközi Gyermekmentő Szolgálat által működtetett Safer Internet Center. A közösségimédia-kampányban a mesterséges…",
       "tags": [
         "Safer Internet Program",
         "Online Zaklatas",
@@ -257,7 +469,7 @@
         "reklam",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/p/l/a/k/a/plakat-saferinternet-png0-20261210-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/p/l/a/k/a/plakat-saferinternet-png0-20261210-609-812-90-zc.webp",
       "author": "L. B.",
       "category": "",
       "publishedAt": "2026-12-10T10:25:00Z",
@@ -273,7 +485,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Pinterest éves trendelőrejelzése szerint a háztartásokra nehezedő anyagi nyomás az emberek mood boardjain is megmutatkozhat. A Pinterest Predicts 2027-re huszonegy nemzetközi trendet jósolt meg,…",
-      "fullSummary": "A Pinterest éves trendelőrejelzése szerint a háztartásokra nehezedő anyagi nyomás az emberek mood boardjain is megmutatkozhat. A Pinterest Predicts 2027-re huszonegy nemzetközi trendet jósolt meg, köztük a babevést, a felnőtt ottalvós bulikat és a madárszerű öltözködést.",
+      "fullSummary": "A Pinterest éves trendelőrejelzése szerint a háztartásokra nehezedő anyagi nyomás az emberek mood boardjain is megmutatkozhat. A Pinterest Predicts 2027-re huszonegy nemzetközi trendet jósolt meg,…",
       "tags": [
         "Trend",
         "Pinterest",
@@ -320,7 +532,7 @@
         "fkt",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/d/u/d/a/s/dudas10-20261209-4515-602-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/d/u/d/a/s/dudas10-20261209-800-600-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-09T15:35:00Z",
@@ -526,7 +738,7 @@
         "neuroreklam",
         "biometrikus-adatok"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-21520010170-20261209-690-920-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-21520010170-20261209-920-690-90-zc.webp",
       "author": "Tiszóczi Roland",
       "category": "",
       "publishedAt": "2026-12-09T09:40:00Z",
@@ -11764,222 +11976,6 @@
       "publishedAt": "2026-10-13T07:38:00Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "3cad2ffc",
-      "title": "Korábbi évek Pitch Fórum nyertesei is pályázhatnak gyártási támogatásra az NFI-nél",
-      "url": "https://kreativ.hu/cikk/korabbi-pitch-forum-nyertesek-palyazhatnak-gyartasi-tamogatasra-az-nfi-nel",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Kiírta a Nemzeti Filmintézet az Inkubátor Program gyártási pályázatát, amely a nyertes filmtervek gyártására a játékfilmeknél 135 millió, a dokumentumfilmeknél 40 millió forintig nyújt…",
-      "fullSummary": "Kiírta a Nemzeti Filmintézet az Inkubátor Program gyártási pályázatát, amely a nyertes filmtervek gyártására a játékfilmeknél 135 millió, a dokumentumfilmeknél 40 millió forintig nyújt…",
-      "tags": [
-        "Tamogatas",
-        "Film & TV",
-        "Pitch",
-        "Nemzeti Filmintezet",
-        "Popkult",
-        "Gaming"
-      ],
-      "rawTags": [
-        "tamogatas",
-        "film",
-        "pitch",
-        "nemzeti-filmintezet",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/n/f/i/-/l/nfi-logo-20261013-549-75-733-90-zc.webp",
-      "author": "S. D.",
-      "category": "",
-      "publishedAt": "2026-10-13T07:18:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "68a0b4cd",
-      "title": "Új képzés indul társadalmi marketing témában",
-      "url": "https://kreativ.hu/cikk/uj-kepzes-indul-tarsadalmi-marketing-temaban",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Társadalmi szükségletből értékteremtés – Impact Branding az ELTE Társadalomtudományi Karán indul az új képzés, amely az üzleti célok és a társadalmi értékteremtés összekapcsolására készíti fel a…",
-      "fullSummary": "Társadalmi szükségletből értékteremtés – Impact Branding az ELTE Társadalomtudományi Karán indul az új képzés, amely az üzleti célok és a társadalmi értékteremtés összekapcsolására készíti fel a…",
-      "tags": [
-        "Marketing",
-        "Elte",
-        "Tarsadalmi Marketing",
-        "Advertising",
-        "Branding"
-      ],
-      "rawTags": [
-        "marketing",
-        "elte",
-        "tarsadalmi-marketing",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-2010637612-jpeg-20261013-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-13T05:40:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "4c651e4e",
-      "title": "Nemzetközi díjat kapott Horváth-Magyary Voljč Nóra",
-      "url": "https://kreativ.hu/cikk/nemzetkozi-dijat-kapott-horvath-magyary-voljc-nora",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Több mint három évtizedes kommunikációs szakmai pályafutását ismerték el nemzetközi szinten.",
-      "fullSummary": "Több mint három évtizedes kommunikációs szakmai pályafutását ismerték el nemzetközi szinten.",
-      "tags": [
-        "Kommunikacio",
-        "PR",
-        "Bank",
-        "Awards",
-        "K H",
-        "Media"
-      ],
-      "rawTags": [
-        "kommunikacio",
-        "pr",
-        "bank",
-        "dij",
-        "k-h",
-        "award",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/h/m/v/n/-/hmvn-600x600-0-20261012-600-450-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-12T15:08:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "7de22d35",
-      "title": "Szerdától új elnöke lesz a Magyar PR Szövetségnek",
-      "url": "https://kreativ.hu/cikk/mprsz-tisztujitas-elnok-szovetseg-pr-kozgyules-2026",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az idén 35 éves Magyar PR Szövetség (MPRSZ) október 14-én, szerda délután tartja tisztújító közgyűlését. A közgyűlésre kiemelt figyelem irányul a tavasszal nyilvánosságra kerülő, meglehetősen éles…",
-      "fullSummary": "Az idén 35 éves Magyar PR Szövetség (MPRSZ) október 14-én, szerda délután tartja tisztújító közgyűlését. A közgyűlésre kiemelt figyelem irányul a tavasszal nyilvánosságra kerülő, meglehetősen éles…",
-      "tags": [
-        "Mprsz",
-        "PR Szovetseg",
-        "Advertising",
-        "Media"
-      ],
-      "rawTags": [
-        "mprsz",
-        "pr-szovetseg",
-        "reklam",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/t/i/s/z/t/tisztujitas-2026-png-0-20261013-920-690-90-zc.webp",
-      "author": "Sz. Sz.,S. D.",
-      "category": "",
-      "publishedAt": "2026-10-12T13:52:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "7a424b91",
-      "title": "Hétfőtől Polyák Gábor az NMHH elnöke",
-      "url": "https://kreativ.hu/cikk/nmhh-polyak-gabor-baka-andras-allamfo-kinevezes",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Október 12-től Polyák Gábor vezeti az NMHH-t, miután az Országgyűlés szeptemberben öt évre a Médiatanács elnökévé választotta.",
-      "fullSummary": "Október 12-től Polyák Gábor vezeti az NMHH-t, miután az Országgyűlés szeptemberben öt évre a Médiatanács elnökévé választotta.",
-      "tags": [
-        "Kinevezes",
-        "Nmhh",
-        "Polyak Gabor",
-        "Baka Andras",
-        "Allamfo",
-        "Media"
-      ],
-      "rawTags": [
-        "kinevezes",
-        "nmhh",
-        "polyak-gabor",
-        "baka-andras",
-        "allamfo",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/s/a/n/d/o/sandorpalota1-0-20261012-920-690-90-zc.webp",
-      "author": "T. R.",
-      "category": "",
-      "publishedAt": "2026-10-12T11:11:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "e07ede75",
-      "title": "Kwik Fit wants you to check in on a mate while it checks your car",
-      "url": "https://www.famouscampaigns.com/2026/10/kwik-fit-wants-you-to-check-in-on-a-mate-while-it-checks-your-car/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Kwik Fit is turning time spent waiting for an MOT or service into a prompt to call someone you care about. Created by VCCP, ‘Kwik Chat’ encourages drivers to use a routine garage visit to reconnect with friends and family. The 60-second…",
-      "fullSummary": "Kwik Fit is turning time spent waiting for an MOT or service into a prompt to call someone you care about. Created by VCCP, ‘Kwik Chat’ encourages drivers to use a routine garage visit to reconnect with friends and family. The 60-second film features a technician gliding through the garage and waiting room on a […]",
-      "tags": [
-        "Advertising",
-        "Automotive",
-        "Cause Related"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Automotive",
-        "Cause Related"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/kwik-fit-chats.mp4",
-      "author": "Staff",
-      "category": "Advertising",
-      "publishedAt": "2026-10-12T11:08:15Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "017d4c3a",
-      "title": "Karrier: Kisfali Gergely „Ticsi” lett a Mito produkciós és stúdióvezetője",
-      "url": "https://kreativ.hu/cikk/karrier-kisfali-gergely-ticsi-lett-a-mito-produkcios-es-studiovezetoje",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Head of Production & Studio pozícióba lépett elő Kisfali Gergely „Ticsi” a Mitónál. A közel kilenc éve az ügynökségnél dolgozó szakember a Kreatív megkeresésére az új vezetői feladatokról, a…",
-      "fullSummary": "Head of Production & Studio pozícióba lépett elő Kisfali Gergely „Ticsi” a Mitónál. A közel kilenc éve az ügynökségnél dolgozó szakember a Kreatív megkeresésére az új vezetői feladatokról, a…",
-      "tags": [
-        "Mito",
-        "Karrierhir",
-        "Eloleptetes",
-        "Advertising",
-        "Agencies",
-        "Careers"
-      ],
-      "rawTags": [
-        "mito",
-        "karrierhir",
-        "eloleptetes",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/t/u/r/k/i/turkiz-hatteru-fekvo-portre-png-0-20261012-690-920-90-zc.webp",
-      "author": "Lakos Boglárka",
-      "category": "",
-      "publishedAt": "2026-10-12T10:18:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-12T10:39:30Z",
       "enrichAttempts": 1
     }
   ]
