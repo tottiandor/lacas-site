@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:21:37Z",
+  "generatedAt": "2026-12-12T17:59:15Z",
   "itemCount": 400,
   "sources": [
     {
@@ -49,6 +49,62 @@
     }
   ],
   "items": [
+    {
+      "id": "0d6c3334",
+      "title": "Sainsbury’s sends a delivery van flying over London with reindeer in hot pursuit",
+      "url": "https://www.famouscampaigns.com/2026/12/sainsburys-sends-a-delivery-van-flying-over-london-with-reindeer-in-hot-pursuit/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Sainsbury’s has suspended one of its delivery vans high above London’s South Bank, with Santa and his reindeer in hot pursuit. The supermarket has put two enormous cranes to work to stage a festive chase across the capital’s skyline,…",
+      "fullSummary": "Sainsbury’s has suspended one of its delivery vans high above London’s South Bank, with Santa and his reindeer in hot pursuit. The supermarket has put two enormous cranes to work to stage a festive chase across the capital’s skyline, visible to commuters crossing Waterloo Bridge. image source: reddit What’s the one thing guaranteed to get […]",
+      "tags": [
+        "Christmas",
+        "COOH",
+        "Food & Drink",
+        "Retail"
+      ],
+      "rawTags": [
+        "Christmas",
+        "COOH",
+        "Food & Drink"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/saisnburys.mp4",
+      "author": "James Herring",
+      "category": "Christmas",
+      "publishedAt": "2026-12-12T10:45:35Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-12T17:59:15Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "e8a21fc1",
+      "title": "Chilling campaign puts AI’s words into parents’ mouths",
+      "url": "https://www.famouscampaigns.com/2026/12/chilling-campaign-puts-ais-words-into-parents-mouths/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "What would happen if parents spoke to their children the way some AI chatbots do? That’s the uncomfortable premise behind a new campaign from BBH USA for the Child First Policy Centre, backed by the Seismic Foundation. ‘Who’s Parenting…",
+      "fullSummary": "What would happen if parents spoke to their children the way some AI chatbots do? That’s the uncomfortable premise behind a new campaign from BBH USA for the Child First Policy Centre, backed by the Seismic Foundation. ‘Who’s Parenting Your Kids?’ features three seemingly ordinary family conversations that take a deeply disturbing turn. A mother […]",
+      "tags": [
+        "Advertising",
+        "Cause Related",
+        "AI",
+        "Campaigns",
+        "Politics"
+      ],
+      "rawTags": [
+        "Advertising",
+        "Cause Related"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/high-2.mp4",
+      "author": "James Herring",
+      "category": "Advertising",
+      "publishedAt": "2026-12-12T09:50:34Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-12T17:59:15Z",
+      "enrichAttempts": 0
+    },
     {
       "id": "f1303cd0",
       "title": "Elhunyt Lehoczky Attila, a VML Head of Art kollégája",
@@ -117,7 +173,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A hírek és a trendek nem várják meg a heti meetinget. Hogyan lehet felkészülni a tervezhetetlenre, mit adhat egy márka a mémeken túl, és mikor jobb inkább csendben maradni? Pálffy-Bernáth Zsófi…",
-      "fullSummary": "A hírek és a trendek nem várják meg a heti meetinget. Hogyan lehet felkészülni a tervezhetetlenre, mit adhat egy márka a mémeken túl, és mikor jobb inkább csendben maradni? Pálffy-Bernáth Zsófi PR-szakember véleménycikke.",
+      "fullSummary": "A hírek és a trendek nem várják meg a heti meetinget. Hogyan lehet felkészülni a tervezhetetlenre, mit adhat egy márka a mémeken túl, és mikor jobb inkább csendben maradni? Pálffy-Bernáth Zsófi…",
       "tags": [
         "Kommunikacio",
         "PR",
@@ -147,7 +203,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A márkaépítés és a performance marketing összekapcsolása, a hazai vállalkozások nemzetközi terjeszkedése és a mesterséges intelligencia tudatos alkalmazása – Elmer Elizabet szerint ezekben rejlenek a…",
-      "fullSummary": "A márkaépítés és a performance marketing összekapcsolása, a hazai vállalkozások nemzetközi terjeszkedése és a mesterséges intelligencia tudatos alkalmazása – Elmer Elizabet szerint ezekben rejlenek a legnagyobb növekedési lehetőségek a magyar hirdetők számára. Az Aleph magyarországi és szlovákiai Google-partnerségének vezetőjével arról beszélgettünk, hogyan támogatja a cég a hazai hirdetőket és ügynökségeket, és milyen feltételekkel vehetők…",
+      "fullSummary": "A márkaépítés és a performance marketing összekapcsolása, a hazai vállalkozások nemzetközi terjeszkedése és a mesterséges intelligencia tudatos alkalmazása – Elmer Elizabet szerint ezekben rejlenek a…",
       "tags": [
         "Interju",
         "Google",
@@ -240,7 +296,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A mesterséges intelligenciával (MI) előállított vagy módosított tartalmak átláthatóságára vonatkozó új uniós szabályok alkalmazásához nyújt gyakorlati segítséget a Magyar Lapkiadók Egyesülete…",
-      "fullSummary": "A mesterséges intelligenciával (MI) előállított vagy módosított tartalmak átláthatóságára vonatkozó új uniós szabályok alkalmazásához nyújt gyakorlati segítséget a Magyar Lapkiadók Egyesülete (MLE).",
+      "fullSummary": "A mesterséges intelligenciával (MI) előállított vagy módosított tartalmak átláthatóságára vonatkozó új uniós szabályok alkalmazásához nyújt gyakorlati segítséget a Magyar Lapkiadók Egyesülete…",
       "tags": [
         "AI",
         "Mle",
@@ -11920,63 +11976,6 @@
       "datePrecise": true,
       "firstSeenAt": "2026-10-13T10:27:13Z",
       "enrichAttempts": 0
-    },
-    {
-      "id": "c6664e0b",
-      "title": "Mitsubishi gives an SUV its own personal raincloud",
-      "url": "https://www.famouscampaigns.com/2026/10/mitsubishi-gives-an-suv-its-own-personal-raincloud/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Mitsubishi has sent an Xforce through Kuala Lumpur with its own raincloud overhead, turning a feature designed for wet roads into an attention-grabbing street stunt. The car carries an artificial cloud that showers it with water as it…",
-      "fullSummary": "Mitsubishi has sent an Xforce through Kuala Lumpur with its own raincloud overhead, turning a feature designed for wet roads into an attention-grabbing street stunt. The car carries an artificial cloud that showers it with water as it travels, bringing some very localised bad weather to the Malaysian capital. “Some people check the weather forecast… […]",
-      "tags": [
-        "Automotive",
-        "Experiential",
-        "PR",
-        "Design"
-      ],
-      "rawTags": [
-        "Automotive",
-        "Experiential",
-        "PR"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/rain-cloud-car-stunt.mp4",
-      "author": "Staff",
-      "category": "Automotive",
-      "publishedAt": "2026-10-13T07:43:39Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "e0ba9b85",
-      "title": "Átrendezte a toplistát az X-Faktor, mégis vezet a TV2 – 41. heti nézettség",
-      "url": "https://kreativ.hu/cikk/41-het-nezettseg-rtl-tv2-x-faktor",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A 41. héten alaposan átalakult a legnézettebb műsorok toplistája: a 18-59-es korcsoportban az X-Faktor első helyre került, de a héten elindult Álarcos énekes és Az Árulók – Gyilkosság a kastélyban is…",
-      "fullSummary": "A 41. héten alaposan átalakult a legnézettebb műsorok toplistája: a 18-59-es korcsoportban az X-Faktor első helyre került, de a héten elindult Álarcos énekes és Az Árulók – Gyilkosság a kastélyban is…",
-      "tags": [
-        "Tv2",
-        "Nezettseg",
-        "RTL",
-        "Media"
-      ],
-      "rawTags": [
-        "tv2",
-        "nezettseg",
-        "rtl",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/s/z/g/-/4/szg-4210-0-20261012-690-920-90-zc.webp",
-      "author": "F. V.",
-      "category": "",
-      "publishedAt": "2026-10-13T07:38:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 1
     }
   ]
 }
