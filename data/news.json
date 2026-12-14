@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:59:15Z",
+  "generatedAt": "2026-12-14T18:58:32Z",
   "itemCount": 400,
   "sources": [
     {
@@ -49,6 +49,288 @@
     }
   ],
   "items": [
+    {
+      "id": "2c5779bc",
+      "title": "600 millió forinttal indul a Sajtóalap, podcastok is pályázhatnak",
+      "url": "https://kreativ.hu/cikk/600-millio-forinttal-indul-a-sajtoalap-podcastok-is-palyazhatnak",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Közzétette első támogatási programjának feltételeit a Sajtóalap. A január elejére tervezett kiírásban minden jogosult, szabályosan pályázó médium legalább egymillió forintot kaphat a 2026-os működési…",
+      "fullSummary": "Közzétette első támogatási programjának feltételeit a Sajtóalap. A január elejére tervezett kiírásban minden jogosult, szabályosan pályázó médium legalább egymillió forintot kaphat a 2026-os működési költségeire. A korábbi MTVA-programhoz képest bővül a pályázók köre.",
+      "tags": [
+        "Media"
+      ],
+      "rawTags": [
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/h/e/l/y/i/helyi-ujsag-es-podcastmikrofon-png0-20261214-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-14T16:06:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "d39a792f",
+      "title": "Gyakrabban jelölték a reklámot, mégis több megtekintést értek el a képzett influenszerek",
+      "url": "https://kreativ.hu/cikk/gyakrabban-jeloltek-a-reklamot-megis-tobb-megtekintest-ertek-el-a-kepzett-influenszerek",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Az AdEthics képzését elvégző mikroinfluenszerek kereskedelmi posztjainak 72 százalékában találtak reklámjelölést, míg a programot el nem végzőknél 40 százalék volt ez az arány. Az Európai…",
+      "fullSummary": "Az AdEthics képzését elvégző mikroinfluenszerek kereskedelmi posztjainak 72 százalékában találtak reklámjelölést, míg a programot el nem végzőknél 40 százalék volt ez az arány. Az Európai Reklámönszabályozó Szervezet (EASA) Magyarországot is bevonta a kilenc országra kiterjedő vizsgálatba.",
+      "tags": [
+        "Advertising",
+        "Reklametika",
+        "Mediatudatossag",
+        "Influenszer",
+        "Popkult"
+      ],
+      "rawTags": [
+        "reklam",
+        "reklametika",
+        "mediatudatossag",
+        "influenszer",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/k/e/p/e/r/kepernyokep-2026-12-14-165853-png0-20261214-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-14T15:05:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "21bbd600",
+      "title": "Hét diák, egy kávézó, öt epizód: a BPS érzelmi neveléséről készített sorozatot a Kastner",
+      "url": "https://kreativ.hu/cikk/het-diak-egy-kavezo-ot-epizod-a-bps-erzelmi-neveleserol-keszitett-sorozatot-a-kastner",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Budapest School és a Kastner közös koncepciója alapján készült A nagy kávézó projekt azt követi, hogyan boldogul hét diák egy budapesti kávézóban. A sorozat az iskola érzelmi nevelési tananyagához…",
+      "fullSummary": "A Budapest School és a Kastner közös koncepciója alapján készült A nagy kávézó projekt azt követi, hogyan boldogul hét diák egy budapesti kávézóban. A sorozat az iskola érzelmi nevelési tananyagához kapcsolódik, amelyet a Budapest School ingyenesen, nyílt licenccel tesz elérhetővé.",
+      "tags": [
+        "Oktatas",
+        "Jollet",
+        "Eq",
+        "Advertising",
+        "Film & TV"
+      ],
+      "rawTags": [
+        "oktatas",
+        "jollet",
+        "eq",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/b/p/s/-/k/bps-kastner-boritokep-20261214-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-14T12:54:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "8685d920",
+      "title": "Inkább egy jó briefet kérek, mint tenderdíjat – 5 gondolat a tendereztetésről",
+      "url": "https://kreativ.hu/cikk/inkabb-egy-jo-briefet-kerek-mint-tenderdijat-5-gondolat-a-tendereztetesrol",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Idén több mint tíz tenderen indultunk el, ami valamivel több, mint a korábbi években. Kíváncsiságból visszanéztem a kiírásokat: egyetlenegy volt köztük, amelyik egyáltalán felvetette, hogy fizetne a…",
+      "fullSummary": "Idén több mint tíz tenderen indultunk el, ami valamivel több, mint a korábbi években. Kíváncsiságból visszanéztem a kiírásokat: egyetlenegy volt köztük, amelyik egyáltalán felvetette, hogy fizetne a résztvevőknek. Az állami tendereknél a szakmai szövetségek az értékelési súlyokat és a vázlatdíjat feszegetik, én mégis úgy látom, hogy a magyar tendereztetési kultúrából elsősorban valami más hiányzik – véli Ferenczi Máté, az N8 accountigazgatója.",
+      "tags": [
+        "Advertising",
+        "Tender",
+        "Branding"
+      ],
+      "rawTags": [
+        "reklam",
+        "tender",
+        "brand"
+      ],
+      "image": "https://kreativ.hu/img-cache/f/e/r/e/n/ferenczi-mate-20261211-787-59025-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-14T12:03:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "f7ec40eb",
+      "title": "A MaReSz összefoglalta a BCD 2027-es rendezvényszervezési trendjelentését",
+      "url": "https://kreativ.hu/cikk/a-maresz-osszefoglalta-a-bcd-2027-es-rendezvenyszervezesi-trendjelenteset",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Több idő a személyes beszélgetésekre, előre kidolgozott forgatókönyvek és a rendezvény után is követhető üzleti eredmények. A BCD Meetings & Events 2027-es trendjelentése szerint ezek a…",
+      "fullSummary": "Több idő a személyes beszélgetésekre, előre kidolgozott forgatókönyvek és a rendezvény után is követhető üzleti eredmények. A BCD Meetings & Events 2027-es trendjelentése szerint ezek a szempontok egyre nagyobb súlyt kapnak a rendezvénytervezésben. A jelentés magyar nyelvű szakmai összefoglalóját december 14-én tette közzé a MaReSz.",
+      "tags": [
+        "Maresz",
+        "Rendezvenyszervezes",
+        "Trendjelentes",
+        "Rendezvenyszakma",
+        "Advertising"
+      ],
+      "rawTags": [
+        "maresz",
+        "rendezvenyszervezes",
+        "trendjelentes",
+        "rendezvenyszakma",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/1/7/9/7/2/1797242071-4311a5519ce13c880-20261214-582-4365-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-14T11:51:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "9a6f8d4c",
+      "title": "The Famous Q&A with Zoe Harris from Greggs",
+      "url": "https://www.famouscampaigns.com/2026/12/the-famous-qa-with-zoe-harris-from-greggs/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Greggs began as a single bakery in Newcastle in 1939. It now has more than 2,700 shops, and this autumn Retail Gazette reported that it had overtaken Costa as the UK’s biggest coffee chain by number of outlets. Marketing Week named it…",
+      "fullSummary": "Greggs began as a single bakery in Newcastle in 1939. It now has more than 2,700 shops, and this autumn Retail Gazette reported that it had overtaken Costa as the UK’s biggest coffee chain by number of outlets. Marketing Week named it Brand of the Year in 2024. Along the way it has launched a […]",
+      "tags": [
+        "The Famous Q&A",
+        "Retail",
+        "Food & Drink"
+      ],
+      "rawTags": [
+        "The Famous Q&A"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/The_Greggs_Vegan_Sausage_Roll.mp4",
+      "author": "James Herring",
+      "category": "The Famous Q&A",
+      "publishedAt": "2026-12-14T11:29:44Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "a89e3736",
+      "title": "A kommunikációs vezetőket is bevonja a Telekom új kiberválság-gyakorlata",
+      "url": "https://kreativ.hu/cikk/a-kommunikacios-vezetoket-is-bevonja-a-telekom-uj-kibervalsag-gyakorlata",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Magyar Telekom és az Óbudai Egyetem Neumann János Informatikai Karának Prezilient csapata olyan szimulációt fejlesztett, amelyben a vállalat különböző területeinek vezetői együtt kezelnek egy…",
+      "fullSummary": "A Magyar Telekom és az Óbudai Egyetem Neumann János Informatikai Karának Prezilient csapata olyan szimulációt fejlesztett, amelyben a vállalat különböző területeinek vezetői együtt kezelnek egy modellezett kiberválságot. A gyakorlatot hazai közép- és nagyvállalatok döntéshozóinak szánják.",
+      "tags": [
+        "Media"
+      ],
+      "rawTags": [
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-2208384744-jpeg0-20261214-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-14T11:15:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "c8bd83a7",
+      "title": "Rekord: 995 nevezés érkezett a 46. Magyar Filmszemlére",
+      "url": "https://kreativ.hu/cikk/rekord-995-nevezes-erkezett-a-46-magyar-filmszemlere",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Több mint kétszer annyi alkotást neveztek a következő Magyar Filmszemlére, mint az előzőre. A februári fesztivál versenyprogramjába mintegy 150 alkotás kerülhet, a mesterséges intelligencia…",
+      "fullSummary": "Több mint kétszer annyi alkotást neveztek a következő Magyar Filmszemlére, mint az előzőre. A februári fesztivál versenyprogramjába mintegy 150 alkotás kerülhet, a mesterséges intelligencia alkalmazásával készült mozgóképek pedig először kapnak önálló, versenyen kívüli szekciót.",
+      "tags": [
+        "Magyar Filmszemle",
+        "Rekordnevezes",
+        "Popkult",
+        "AI",
+        "Awards"
+      ],
+      "rawTags": [
+        "magyar-filmszemle",
+        "rekordnevezes",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/g/o/r/d/o/gordon-eszter-retusalt-szemletanacs0-20261214-920-690-90-zc.webp",
+      "author": "L. B.",
+      "category": "",
+      "publishedAt": "2026-12-14T10:49:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "9d67cd71",
+      "title": "Független Közmédia Testület: Koltay András akadémiai doktori védése tudományetikai szempontból aggályos",
+      "url": "https://kreativ.hu/cikk/fuggetlen-kozmedia-testulet-koltay-andras-akademiai-doktori-vedese-tudomanyetikai-szempontbol-aggalyos",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Független Közmédia Testület (FKT) megütközésének adott hangot annak kapcsán, hogy Koltay András december 17-én a Magyar Tudományos Akadémián akadémiai doktori értekezést véd, melynek címe:…",
+      "fullSummary": "A Független Közmédia Testület (FKT) megütközésének adott hangot annak kapcsán, hogy Koltay András december 17-én a Magyar Tudományos Akadémián akadémiai doktori értekezést véd, melynek címe: „Sajtószabadság. Egy közös európai eszme szabályozása”.",
+      "tags": [
+        "Nmhh",
+        "Mediatanacs",
+        "Kozmedia",
+        "Mtva",
+        "Media"
+      ],
+      "rawTags": [
+        "nmhh",
+        "mediatanacs",
+        "kozmedia",
+        "mtva",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/d/-/m/t/z/d-mtz20260526007-839626-20260702-1620-0-90-cr-webp0-20261214-690-920-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-14T08:44:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "ff552bbf",
+      "title": "A DEEP Creative Collective lett a XIXO full-service social ügynöksége",
+      "url": "https://kreativ.hu/cikk/a-deep-creative-collective-lett-a-xixo-full-service-social-ugynoksege",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "2026-ban a DEEP Creative Collective full-service social partnerként vette át a XIXO teljes közösségimédia-kommunikációját. Az ügynökség a legjelentősebb üdítőital-piacokon hangolja össze a márka…",
+      "fullSummary": "2026-ban a DEEP Creative Collective full-service social partnerként vette át a XIXO teljes közösségimédia-kommunikációját. Az ügynökség a legjelentősebb üdítőital-piacokon hangolja össze a márka jelenlétét, a kreatív tervezéstől és tartalomgyártástól a social menedzsmenten át a fizetett kampányokig. Az együttműködés már az első félévben jelentős eredményeket hozott, miközben a tenderfolyamat kulisszái mögé az ügynökség saját vlogsorozata is…",
+      "tags": [
+        "Tender",
+        "Xixo",
+        "Tenderhir",
+        "Deep Cc",
+        "Advertising",
+        "Agencies"
+      ],
+      "rawTags": [
+        "tender",
+        "xixo",
+        "tenderhir",
+        "deep-cc",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/d/e/e/p/c/deepcc-xixo-00-cover-20261211-54975-733-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-14T07:39:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-14T18:58:32Z",
+      "enrichAttempts": 1
+    },
     {
       "id": "0d6c3334",
       "title": "Sainsbury’s sends a delivery van flying over London with reindeer in hot pursuit",
@@ -125,7 +407,7 @@
         "vml",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/i/m/a/g/e/image-13-20261211-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/i/m/a/g/e/image-13-20261211-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-11T15:52:00Z",
@@ -157,7 +439,7 @@
         "reklam",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/o/z/o/n/-/ozon-love-werkfoto2-20261211-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/o/z/o/n/-/ozon-love-werkfoto2-20261211-54975-733-90-zc.webp",
       "author": "S. D.",
       "category": "",
       "publishedAt": "2026-12-11T13:40:00Z",
@@ -187,7 +469,7 @@
         "media",
         "pr-cikk-2"
       ],
-      "image": "https://kreativ.hu/img-cache/p/a/l/f/f/palffybernathzsofi-20261211-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/p/a/l/f/f/palffybernathzsofi-20261211-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-11T12:14:00Z",
@@ -251,7 +533,7 @@
         "dokumentumfilm-fesztival",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/b/i/d/f/2/bidf2027-20261211-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/b/i/d/f/2/bidf2027-20261211-54975-733-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-11T11:00:00Z",
@@ -11682,300 +11964,6 @@
       "datePrecise": true,
       "firstSeenAt": "2026-10-14T08:36:43Z",
       "enrichAttempts": 1
-    },
-    {
-      "id": "23713d89",
-      "title": "Túl a tárgyakon: a design társadalmi szerepét vizsgálja a MOME kiállítása",
-      "url": "https://kreativ.hu/cikk/tul-a-targyakon-mi-a-design-tarsadalmi-felelossege",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A tervezői gondolkodás lehetőségeivel, a design társadalmi szerepével foglalkozik a MOME hamarosan nyíló kiállítása.",
-      "fullSummary": "A tervezői gondolkodás lehetőségeivel, a design társadalmi szerepével foglalkozik a MOME hamarosan nyíló kiállítása.",
-      "tags": [
-        "Kiallitas",
-        "Design",
-        "Mome",
-        "Popkult"
-      ],
-      "rawTags": [
-        "kiallitas",
-        "design",
-        "mome",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/v/a/j/d/a/vajda-villo-20261014-549-75-733-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-14T07:20:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "150db343",
-      "title": "Közéleti műsorokkal indul a Népszabadság YouTube csatornája",
-      "url": "https://kreativ.hu/cikk/kozeleti-musorokkal-indul-a-nepszabadsag-youtube-csatornaja",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Három, heti rendszerességgel jelentkező közéleti műsor indul, melyek eltérő nézőpontból közelítenek a magyar közélethez.",
-      "fullSummary": "Három, heti rendszerességgel jelentkező közéleti műsor indul, melyek eltérő nézőpontból közelítenek a magyar közélethez.",
-      "tags": [
-        "Nepszabadsag",
-        "Social Media",
-        "Kozelet",
-        "Media"
-      ],
-      "rawTags": [
-        "nepszabadsag",
-        "youtube",
-        "kozelet",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/f/o/y/l/a/foylamatos-jelen-20261014-690-920-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-14T06:45:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "cac37371",
-      "title": "Oura skips AI to build a tiny city where hands do the walking",
-      "url": "https://www.famouscampaigns.com/2026/10/oura-skips-ai-to-build-a-tiny-city-where-hands-do-the-walking/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Oura has built a miniature city populated by walking, dancing hands for ‘Wear Your Best Life’, a brand campaign created with Nice+Frank to promote Oura Ring 5. The smart ring brand says it shunned AI in favour of handmade sets and…",
-      "fullSummary": "Oura has built a miniature city populated by walking, dancing hands for ‘Wear Your Best Life’, a brand campaign created with Nice+Frank to promote Oura Ring 5. The smart ring brand says it shunned AI in favour of handmade sets and practical effects, turning the close-up shots its product demands into the idea behind the […]",
-      "tags": [
-        "Advertising",
-        "Technology",
-        "AI",
-        "Branding",
-        "Campaigns"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Technology"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/The-Making-of-Ouras-Wear-Your-Best-Life.mp4",
-      "author": "Staff",
-      "category": "Advertising",
-      "publishedAt": "2026-10-13T16:46:05Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "239ec6d2",
-      "title": "Kiírták a pályázatot a közmédia vezérigazgatói posztjára",
-      "url": "https://kreativ.hu/cikk/kiirtak-a-palyazatot-a-kozmedia-vezerigazgatoi-posztjara",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A pályázatok benyújtási határideje november 12-e éjfél.",
-      "fullSummary": "A pályázatok benyújtási határideje november 12-e éjfél.",
-      "tags": [
-        "Film & TV",
-        "Awards",
-        "Magyar Radio",
-        "Vezerigazgato",
-        "Kiiras",
-        "Fuggetlen Kozmedia Testulet"
-      ],
-      "rawTags": [
-        "televizio",
-        "palyazat",
-        "magyar-radio",
-        "vezerigazgato",
-        "kiiras",
-        "fuggetlen-kozmedia-testulet",
-        "fkt",
-        "nyilt"
-      ],
-      "image": "https://kreativ.hu/img-cache/f/u/g/g/e/fuggetlen-kozmedia-testulet-fkt-logo-cimlapra-v2-20261013-673-504-75-90-zc.webp",
-      "author": "T. R.",
-      "category": "",
-      "publishedAt": "2026-10-13T15:17:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "5b35083d",
-      "title": "A feat., a DDB, a Mito és a Publicis a jubileumi Effie élmezőnyében",
-      "url": "https://kreativ.hu/cikk/ime-a-jubileumi-effie-shortlistje-1",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Idén 25 éves a Reklám Világszövetség (IAA) Magyarországi Tagozata és a Magyarországi Kommunikációs Ügynökségek Szövetsége (MAKSZ) által szervezett hazai Effie. Ezúttal 49 sikeres pályamű szerepel a…",
-      "fullSummary": "Idén 25 éves a Reklám Világszövetség (IAA) Magyarországi Tagozata és a Magyarországi Kommunikációs Ügynökségek Szövetsége (MAKSZ) által szervezett hazai Effie. Ezúttal 49 sikeres pályamű szerepel a…",
-      "tags": [
-        "Maksz",
-        "Awards",
-        "Nemzetkozi Reklamszovetseg",
-        "Advertising",
-        "Media",
-        "Agencies"
-      ],
-      "rawTags": [
-        "maksz",
-        "effie",
-        "nemzetkozi-reklamszovetseg",
-        "reklam",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/e/f/f/i/e/effie-dij-logo-szalcsiszolt-femen-png-0-20261014-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-13T13:31:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "ff2cd4ff",
-      "title": "Australian campaign imagines life without migrant workers",
-      "url": "https://www.famouscampaigns.com/2026/10/australian-campaign-imagines-life-without-migrant-workers/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Hospitality NT, the industry body representing pubs, restaurants and hotels in Australia’s Northern Territory, has released a satirical video imagining how hospitality and care services would cope without migrant workers. Shared on…",
-      "fullSummary": "Hospitality NT, the industry body representing pubs, restaurants and hotels in Australia’s Northern Territory, has released a satirical video imagining how hospitality and care services would cope without migrant workers. Shared on Instagram, the A.I film turns a political debate into a simple question: what happens when the people doing these jobs are no longer […]",
-      "tags": [
-        "Cause Related",
-        "PR",
-        "Campaigns",
-        "Food & Drink"
-      ],
-      "rawTags": [
-        "Cause Related",
-        "PR"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/hospitality-NT-1.mp4",
-      "author": "Staff",
-      "category": "Cause Related",
-      "publishedAt": "2026-10-13T12:32:47Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "470d0bd2",
-      "title": "Nevet vált a FILMBOX+ csatornákat üzemeltető SPI International",
-      "url": "https://kreativ.hu/cikk/nevet-valt-a-filmbox-csatornakat-uzemelteto-spi-international",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Új néven működik tovább a Magyarországon is elérhető FILMBOX+ filmcsatornák és a FILMBOX+ Stream streamingszolgáltatás üzemeltetője, az SPI International. A CANAL+ csoporthoz tartozó médiavállalat új…",
-      "fullSummary": "Új néven működik tovább a Magyarországon is elérhető FILMBOX+ filmcsatornák és a FILMBOX+ Stream streamingszolgáltatás üzemeltetője, az SPI International. A CANAL+ csoporthoz tartozó médiavállalat új…",
-      "tags": [
-        "Canal",
-        "Filmbox",
-        "Spi International",
-        "Filmcsatorna",
-        "Media",
-        "Popkult"
-      ],
-      "rawTags": [
-        "canal",
-        "filmbox",
-        "spi-international",
-        "filmcsatorna",
-        "media",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/c/a/n/a/l/canal-20261013-400-300-90-zc.webp",
-      "author": "S. D.",
-      "category": "",
-      "publishedAt": "2026-10-13T11:48:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "6467b487",
-      "title": "Sorszámért játszmáznak a Katona József Színház karakterei",
-      "url": "https://kreativ.hu/cikk/sorszamert-jatszmaznak-a-katona-jozsef-szinhaz-karakterei",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A Katona és a Telekom együttműködésének első fejezetében Rujder Vivien, Tasnádi Bence és Elek Ferenc egészen szokatlan helyen tűnik fel.",
-      "fullSummary": "A Katona és a Telekom együttműködésének első fejezetében Rujder Vivien, Tasnádi Bence és Elek Ferenc egészen szokatlan helyen tűnik fel.",
-      "tags": [
-        "Telekom",
-        "Katona Jozsef Szinhaz",
-        "Advertising"
-      ],
-      "rawTags": [
-        "telekom",
-        "katona-jozsef-szinhaz",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/k/a/t/o/n/katona-telekom-2-png-20261013-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-13T10:39:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-14T08:36:43Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "2bdb2428",
-      "title": "Rangos nemzetközi elismerést kapott a Rothman, és annak egyik alapítója, Balatoni Zsófia",
-      "url": "https://kreativ.hu/cikk/rangos-nemzetkozi-elismeres-a-rothman-roman-ugynoksegnek-es-egyik-alapitojanak-balatoni-zsofianak",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Először szerepel magyar tulajdonú ügynökség a világ 300 legnagyobb PR-cége között: a Rothman & Roman felkerült a PRovoke Media Global Top 300 rangsorára. Balatoni Zsófia, a csoport társalapítója…",
-      "fullSummary": "Először szerepel magyar tulajdonú ügynökség a világ 300 legnagyobb PR-cége között: a Rothman & Roman felkerült a PRovoke Media Global Top 300 rangsorára. Balatoni Zsófia, a csoport társalapítója…",
-      "tags": [
-        "Advertising",
-        "Media",
-        "Agencies"
-      ],
-      "rawTags": [
-        "reklam",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/b/a/l/a/t/balatoni-zsofia-1-20261013-690-920-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-13T09:15:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "e6f42619",
-      "title": "Foster’s blows the froth off beer advertising",
-      "url": "https://www.famouscampaigns.com/2026/10/fosters-blows-the-froth-off-beer-advertising/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Foster’s is sending up the solemn business of beer advertising in ‘The Amber Nectar’, a new campaign from Publicis London that revives its ‘Good Call’ platform. Directed by Carl Sundemo through MindsEye, the 20-second film serves up…",
-      "fullSummary": "Foster’s is sending up the solemn business of beer advertising in ‘The Amber Nectar’, a new campaign from Publicis London that revives its ‘Good Call’ platform. Directed by Carl Sundemo through MindsEye, the 20-second film serves up cinematic landscapes, dramatic ingredient stories and rather more reverence than a pint probably deserves. Then the silliness creeps […]",
-      "tags": [
-        "Advertising",
-        "Food & Drink",
-        "Agencies",
-        "Campaigns",
-        "Film & TV"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Food & Drink"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/foster-good-call.mp4",
-      "author": "James Herring",
-      "category": "Advertising",
-      "publishedAt": "2026-10-13T08:29:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-13T10:27:13Z",
-      "enrichAttempts": 0
     }
   ]
 }
