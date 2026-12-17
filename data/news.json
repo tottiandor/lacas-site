@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:13:03Z",
+  "generatedAt": "2026-12-17T09:39:36Z",
   "itemCount": 400,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "site": "https://www.thedrum.com/",
       "accent": "#00d1b2",
       "status": "error",
-      "error": "failed to fetch https://www.thedrum.com/: HTTP Error 403: Forbidden",
+      "error": "no JSON-LD itemListElement found on The Drum front page",
       "count": 0
     },
     {
@@ -50,6 +50,370 @@
   ],
   "items": [
     {
+      "id": "b8b388e6",
+      "title": "Magyar animáció a Sundance versenyeprogramjában",
+      "url": "https://kreativ.hu/cikk/magyar-animacio-a-sundance-versenyeprogramjaban",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "",
+      "fullSummary": "",
+      "tags": [],
+      "rawTags": [],
+      "image": "https://kreativ.hu/img-cache/a/d/g/w/a/adgwa-ata-vis-02-20261216-920-690-90-zc.webp",
+      "author": "",
+      "category": "",
+      "publishedAt": "2026-12-17T09:39:36Z",
+      "datePrecise": false,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "ebbf2d21",
+      "title": "Ezek a karácsonyi márkamegjelenések érték el a legtöbb fogyasztót itthon",
+      "url": "https://kreativ.hu/cikk/adventi-naptarak-luxusbotranyok-es-karacsonyi-kampanyok-igy-szerepeltek-a-markak-a-magyar-mediaban",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "",
+      "fullSummary": "",
+      "tags": [
+        "Branding"
+      ],
+      "rawTags": [],
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-1030979413-jpeg-20261216-920-690-90-zc.webp",
+      "author": "",
+      "category": "",
+      "publishedAt": "2026-12-17T09:39:36Z",
+      "datePrecise": false,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "1a0babbd",
+      "title": "Bánhegyi Zsófiát választották az Európai Marketing Szövetség alelnökévé",
+      "url": "https://kreativ.hu/cikk/banhegyi-zsofiat-valasztottak-az-europai-marketing-szovetseg-alelnokeve",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "",
+      "fullSummary": "",
+      "tags": [],
+      "rawTags": [],
+      "image": "https://kreativ.hu/img-cache/b/a/n/h/e/banhegyi-zsofia-1x1-20261216-920-690-90-zc.webp",
+      "author": "",
+      "category": "",
+      "publishedAt": "2026-12-17T09:39:36Z",
+      "datePrecise": false,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "196a4fde",
+      "title": "Mi van, ha az AI csak szimulálja, hogy tudatos? És ha azt játssza meg, hogy nem az?",
+      "url": "https://kreativ.hu/cikk/mi-van-ha-az-ai-csak-szimulalja-hogy-tudatos-es-ha-azt-jatssza-meg-hogy-nem-az",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "",
+      "fullSummary": "",
+      "tags": [
+        "AI"
+      ],
+      "rawTags": [],
+      "image": null,
+      "author": "",
+      "category": "",
+      "publishedAt": "2026-12-17T09:39:36Z",
+      "datePrecise": false,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "d0fbfabf",
+      "title": "Mohács: sorstragédia vagy tisztes helytállás? – Eltérő érdekek formálta kommunikáció",
+      "url": "https://kreativ.hu/cikk/mohacs-mohacs-500-interju-evfordulo-dr-varga-szabolcs-tortenesz-nemzeti-identitas-sorstragedia-helytallas-kommunikacio",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "",
+      "fullSummary": "",
+      "tags": [],
+      "rawTags": [],
+      "image": null,
+      "author": "",
+      "category": "",
+      "publishedAt": "2026-12-17T09:39:36Z",
+      "datePrecise": false,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "6cf8c072",
+      "title": "Zsolt Péter: A Sajtóalapot hibrid pénzosztó rendszerként kellene felépíteni",
+      "url": "https://kreativ.hu/cikk/zsolt-peter-szociologus-uj-mediatorveny-sajtoalap-finanszirozas-tarsadalmi-vita",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "",
+      "fullSummary": "",
+      "tags": [
+        "Media"
+      ],
+      "rawTags": [],
+      "image": null,
+      "author": "",
+      "category": "",
+      "publishedAt": "2026-12-17T09:39:36Z",
+      "datePrecise": false,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "007442f0",
+      "title": "Briefből kampány-előkészítés: munkavégzés a marketingben az AI-agentek korában",
+      "url": "https://kreativ.hu/cikk/briefbol-kampany-elokeszites-munkavegzes-a-marketingben-az-ai-agentek-koraban",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Egy kampány elindítását számos előkészítő feladat előzi meg a piackutatástól a célcsoport meghatározásán át a csatornaválasztásig. A mesterséges intelligenciát a marketingesek ma jellemzően…",
+      "fullSummary": "Egy kampány elindítását számos előkészítő feladat előzi meg a piackutatástól a célcsoport meghatározásán át a csatornaválasztásig. A mesterséges intelligenciát a marketingesek ma jellemzően szövegírásra, ötletelésre vagy képgenerálásra használják, az AI-agentek azonban ennél jóval többre képesek: megfelelő vállalati integrációval akár a teljes kampány-előkészítés aktív résztvevőivé válhatnak. De hogyan működhet ez a gyakorlatban, és miként…",
+      "tags": [
+        "Marketing",
+        "AI",
+        "AI Agent",
+        "Frontendart",
+        "Kampany Elokeszites",
+        "Advertising"
+      ],
+      "rawTags": [
+        "marketing",
+        "mesterseges-intelligencia",
+        "ai-agent",
+        "frontendart",
+        "kampany-elokeszites",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/v/i/t/a/l/vitaly-gariev-if8u33wram4-unsplash-20261214-920-690-90-zc.webp",
+      "author": "Kónya Róbert",
+      "category": "",
+      "publishedAt": "2026-12-17T09:19:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "8b6b3919",
+      "title": "A GVH döntése miatt Vaszily Miklós nem vásárolja ki Ziegler Gábort az Indamediából",
+      "url": "https://kreativ.hu/cikk/a-gvh-dontese-miatt-vaszily-miklos-nem-vasarolja-ki-ziegler-gabort-az-indamediabol",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Gazdasági Versenyhivatal nem támogatja a tranzakciót, ezért Vaszily Miklós és Ziegler Gábor végül nem valósítja meg az Indamedia 50 százalékos tulajdonrészének tervezett adásvételét.",
+      "fullSummary": "A Gazdasági Versenyhivatal nem támogatja a tranzakciót, ezért Vaszily Miklós és Ziegler Gábor végül nem valósítja meg az Indamedia 50 százalékos tulajdonrészének tervezett adásvételét.",
+      "tags": [
+        "Gvh",
+        "Vaszily Miklos",
+        "Kivasarlas",
+        "Ziegler Gabor",
+        "Indamedia",
+        "Nem Tamogatja"
+      ],
+      "rawTags": [
+        "gvh",
+        "vaszily-miklos",
+        "kivasarlas",
+        "ziegler-gabor",
+        "indamedia",
+        "nem-tamogatja",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/v/a/s/z/i/vaszily-miklos-tavolabbi0-20261217-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-17T09:03:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "527755e3",
+      "title": "Koltay András Médiatanácsa közel 200 millió forint jutalmat vett fel öt év alatt, feljelentést tesz az NMHH",
+      "url": "https://kreativ.hu/cikk/koltay-andras-mediatanacsa-kozel-200-millio-forint-jutalmat-vett-fel-ot-ev-alatt-feljelentest-tesz-az-nmhh",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Hűtlen kezelés gyanúja miatt tesz feljelentést a Nemzeti Média- és Hírközlési Hatóság (NMHH) a Koltay András vezette korábbi Médiatanács jutalmazási gyakorlata miatt. A testület 2022 és 2026 között…",
+      "fullSummary": "Hűtlen kezelés gyanúja miatt tesz feljelentést a Nemzeti Média- és Hírközlési Hatóság (NMHH) a Koltay András vezette korábbi Médiatanács jutalmazási gyakorlata miatt. A testület 2022 és 2026 között összesen 197,1 millió forint jutalmat szavazott meg tagjainak, holott a vonatkozó szabályok szerint csak tiszteletdíjra és költségtérítésre lettek volna jogosultak.",
+      "tags": [
+        "Mta",
+        "Nmhh",
+        "Mediatanacs",
+        "Feljelentes",
+        "Koltay Andras",
+        "Media"
+      ],
+      "rawTags": [
+        "mta",
+        "nmhh",
+        "mediatanacs",
+        "feljelentes",
+        "koltay-andras",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/k/o/l/t/a/koltay-andras-20261217-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-17T08:30:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "2f3c4484",
+      "title": "Távozik a SPAR-tól Maczelka Márk kommunikációs vezető",
+      "url": "https://kreativ.hu/cikk/spar-maczelka-marka-kiskereskedelem-karrier-tavozas",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Közel 15 év után, 2027 januárjában távozik a SPAR Magyarországtól Maczelka Márk, ahol 2015 óta irányította a vállalat kommunikációs tevékenységét. A szakember új területen, más pozícióban folytatja…",
+      "fullSummary": "Közel 15 év után, 2027 januárjában távozik a SPAR Magyarországtól Maczelka Márk, ahol 2015 óta irányította a vállalat kommunikációs tevékenységét. A szakember új területen, más pozícióban folytatja pályafutását.",
+      "tags": [
+        "Retail",
+        "Careers",
+        "Spar",
+        "Maczelka Mark",
+        "Media"
+      ],
+      "rawTags": [
+        "kiskereskedelem",
+        "karrier",
+        "spar",
+        "maczelka-mark",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/1/7/9/7/4/1797430089420-jpeg0-20261217-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-17T01:51:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "12a7b921",
+      "title": "The best experiential and COOH campaigns of 2026",
+      "url": "https://www.famouscampaigns.com/2026/12/the-best-experiential-and-cooh-campaigns-of-2026/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Our pick of the best experiential, live activations, and creative out-of-home campaigns of 2026, picked from the stunts, pop-ups and installations we covered on Famous Campaigns this year. IKEA had 120 runners do a marathon round its…",
+      "fullSummary": "Our pick of the best experiential, live activations, and creative out-of-home campaigns of 2026, picked from the stunts, pop-ups and installations we covered on Famous Campaigns this year. IKEA had 120 runners do a marathon round its Croydon store, then handed them a medal to assemble. A Düsseldorf gallery put rowing machines in front of […]",
+      "tags": [
+        "COOH",
+        "Experiential",
+        "Campaigns"
+      ],
+      "rawTags": [
+        "COOH",
+        "Experiential"
+      ],
+      "image": null,
+      "author": "James Herring",
+      "category": "COOH",
+      "publishedAt": "2026-12-17T00:01:59Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "b4af8fe6",
+      "title": "The Best Movie Poster Of 2026",
+      "url": "https://theinspiration.com/2026/12/the-best-movie-poster-of-2026/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "What makes the best movie poster of 2026? This year the one-sheet came back as a piece of design in its own right – bold, strange and often beautifully simple. We have gathered a handful of favourites that prove a great poster can still…",
+      "fullSummary": "What makes the best movie poster of 2026? This year the one-sheet came back as a piece of design in its own right – bold, strange and often beautifully simple. We have gathered a handful of favourites that prove a great poster can still sell a film long before the first frame hits the screen.… The post The Best Movie Poster Of 2026 appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Graphics",
+        "Film & TV",
+        "Design",
+        "Poster"
+      ],
+      "rawTags": [
+        "Graphics",
+        "Film",
+        "Graphic Design",
+        "Poster"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/64010-37f54df5.jpg",
+      "author": "Daniel Ingvartsen",
+      "category": "Graphics",
+      "publishedAt": "2026-12-16T21:01:35Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "dcd8ac44",
+      "title": "The New Euro Banknotes Swap Bridges For Birds And Rivers",
+      "url": "https://theinspiration.com/2026/12/the-new-euro-banknotes-swap-bridges-for-birds-and-rivers/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "The new euro banknotes are here – at least on paper. The European Central Bank has picked \"Rivers and birds\" by the Germany-based design studio Atelier Goppel-Toperngpong (Gisela Goppel and Florian Toperngpong) as the look of the next euro…",
+      "fullSummary": "The new euro banknotes are here – at least on paper. The European Central Bank has picked \"Rivers and birds\" by the Germany-based design studio Atelier Goppel-Toperngpong (Gisela Goppel and Florian Toperngpong) as the look of the next euro series, replacing the windows, gateways and bridges that have decorated our wallets since 2002. The winning… The post The New Euro Banknotes Swap Bridges For Birds And Rivers appeared first on…",
+      "tags": [
+        "Design",
+        "Animals",
+        "Creative Ideas",
+        "Design Inspiration"
+      ],
+      "rawTags": [
+        "Design",
+        "Animals",
+        "Creative Ideas",
+        "Design Inspiration"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63999-64589082.jpg",
+      "author": "Daniel Ingvartsen",
+      "category": "Design",
+      "publishedAt": "2026-12-16T19:33:25Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "667281eb",
+      "title": "Spirit Level Vodka: The Bottle Is The Level",
+      "url": "https://theinspiration.com/2026/12/spirit-level-vodka-the-bottle-is-the-level/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "Spirit Level Vodka shows how a single, simple idea can carry an entire packaging design. Why the Spirit Level Vodka packaging works The concept turns a pun into a physical object. Spirit is a word for strong alcohol and part of the name of…",
+      "fullSummary": "Spirit Level Vodka shows how a single, simple idea can carry an entire packaging design. Why the Spirit Level Vodka packaging works The concept turns a pun into a physical object. Spirit is a word for strong alcohol and part of the name of the carpenter's tool, and OHG builds the whole bottle around that… The post Spirit Level Vodka: The Bottle Is The Level appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Design",
+        "Campaigns",
+        "Packaging",
+        "Poduct Design"
+      ],
+      "rawTags": [
+        "Design",
+        "Campaign",
+        "Packaging",
+        "Poduct Design"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63983-e50de56e.jpg",
+      "author": "Daniel Ingvartsen",
+      "category": "Design",
+      "publishedAt": "2026-12-16T19:16:31Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 0
+    },
+    {
       "id": "6f8a0942",
       "title": "Takács Ildikó Katalin lett a Nemzeti Filmintézet vezetője",
       "url": "https://kreativ.hu/cikk/megvan-az-nfi-vezetoje",
@@ -57,7 +421,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Dr. Takács Ildikó Katalin veszi át a Nemzeti Filmintézet (NFI) vezetését 2027. január 5-től. Kinevezéséről egy nyílt pályázati eljárás végén, a szakmai értékelőbizottság egyhangú javaslata alapján…",
-      "fullSummary": "Dr. Takács Ildikó Katalin veszi át a Nemzeti Filmintézet (NFI) vezetését 2027. január 5-től. Kinevezéséről egy nyílt pályázati eljárás végén, a szakmai értékelőbizottság egyhangú javaslata alapján született döntés. Az új vezető kiválasztása a magyar filmszakmai reformfolyamat egyik fontos állomása.",
+      "fullSummary": "Dr. Takács Ildikó Katalin veszi át a Nemzeti Filmintézet (NFI) vezetését 2027. január 5-től. Kinevezéséről egy nyílt pályázati eljárás végén, a szakmai értékelőbizottság egyhangú javaslata alapján…",
       "tags": [
         "Film & TV",
         "Nemzeti Filmintezet",
@@ -72,7 +436,7 @@
         "nfi",
         "popkult"
       ],
-      "image": "https://kreativ.hu/img-cache/t/a/k/a/c/takacs-ildiko-katalin-nfi-elnok-vezerigazgato-2026-foto-bertalanpeter0-20261216-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/t/a/k/a/c/takacs-ildiko-katalin-nfi-elnok-vezerigazgato-2026-foto-bertalanpeter0-20261216-690-920-90-zc.webp",
       "author": "S. D.",
       "category": "",
       "publishedAt": "2026-12-16T09:22:00Z",
@@ -102,7 +466,7 @@
         "unicum",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/u/n/i/c/u/unicum-kep-20261216-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/u/n/i/c/u/unicum-kep-20261216-54975-733-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-16T08:56:00Z",
@@ -112,13 +476,13 @@
     },
     {
       "id": "8a6f0274",
-      "title": "ICEHOTEL 37 — Art Made of Ice and Snow",
+      "title": "ICEHOTEL 37 — Art Made Of Ice And Snow",
       "url": "https://theinspiration.com/2026/12/icehotel-37-art-made-of-ice-and-snow/",
       "source": "theinspiration",
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Every winter, ICEHOTEL transforms a frozen stretch of the Torne River in northern Sweden into a one-of-a-kind hotel and art exhibition. Now in its 37th edition, the experience brings together 31 artists from 14 countries, who have created…",
-      "fullSummary": "Every winter, ICEHOTEL transforms a frozen stretch of the Torne River in northern Sweden into a one-of-a-kind hotel and art exhibition. Now in its 37th edition, the experience brings together 31 artists from 14 countries, who have created 12 unique art suites, a ceremony hall and a series of other installations — all made from… The post ICEHOTEL 37 — Art Made of Ice and Snow appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "Every winter, ICEHOTEL transforms a frozen stretch of the Torne River in northern Sweden into a one-of-a-kind hotel and art exhibition. Now in its 37th edition, the experience brings together 31 artists from 14 countries, who have created 12 unique art suites, a ceremony hall and a series of other installations — all made from… The post ICEHOTEL 37 — Art Made Of Ice And Snow appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Art",
         "Artist Spotlight",
@@ -131,7 +495,7 @@
         "Artwork",
         "Contemporary Art"
       ],
-      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63966-27fee715.jpg",
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/63962-d799a694.jpg",
       "author": "René Kammersgaard",
       "category": "Art",
       "publishedAt": "2026-12-16T08:13:12Z",
@@ -147,7 +511,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Három magyar kampány összesen hét díjat szerzett a nemzetközi kreatívversenyen, amelynek idei mezőnyében 364 elismerést, köztük nyolc Grand Prix-t ítéltek oda. Az év ügynöksége a VML United States,…",
-      "fullSummary": "Három magyar kampány összesen hét díjat szerzett a nemzetközi kreatívversenyen, amelynek idei mezőnyében 364 elismerést, köztük nyolc Grand Prix-t ítéltek oda. Az év ügynöksége a VML United States, az év ügynökségi hálózata a VML, az év független ügynöksége pedig a Jung von Matt lett. Az Epica nemzetközi zsűrijében idén is képviseltette magát a Kreatív.",
+      "fullSummary": "Három magyar kampány összesen hét díjat szerzett a nemzetközi kreatívversenyen, amelynek idei mezőnyében 364 elismerést, köztük nyolc Grand Prix-t ítéltek oda. Az év ügynöksége a VML United States,…",
       "tags": [
         "Verseny",
         "Dijak",
@@ -206,7 +570,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Hat ezüst- és egy bronzéremmel zárták a magyar érdekeltségű kampányok az egyik legjelentősebb európai PR- és kommunikációs versenyt. Az Uniomedia három, a Noguchi, az Artificial Group, a Publicis…",
-      "fullSummary": "Hat ezüst- és egy bronzéremmel zárták a magyar érdekeltségű kampányok az egyik legjelentősebb európai PR- és kommunikációs versenyt. Az Uniomedia három, a Noguchi, az Artificial Group, a Publicis Groupe Hungary, valamint a Star Network és a Mindshare egy-egy díjat szerzett.",
+      "fullSummary": "Hat ezüst- és egy bronzéremmel zárták a magyar érdekeltségű kampányok az egyik legjelentősebb európai PR- és kommunikációs versenyt. Az Uniomedia három, a Noguchi, az Artificial Group, a Publicis…",
       "tags": [
         "PR",
         "Noguchi",
@@ -222,7 +586,7 @@
         "european-excellence-awards",
         "verseny"
       ],
-      "image": "https://kreativ.hu/img-cache/1/7/9/7/2/1797253409648-jpeg-20261216-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/1/7/9/7/2/1797253409648-jpeg-20261216-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-15T18:35:00Z",
@@ -276,7 +640,7 @@
         "mtva",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/d/a/v/i/d/david-joo-zsanett-meghallgatasa-20261215-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/d/a/v/i/d/david-joo-zsanett-meghallgatasa-20261215-54975-733-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-15T17:32:00Z",
@@ -302,7 +666,7 @@
         "magyar-ujsagirok-orszagos-szovetsege",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/d/-/m/t/z/d-mtz20260526007-839626-20260702-1620-0-90-cr-webp-20261215-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/d/-/m/t/z/d-mtz20260526007-839626-20260702-1620-0-90-cr-webp-20261215-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-15T16:01:00Z",
@@ -362,7 +726,7 @@
         "excellence-awards",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-mikhail-nilov-8939052-20261215-690-920-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-mikhail-nilov-8939052-20261215-920-690-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-15T12:21:00Z",
@@ -419,7 +783,7 @@
         "streaming",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/s/t/o/c/k/stocksnap-room-2559790-1920-20261215-690-920-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/s/t/o/c/k/stocksnap-room-2559790-1920-20261215-920-690-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-15T09:41:00Z",
@@ -2494,13 +2858,13 @@
     },
     {
       "id": "09a73253",
-      "title": "Apple — Features to make parenting more accessible",
+      "title": "Apple — Features To Make Parenting More Accessible",
       "url": "https://theinspiration.com/2026/12/apple-features-to-make-parenting-more-accessible/",
       "source": "theinspiration",
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Apple's newest accessibility film puts parents front and centre. Set to IDLES' raw, energetic version of \"The Wheels on the Bus\", the spot follows parents with disabilities through the busy, everyday moments of family life – and shows how…",
-      "fullSummary": "Apple's newest accessibility film puts parents front and centre. Set to IDLES' raw, energetic version of \"The Wheels on the Bus\", the spot follows parents with disabilities through the busy, everyday moments of family life – and shows how Apple accessibility features already built into iPhone and Apple Watch help them keep up with it… The post Apple — Features to make parenting more accessible appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "Apple's newest accessibility film puts parents front and centre. Set to IDLES' raw, energetic version of \"The Wheels on the Bus\", the spot follows parents with disabilities through the busy, everyday moments of family life – and shows how Apple accessibility features already built into iPhone and Apple Watch help them keep up with it… The post Apple — Features To Make Parenting More Accessible appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Advertising",
         "Apple",
@@ -2826,13 +3190,13 @@
     },
     {
       "id": "832849cd",
-      "title": "Pantone — Color of the Year 2027",
+      "title": "Pantone — Color Of The Year 2027",
       "url": "https://theinspiration.com/2026/12/pantone-color-of-the-year-2027/",
       "source": "theinspiration",
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Pantone has picked Aqua Splash as its Color of the Year for 2027 — a fresh blue-green shade inspired by the fluidity of water and the balance between nature, technology and wellbeing. More than just a colour forecast, the annual…",
-      "fullSummary": "Pantone has picked Aqua Splash as its Color of the Year for 2027 — a fresh blue-green shade inspired by the fluidity of water and the balance between nature, technology and wellbeing. More than just a colour forecast, the annual announcement turns a single hue into a global creative platform, influencing everything from fashion and… The post Pantone — Color of the Year 2027 appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "Pantone has picked Aqua Splash as its Color of the Year for 2027 — a fresh blue-green shade inspired by the fluidity of water and the balance between nature, technology and wellbeing. More than just a colour forecast, the annual announcement turns a single hue into a global creative platform, influencing everything from fashion and… The post Pantone — Color Of The Year 2027 appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Design",
         "Creative Ideas",
@@ -3261,13 +3625,13 @@
     },
     {
       "id": "a315cc14",
-      "title": "Neon — Artificial: Artwork Made by Humans",
+      "title": "Neon — Artificial: Artwork Made By Humans",
       "url": "https://theinspiration.com/2026/11/neon-artificial-artwork-made-by-humans/",
       "source": "theinspiration",
       "sourceName": "The Inspiration",
       "accent": "#f5b301",
       "summary": "Neon created a movie poster for Artificial that looks like it was generated by AI — except every strange detail was deliberately drawn by a human artist. The image is filled with familiar AI glitches: a half-submerged Golden Gate Bridge,…",
-      "fullSummary": "Neon created a movie poster for Artificial that looks like it was generated by AI — except every strange detail was deliberately drawn by a human artist. The image is filled with familiar AI glitches: a half-submerged Golden Gate Bridge, an upside-down plane, snakes disguised as tree branches and a mysterious face hiding in a… The post Neon — Artificial: Artwork Made by Humans appeared first on THEINSPIRATION.COM .",
+      "fullSummary": "Neon created a movie poster for Artificial that looks like it was generated by AI — except every strange detail was deliberately drawn by a human artist. The image is filled with familiar AI glitches: a half-submerged Golden Gate Bridge, an upside-down plane, snakes disguised as tree branches and a mysterious face hiding in a… The post Neon — Artificial: Artwork Made By Humans appeared first on THEINSPIRATION.COM .",
       "tags": [
         "Art",
         "Design",
@@ -11526,419 +11890,6 @@
       "publishedAt": "2026-10-19T09:04:00Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-20T08:25:58Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "f2b9eed7",
-      "title": "Animációs film főszereplője lett az autista Barbie",
-      "url": "https://kreativ.hu/cikk/autista-barbie-mattel-cinemon-tarsadalmi-kampany",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az Autistic Art Alapítvány, a Cinemon Entertainment és a Mattel együttműködésében készült új animációs kisfilm a súlyosan autista fiatalok felnőtté válásának nehézségeit járja körül.",
-      "fullSummary": "Az Autistic Art Alapítvány, a Cinemon Entertainment és a Mattel együttműködésében készült új animációs kisfilm a súlyosan autista fiatalok felnőtté válásának nehézségeit járja körül.",
-      "tags": [
-        "Barbie",
-        "Autista Barbie Baba",
-        "Advertising",
-        "Film & TV"
-      ],
-      "rawTags": [
-        "barbie",
-        "autista-barbie-baba",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/p/l/a/k/a/plakat-autistic-art-x-cinemon-x-barbie-animacios-film-20261019-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-19T08:57:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-20T08:25:58Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "fdc2cdf0",
-      "title": "Plakáttörvény: megfelelő átmeneti időt, differenciált szabályozást kér az MRSZ",
-      "url": "https://kreativ.hu/cikk/plakattorveny-megfelelo-atmeneti-idot-differencialt-szabalyozast-ker-az-mrsz",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A miniszterelnökhöz fordul a Magyar Reklámszövetség: a szakmai szervezet szerint a kisvállalkozásokat ellehetetleníti, a kék plakátok korábbi haszonélvezőit pedig helyzetbe hozza az aláírás előtt…",
-      "fullSummary": "A miniszterelnökhöz fordul a Magyar Reklámszövetség: a szakmai szervezet szerint a kisvállalkozásokat ellehetetleníti, a kék plakátok korábbi haszonélvezőit pedig helyzetbe hozza az aláírás előtt…",
-      "tags": [
-        "Kkv",
-        "Magyar Reklamszovetseg",
-        "OOH",
-        "Plakattorveny",
-        "Advertising",
-        "Media"
-      ],
-      "rawTags": [
-        "kkv",
-        "magyar-reklamszovetseg",
-        "ooh",
-        "plakattorveny",
-        "reklam",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-398011759-1-jpeg-0-20261019-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-19T07:50:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-19T08:45:29Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "db0f2c86",
-      "title": "Kraft turns Parmesan into a bag charm for cheese emergencies",
-      "url": "https://www.famouscampaigns.com/2026/10/kraft-turns-parmesan-into-a-bag-charm-for-cheese-emergencies/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Kraft Natural Cheese has shrunk its grated cheese shaker into a clip-on bag accessory, giving fans a portable Parmesan supply wherever lunch takes them. Called ‘Pocket Parm’, the miniature bottles come with colourful collectible charms and…",
-      "fullSummary": "Kraft Natural Cheese has shrunk its grated cheese shaker into a clip-on bag accessory, giving fans a portable Parmesan supply wherever lunch takes them. Called ‘Pocket Parm’, the miniature bottles come with colourful collectible charms and contain actual cheese. The limited giveaway also previews three new flavours: Tomato Basil Parmesan, Garlic Herb Parmesan and Grated […]",
-      "tags": [
-        "Food & Drink",
-        "PR"
-      ],
-      "rawTags": [
-        "Food & Drink",
-        "PR"
-      ],
-      "image": null,
-      "author": "Staff",
-      "category": "Food & Drink",
-      "publishedAt": "2026-10-19T06:13:52Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-19T08:45:29Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "5cec3515",
-      "title": "Balatoni Zsófia a Gryllus-botrányról: A jó szándék nem elég. Kell egy emberi-szakmai minimum",
-      "url": "https://kreativ.hu/cikk/balatoni-zsofia-velemeny-pr-gryllus-rtl-dm-wpp",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Október 16-án pénteken derült ki, hogy egy megrendezett televíziós rosszulléttel akarta felhívni a figyelmet a menopauza tüneteire a DM, a WPP Media és az RTL közös akciója. Az akció hatalmas…",
-      "fullSummary": "Október 16-án pénteken derült ki, hogy egy megrendezett televíziós rosszulléttel akarta felhívni a figyelmet a menopauza tüneteire a DM, a WPP Media és az RTL közös akciója. Az akció hatalmas…",
-      "tags": [
-        "Dm",
-        "Agencies",
-        "RTL",
-        "Wpp Media",
-        "Gryllus Dorka",
-        "Mediahekk"
-      ],
-      "rawTags": [
-        "dm",
-        "wpp",
-        "rtl",
-        "wpp-media",
-        "gryllus-dorka",
-        "mediahekk",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/b/a/l/a/t/balatoni-zsofia-1-20261013-1200-0-90-cr-webp-0-20261019-920-690-90-zc.webp",
-      "author": "Balatoni Zsófia",
-      "category": "",
-      "publishedAt": "2026-10-18T23:05:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-19T08:45:29Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "4f58db05",
-      "title": "Pringles offers fans the chance to be buried in one of its cans",
-      "url": "https://www.famouscampaigns.com/2026/10/pringles-offers-fans-the-chance-to-be-buried-in-one-of-its-cans/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Pringles is taking brand loyalty to the grave this Halloween, offering one fan a can-shaped cremation urn and what it calls an “afterlifetime” supply of crisps. The ‘Once You Drop’ campaign invites US fans to sign a “will and taste-ament”…",
-      "fullSummary": "Pringles is taking brand loyalty to the grave this Halloween, offering one fan a can-shaped cremation urn and what it calls an “afterlifetime” supply of crisps. The ‘Once You Drop’ campaign invites US fans to sign a “will and taste-ament” pledging to have their ashes buried in a Pringles can. The winner receives a personally […]",
-      "tags": [
-        "Food & Drink",
-        "PR",
-        "Branding",
-        "Campaigns"
-      ],
-      "rawTags": [
-        "Food & Drink",
-        "PR"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/Pringles-_-Once-You-Drop.mp4",
-      "author": "Staff",
-      "category": "Food & Drink",
-      "publishedAt": "2026-10-18T09:06:24Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-19T08:45:29Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "41e81431",
-      "title": "Just Eat delivers an excuse to miss absolutely nothing",
-      "url": "https://www.famouscampaigns.com/2026/10/just-eat-delivers-an-excuse-to-miss-absolutely-nothing/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Just Eat is making the moments people don’t want to leave the focus of its new global brand campaign, ‘Stay Just Where You Are’, created by VCCP. Eight films capture scenes worth sticking around for: a grandad bonding with his grandchild,…",
-      "fullSummary": "Just Eat is making the moments people don’t want to leave the focus of its new global brand campaign, ‘Stay Just Where You Are’, created by VCCP. Eight films capture scenes worth sticking around for: a grandad bonding with his grandchild, friends trying to secure festival tickets and people squeezing the most from the last […]",
-      "tags": [
-        "Advertising",
-        "Food & Drink",
-        "Branding",
-        "Campaigns"
-      ],
-      "rawTags": [
-        "Advertising",
-        "Food & Drink"
-      ],
-      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/10/Just-Eat-_-Stay-Just-Where-You-Are.mp4",
-      "author": "James Herring",
-      "category": "Advertising",
-      "publishedAt": "2026-10-18T08:47:01Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-19T08:45:29Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "4234732b",
-      "title": "Woolmark puts a see-through billboard in a sheep field",
-      "url": "https://www.famouscampaigns.com/2026/10/woolmark-puts-a-see-through-billboard-in-a-sheep-field/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Woolmark has installed a transparent billboard on a working Australian sheep farm, turning the flock behind it into the stars of its new global campaign by Wieden+Kennedy Sydney. “The creators of the world’s smartest fibre aren’t…",
-      "fullSummary": "Woolmark has installed a transparent billboard on a working Australian sheep farm, turning the flock behind it into the stars of its new global campaign by Wieden+Kennedy Sydney. “The creators of the world’s smartest fibre aren’t scientists. But they do wear white coats,” reads the sign. It’s an introduction to ‘Return to Real’, a platform […]",
-      "tags": [
-        "COOH",
-        "Fashion",
-        "Campaigns",
-        "OOH"
-      ],
-      "rawTags": [
-        "COOH",
-        "Fashion"
-      ],
-      "image": null,
-      "author": "Staff",
-      "category": "COOH",
-      "publishedAt": "2026-10-18T08:29:17Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-19T08:45:29Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "c6d69e94",
-      "title": "Mikor lesz a figyelemfelhívásból megtévesztés?",
-      "url": "https://kreativ.hu/cikk/rtl-gryllus-dorka-media-mediahekk-mprsz-wpp",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Egy megrendezett televíziós rosszulléttel akarta felhívni a figyelmet a menopauza tüneteire a dm, a WPP Media és az RTL közös akciója. A kampány kétségtelenül jelentős nyilvánosságot generált, de a…",
-      "fullSummary": "Egy megrendezett televíziós rosszulléttel akarta felhívni a figyelmet a menopauza tüneteire a dm, a WPP Media és az RTL közös akciója. A kampány kétségtelenül jelentős nyilvánosságot generált, de a…",
-      "tags": [
-        "Film & TV",
-        "PR",
-        "Media",
-        "Dm",
-        "Agencies",
-        "RTL"
-      ],
-      "rawTags": [
-        "tv",
-        "pr",
-        "media",
-        "dm",
-        "wpp",
-        "rtl",
-        "gryllus-dorka",
-        "mediahekk"
-      ],
-      "image": "https://kreativ.hu/img-cache/n/e/v/t/e/nevtelen-0-20261017-920-690-90-zc.webp",
-      "author": "Sz. Sz.",
-      "category": "",
-      "publishedAt": "2026-10-17T18:44:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-18T07:57:25Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "3df6760a",
-      "title": "Call of Duty — The Korean Alley",
-      "url": "https://theinspiration.com/2026/10/call-of-duty-the-korean-alley/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Call of Duty turned two of the world’s busiest streets into immersive portals to its latest game. On Sunset Boulevard in Los Angeles and Shoreditch High Street in London, the brand built an entire Korean alleyway inspired by the opening…",
-      "fullSummary": "Call of Duty turned two of the world’s busiest streets into immersive portals to its latest game. On Sunset Boulevard in Los Angeles and Shoreditch High Street in London, the brand built an entire Korean alleyway inspired by the opening level of Modern Warfare 4, complete with authentic shopfronts, neon signs, graffiti and painstakingly recreated […] The post Call of Duty — The Korean Alley appeared first on THEINSPIRATION.COM .",
-      "tags": [
-        "Advertising",
-        "Branding"
-      ],
-      "rawTags": [
-        "Advertising"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/Call-of-Duty-Builds-a-Korean-Alley-in-London-750x536.webp",
-      "author": "René Kammersgaard",
-      "category": "Advertising",
-      "publishedAt": "2026-10-17T07:42:04Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-17T07:42:48Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "e2083f45",
-      "title": "Paramount — Street Fighter",
-      "url": "https://theinspiration.com/2026/10/paramount-street-fighter/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Paramount turned London’s street signs into a playful promotion for the new Street Fighter movie. By adding the word “Fighter” in the franchise’s distinctive orange lettering to familiar signs in London, the campaign turned everyday city…",
-      "fullSummary": "Paramount turned London’s street signs into a playful promotion for the new Street Fighter movie. By adding the word “Fighter” in the franchise’s distinctive orange lettering to familiar signs in London, the campaign turned everyday city infrastructure into an instantly recognisable piece of film advertising. The idea is brilliantly simple: half the movie title was […] The post Paramount — Street Fighter appeared first on THEINSPIRATION.COM .",
-      "tags": [
-        "Advertising",
-        "Campaigns",
-        "Typography",
-        "Film & TV"
-      ],
-      "rawTags": [
-        "Advertising"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/1792038838425-750x536.webp",
-      "author": "René Kammersgaard",
-      "category": "Advertising",
-      "publishedAt": "2026-10-17T07:31:01Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-17T07:42:48Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "627e0dd9",
-      "title": "Több ügynökség előtt nyitná meg a megbízásokat az NKOH",
-      "url": "https://kreativ.hu/cikk/tobb-ugynokseg-elott-nyitna-meg-a-megbizasokat-az-nkoh",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Legfeljebb tíz-tíz szereplős keretmegállapodásokat készít elő a Nemzeti Kommunikációs Hivatal rendezvényszervezési, illetve kommunikációs és médiabeszerzési feladatokra. A tervek szerint a konkrét…",
-      "fullSummary": "Legfeljebb tíz-tíz szereplős keretmegállapodásokat készít elő a Nemzeti Kommunikációs Hivatal rendezvényszervezési, illetve kommunikációs és médiabeszerzési feladatokra. A tervek szerint a konkrét…",
-      "tags": [
-        "Kozbeszerzes",
-        "Tenderkiiras",
-        "Rendezvenytender",
-        "Nkoh",
-        "Advertising",
-        "Agencies"
-      ],
-      "rawTags": [
-        "kozbeszerzes",
-        "tenderkiiras",
-        "rendezvenytender",
-        "nkoh",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-1948745004-jpeg-0-20261016-920-690-90-zc.webp",
-      "author": "L. B.",
-      "category": "",
-      "publishedAt": "2026-10-16T15:40:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-17T07:42:48Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "466e2ab2",
-      "title": "Ők a 2026-os RGB Kreatív Design Award Pro döntősei",
-      "url": "https://kreativ.hu/cikk/rgb-kreativ-design-award-2026-pro-shortlist",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Idén összesen 161 nevezés érkezett az RGB Kreatív Design Awardra, szokás szerint két csoportban: a Pro kategóriába az üzleti munkákat, a Talentbe a diákok nevezéseit vártuk. Szerdán mindkét zsűri…",
-      "fullSummary": "Idén összesen 161 nevezés érkezett az RGB Kreatív Design Awardra, szokás szerint két csoportban: a Pro kategóriába az üzleti munkákat, a Talentbe a diákok nevezéseit vártuk. Szerdán mindkét zsűri…",
-      "tags": [
-        "Awards",
-        "Rgb Kreativ Design Award",
-        "Rgb Pro",
-        "2026",
-        "Verseny",
-        "Design"
-      ],
-      "rawTags": [
-        "shortlist",
-        "rgb-kreativ-design-award",
-        "rgb-pro",
-        "2026",
-        "verseny"
-      ],
-      "image": "https://kreativ.hu/img-cache/r/g/b/2/6/rgb26-social-media-story-1080x1920px-pro-01-png-20261016-609-812-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-16T12:27:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-17T07:42:48Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "ace3a8e7",
-      "title": "ROAR: magyar AI-kisfilm jutott az egymillió dolláros Higgsfield-verseny döntőjébe",
-      "url": "https://kreativ.hu/cikk/roar-magyar-ai-kisfilm-jutott-az-egymillio-dollaros-higgsfield-verseny-dontojebe",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "A Sisák Donát rendezte ROAR bekerült a Higgsfield Global Film Festival 126 döntős filmje közé. Az apa-lánya történetet feldolgozó kisfilm olyan versenyen szerepel, amelynek zsűrijében a Pixar…",
-      "fullSummary": "A Sisák Donát rendezte ROAR bekerült a Higgsfield Global Film Festival 126 döntős filmje közé. Az apa-lánya történetet feldolgozó kisfilm olyan versenyen szerepel, amelynek zsűrijében a Pixar…",
-      "tags": [
-        "Kisfilm",
-        "Filmverseny",
-        "AI",
-        "Popkult",
-        "Film & TV",
-        "Awards"
-      ],
-      "rawTags": [
-        "kisfilm",
-        "filmverseny",
-        "ai",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/r/o/a/r/-/roar-20261016-549-75-733-90-zc.webp",
-      "author": "L. B.",
-      "category": "",
-      "publishedAt": "2026-10-16T11:05:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-17T07:42:48Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "648914b9",
-      "title": "Összeállt a 2026-os RGB Kreatív Design Award Talent shortlistje, ők kerültek a legjobbak közé",
-      "url": "https://kreativ.hu/cikk/rgb-kreativ-design-award-talent-shortlist-2026",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Idén 161 nevezés érkezett összesen az RGB Kreatív Design Awardra. Ahogy már megszokhattátok, ezúttal is két külön csoportban hirdettük meg az RGB-t: a Pro kategóriába az üzleti munkákat, a Talentbe a…",
-      "fullSummary": "Idén 161 nevezés érkezett összesen az RGB Kreatív Design Awardra. Ahogy már megszokhattátok, ezúttal is két külön csoportban hirdettük meg az RGB-t: a Pro kategóriába az üzleti munkákat, a Talentbe a…",
-      "tags": [
-        "Awards",
-        "Rgb Kreativ Design Award",
-        "Rgb Talent",
-        "2026",
-        "Verseny",
-        "Design"
-      ],
-      "rawTags": [
-        "shortlist",
-        "rgb-kreativ-design-award",
-        "rgb-talent",
-        "2026",
-        "verseny"
-      ],
-      "image": "https://kreativ.hu/img-cache/r/g/b/2/6/rgb26-social-media-story-1080x1920px-talent-01-png-20261016-609-812-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-16T10:35:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-17T07:42:48Z",
       "enrichAttempts": 1
     }
   ]
