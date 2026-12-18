@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:39:36Z",
+  "generatedAt": "2026-12-18T09:27:19Z",
   "itemCount": 400,
   "sources": [
     {
@@ -8,7 +8,7 @@
       "site": "https://www.thedrum.com/",
       "accent": "#00d1b2",
       "status": "error",
-      "error": "no JSON-LD itemListElement found on The Drum front page",
+      "error": "failed to fetch https://www.thedrum.com/: HTTP Error 403: Forbidden",
       "count": 0
     },
     {
@@ -50,123 +50,248 @@
   ],
   "items": [
     {
-      "id": "b8b388e6",
-      "title": "Magyar animáció a Sundance versenyeprogramjában",
-      "url": "https://kreativ.hu/cikk/magyar-animacio-a-sundance-versenyeprogramjaban",
+      "id": "a9291f18",
+      "title": "A Duna és az RTL is bemutatja Zorán, Dusán és Presser jubileumi portréfilmjét",
+      "url": "https://kreativ.hu/cikk/a-duna-es-az-rtl-is-bemutatja-zoran-dusan-es-presser-jubileumi-portrefilmjet",
       "source": "kreativ",
       "sourceName": "Kreatív",
       "accent": "#e8453c",
-      "summary": "",
-      "fullSummary": "",
-      "tags": [],
-      "rawTags": [],
-      "image": "https://kreativ.hu/img-cache/a/d/g/w/a/adgwa-ata-vis-02-20261216-920-690-90-zc.webp",
-      "author": "",
-      "category": "",
-      "publishedAt": "2026-12-17T09:39:36Z",
-      "datePrecise": false,
-      "firstSeenAt": "2026-12-17T09:39:36Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "ebbf2d21",
-      "title": "Ezek a karácsonyi márkamegjelenések érték el a legtöbb fogyasztót itthon",
-      "url": "https://kreativ.hu/cikk/adventi-naptarak-luxusbotranyok-es-karacsonyi-kampanyok-igy-szerepeltek-a-markak-a-magyar-mediaban",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "",
-      "fullSummary": "",
+      "summary": "Kétrészes portréfilmet készített Radnai Péter televíziós újságíró, az AMC kreatív producere Sztevanovity Zorán, Sztevanovity Dusán és Presser Gábor ötven éve tartó alkotói együttműködéséről. A…",
+      "fullSummary": "Kétrészes portréfilmet készített Radnai Péter televíziós újságíró, az AMC kreatív producere Sztevanovity Zorán, Sztevanovity Dusán és Presser Gábor ötven éve tartó alkotói együttműködéséről. A produkció karácsonykor debütál a Dunán, majd az RTL+ kínálatába és az RTL műsorára is bekerül.",
       "tags": [
-        "Branding"
-      ],
-      "rawTags": [],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-1030979413-jpeg-20261216-920-690-90-zc.webp",
-      "author": "",
-      "category": "",
-      "publishedAt": "2026-12-17T09:39:36Z",
-      "datePrecise": false,
-      "firstSeenAt": "2026-12-17T09:39:36Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "1a0babbd",
-      "title": "Bánhegyi Zsófiát választották az Európai Marketing Szövetség alelnökévé",
-      "url": "https://kreativ.hu/cikk/banhegyi-zsofiat-valasztottak-az-europai-marketing-szovetseg-alelnokeve",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "",
-      "fullSummary": "",
-      "tags": [],
-      "rawTags": [],
-      "image": "https://kreativ.hu/img-cache/b/a/n/h/e/banhegyi-zsofia-1x1-20261216-920-690-90-zc.webp",
-      "author": "",
-      "category": "",
-      "publishedAt": "2026-12-17T09:39:36Z",
-      "datePrecise": false,
-      "firstSeenAt": "2026-12-17T09:39:36Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "196a4fde",
-      "title": "Mi van, ha az AI csak szimulálja, hogy tudatos? És ha azt játssza meg, hogy nem az?",
-      "url": "https://kreativ.hu/cikk/mi-van-ha-az-ai-csak-szimulalja-hogy-tudatos-es-ha-azt-jatssza-meg-hogy-nem-az",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "",
-      "fullSummary": "",
-      "tags": [
-        "AI"
-      ],
-      "rawTags": [],
-      "image": null,
-      "author": "",
-      "category": "",
-      "publishedAt": "2026-12-17T09:39:36Z",
-      "datePrecise": false,
-      "firstSeenAt": "2026-12-17T09:39:36Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "d0fbfabf",
-      "title": "Mohács: sorstragédia vagy tisztes helytállás? – Eltérő érdekek formálta kommunikáció",
-      "url": "https://kreativ.hu/cikk/mohacs-mohacs-500-interju-evfordulo-dr-varga-szabolcs-tortenesz-nemzeti-identitas-sorstragedia-helytallas-kommunikacio",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "",
-      "fullSummary": "",
-      "tags": [],
-      "rawTags": [],
-      "image": null,
-      "author": "",
-      "category": "",
-      "publishedAt": "2026-12-17T09:39:36Z",
-      "datePrecise": false,
-      "firstSeenAt": "2026-12-17T09:39:36Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "6cf8c072",
-      "title": "Zsolt Péter: A Sajtóalapot hibrid pénzosztó rendszerként kellene felépíteni",
-      "url": "https://kreativ.hu/cikk/zsolt-peter-szociologus-uj-mediatorveny-sajtoalap-finanszirozas-tarsadalmi-vita",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "",
-      "fullSummary": "",
-      "tags": [
+        "Music",
+        "Film & TV",
+        "Kultura",
         "Media"
       ],
-      "rawTags": [],
-      "image": null,
-      "author": "",
+      "rawTags": [
+        "zene",
+        "tv",
+        "kultura",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/i/m/g/-/4/img-4225-jpg-20261218-920-690-90-zc.webp",
+      "author": "Kreatív",
       "category": "",
-      "publishedAt": "2026-12-17T09:39:36Z",
-      "datePrecise": false,
-      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "publishedAt": "2026-12-18T09:13:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-18T09:27:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "46aa9188",
+      "title": "David Tennant’s snowman makes a grisly Christmas donation",
+      "url": "https://www.famouscampaigns.com/2026/12/david-tennants-snowman-makes-a-grisly-christmas-donation/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Soup Kitchen London has enlisted David Tennant to voice a snowman who takes the charity’s Christmas appeal to ‘give what you can’ a little too literally. Created by Wonderhood Studios, The Snowman’s Nose follows a snowman who hears the…",
+      "fullSummary": "Soup Kitchen London has enlisted David Tennant to voice a snowman who takes the charity’s Christmas appeal to ‘give what you can’ a little too literally. Created by Wonderhood Studios, The Snowman’s Nose follows a snowman who hears the rattle of a volunteer’s collection bucket and feels compelled to make a donation. There’s just one […]",
+      "tags": [
+        "Cause Related",
+        "Christmas",
+        "Health"
+      ],
+      "rawTags": [
+        "Cause Related",
+        "Christmas"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/The-Snowmans-Nose-_-Soup-Kitchen-London.mp4",
+      "author": "James Herring",
+      "category": "Cause Related",
+      "publishedAt": "2026-12-17T14:50:59Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-18T09:27:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "66dbb1ae",
+      "title": "Napi két órára korlátozza a tinédzserek Facebook- és Instagram-használatát a Meta",
+      "url": "https://kreativ.hu/cikk/napi-ket-orara-korlatozza-a-tinedzserek-facebook-es-instagram-hasznalatat-a-meta",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Meta februártól alapértelmezett napi kétórás időkorlátot és éjszakai használati tilalmat vezet be a 16 év alattiak Facebook- és Instagram-fiókjainál. A vállalat a TikTokot és a YouTube-ot is…",
+      "fullSummary": "A Meta februártól alapértelmezett napi kétórás időkorlátot és éjszakai használati tilalmat vezet be a 16 év alattiak Facebook- és Instagram-fiókjainál. A vállalat a TikTokot és a YouTube-ot is hasonló intézkedések bevezetésére ösztönzi, hogy a fiatalok ne egyszerűen más platformokra költözzenek át.",
+      "tags": [
+        "Szabalyozas",
+        "Gyerek",
+        "Facebook",
+        "Tinedzser",
+        "Meta",
+        "Social Media"
+      ],
+      "rawTags": [
+        "szabalyozas",
+        "gyerek",
+        "facebook",
+        "tinedzser",
+        "meta",
+        "instagram",
+        "korlatozas",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/f/r/o/n/t/front-view-two-young-couples-with-mobile-phone-2-20261217-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-17T13:45:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-18T09:27:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "e6c98eec",
+      "title": "IKEA’s new jacket could save you a fortune in airline baggage fees",
+      "url": "https://www.famouscampaigns.com/2026/12/ikeas-new-jacket-could-save-you-a-fortune-in-airline-baggage-fees/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "IKEA has teamed up with a Parisian fashion designer to create a giant puffer jacket that doubles as a fully functioning wardrobe. Anyone who’s ever worn three jumpers to the airport to avoid paying for excess baggage will appreciate the…",
+      "fullSummary": "IKEA has teamed up with a Parisian fashion designer to create a giant puffer jacket that doubles as a fully functioning wardrobe. Anyone who’s ever worn three jumpers to the airport to avoid paying for excess baggage will appreciate the thinking behind this one. Created by Droga5 London for IKEA in Saudi Arabia and Bahrain, […]",
+      "tags": [
+        "PR",
+        "Products",
+        "Retail",
+        "Travel",
+        "Design",
+        "Fashion"
+      ],
+      "rawTags": [
+        "PR",
+        "Products",
+        "Retail",
+        "Travel"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2026/12/IKEA-x-The-Storage-Collection.mp4",
+      "author": "James Herring",
+      "category": "PR",
+      "publishedAt": "2026-12-17T13:26:45Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-18T09:27:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "71a2107e",
+      "title": "New Work From Banksy",
+      "url": "https://theinspiration.com/2026/12/new-work-from-banksy-3/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "Banksy has confirmed a new mural in Newport, South Wales. It's painted on the outside wall of Power Up, a small shop on Skinner Street that sells mobile phones and e-cigarettes. The artist claimed the piece on Instagram and gave it the dry…",
+      "fullSummary": "Banksy has confirmed a new mural in Newport, South Wales. It's painted on the outside wall of Power Up, a small shop on Skinner Street that sells mobile phones and e-cigarettes. The artist claimed the piece on Instagram and gave it the dry title \"The Office Party\". The image is classic Banksy: grim and funny… The post New Work From Banksy appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Art",
+        "Artwork",
+        "Photography",
+        "Street Art",
+        "Social Media"
+      ],
+      "rawTags": [
+        "Art",
+        "Artwork",
+        "Photography",
+        "street art"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/64263-375be2e1.jpg",
+      "author": "Daniel Ingvartsen",
+      "category": "Art",
+      "publishedAt": "2026-12-17T12:29:18Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-18T09:27:19Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "410e1ee7",
+      "title": "Maratont rendeztek egy IKEA-áruházban, a befutók egy összeszerelhető széket kaptak érem helyett",
+      "url": "https://kreativ.hu/cikk/maratont-rendeztek-egy-ikea-aruhazban-a-befutok-egy-osszeszerelheto-szeket-kaptak-erem-helyett",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Nem mindennapi futóversenynek adott otthont a londoni Croydon IKEA-áruháza: a résztvevők 42 kilométert teljesítettek az üzlet két emeletén, a célban pedig egy lapra szerelt, miniatűr IKEA-széket…",
+      "fullSummary": "Nem mindennapi futóversenynek adott otthont a londoni Croydon IKEA-áruháza: a résztvevők 42 kilométert teljesítettek az üzlet két emeletén, a célban pedig egy lapra szerelt, miniatűr IKEA-széket kaptak emlékéremként. A jótékonysági eseményen a hajléktalanokat segítő Shelter szervezet számára is gyűjtöttek adományokat.",
+      "tags": [
+        "Adomany",
+        "Health",
+        "Ikea",
+        "Campaigns",
+        "Maraton",
+        "Advertising"
+      ],
+      "rawTags": [
+        "adomany",
+        "jotekonysag",
+        "ikea",
+        "kampany",
+        "maraton",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/i/k/e/a/-/ikea-maraton-2-20261217-920-690-90-zc.webp",
+      "author": "T. R.",
+      "category": "",
+      "publishedAt": "2026-12-17T12:16:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-18T09:27:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "faf92fd9",
+      "title": "Íme az idei Doing Good - CSR Award shortlistje",
+      "url": "https://kreativ.hu/cikk/ime-az-idei-doing-good-csr-award-shortlistje",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A kérdés már nem az, hogy teszünk-e valamit, hanem az, hogy milyen értéket teremtünk, kiknek, és milyen hosszú távú hatással. A Doing Good – CSR Award ezt a szemléletet szeretné láthatóvá…",
+      "fullSummary": "A kérdés már nem az, hogy teszünk-e valamit, hanem az, hogy milyen értéket teremtünk, kiknek, és milyen hosszú távú hatással. A Doing Good – CSR Award ezt a szemléletet szeretné láthatóvá tenni: idén is azokat a vállalati kezdeményezéseket kerestük, amelyekben a felelősségvállalás nem egyszeri aktivitás, hanem a működés része. Öt kategóriában vártuk a társadalmi, környezeti és üzleti felelősségvállalás legjobb példáit. Mutatjuk a…",
+      "tags": [
+        "Doing Good Csr Award",
+        "Doing Good 2026",
+        "Verseny",
+        "Awards"
+      ],
+      "rawTags": [
+        "doing-good-csr-award",
+        "doing-good-2026",
+        "verseny"
+      ],
+      "image": "https://kreativ.hu/img-cache/d/o/b/o/z/doboz-png-20261217-640-480-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-17T12:07:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-18T09:27:19Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "f40d7dd1",
+      "title": "„Egyszerre beszélünk a vállalkozáshoz és az emberhez, aki mögötte áll”",
+      "url": "https://kreativ.hu/cikk/mercedes-vans-baldaszti-beata-kishaszongepjarmu",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Elektrifikáció, digitalizáció, új versenytársak és tájékozottabb vásárlók: az autómárkáknak ma már a terméken túl a mobilitás üzleti és érzelmi értékét is meg kell mutatniuk. Baldaszti Beátával, a…",
+      "fullSummary": "Elektrifikáció, digitalizáció, új versenytársak és tájékozottabb vásárlók: az autómárkáknak ma már a terméken túl a mobilitás üzleti és érzelmi értékét is meg kell mutatniuk. Baldaszti Beátával, a Mercedes-Benz kishaszongépjármű-üzletág közép- és kelet-európai régiójának marketingvezetőjével a prémium fogalmának átalakulásáról, az elektromobilitás kommunikációjáról és a kishaszongépjárművek marketingjének sajátosságairól beszélgettünk.",
+      "tags": [
+        "Mercedes",
+        "Baldaszti",
+        "Auto",
+        "Gepjarmu",
+        "Vans",
+        "Tamogatott Tartalom"
+      ],
+      "rawTags": [
+        "mercedes",
+        "baldaszti",
+        "auto",
+        "gepjarmu",
+        "vans",
+        "tamogatott-tartalom"
+      ],
+      "image": "https://kreativ.hu/img-cache/2/0/2/6/1/20261111-mercedes-63503-gm-cmyk-png-20261211-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-18T09:27:19Z",
       "enrichAttempts": 1
     },
     {
@@ -177,7 +302,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Egy kampány elindítását számos előkészítő feladat előzi meg a piackutatástól a célcsoport meghatározásán át a csatornaválasztásig. A mesterséges intelligenciát a marketingesek ma jellemzően…",
-      "fullSummary": "Egy kampány elindítását számos előkészítő feladat előzi meg a piackutatástól a célcsoport meghatározásán át a csatornaválasztásig. A mesterséges intelligenciát a marketingesek ma jellemzően szövegírásra, ötletelésre vagy képgenerálásra használják, az AI-agentek azonban ennél jóval többre képesek: megfelelő vállalati integrációval akár a teljes kampány-előkészítés aktív résztvevőivé válhatnak. De hogyan működhet ez a gyakorlatban, és miként…",
+      "fullSummary": "Egy kampány elindítását számos előkészítő feladat előzi meg a piackutatástól a célcsoport meghatározásán át a csatornaválasztásig. A mesterséges intelligenciát a marketingesek ma jellemzően…",
       "tags": [
         "Marketing",
         "AI",
@@ -244,7 +369,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Hűtlen kezelés gyanúja miatt tesz feljelentést a Nemzeti Média- és Hírközlési Hatóság (NMHH) a Koltay András vezette korábbi Médiatanács jutalmazási gyakorlata miatt. A testület 2022 és 2026 között…",
-      "fullSummary": "Hűtlen kezelés gyanúja miatt tesz feljelentést a Nemzeti Média- és Hírközlési Hatóság (NMHH) a Koltay András vezette korábbi Médiatanács jutalmazási gyakorlata miatt. A testület 2022 és 2026 között összesen 197,1 millió forint jutalmat szavazott meg tagjainak, holott a vonatkozó szabályok szerint csak tiszteletdíjra és költségtérítésre lettek volna jogosultak.",
+      "fullSummary": "Hűtlen kezelés gyanúja miatt tesz feljelentést a Nemzeti Média- és Hírközlési Hatóság (NMHH) a Koltay András vezette korábbi Médiatanács jutalmazási gyakorlata miatt. A testület 2022 és 2026 között…",
       "tags": [
         "Mta",
         "Nmhh",
@@ -277,7 +402,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Közel 15 év után, 2027 januárjában távozik a SPAR Magyarországtól Maczelka Márk, ahol 2015 óta irányította a vállalat kommunikációs tevékenységét. A szakember új területen, más pozícióban folytatja…",
-      "fullSummary": "Közel 15 év után, 2027 januárjában távozik a SPAR Magyarországtól Maczelka Márk, ahol 2015 óta irányította a vállalat kommunikációs tevékenységét. A szakember új területen, más pozícióban folytatja pályafutását.",
+      "fullSummary": "Közel 15 év után, 2027 januárjában távozik a SPAR Magyarországtól Maczelka Márk, ahol 2015 óta irányította a vállalat kommunikációs tevékenységét. A szakember új területen, más pozícióban folytatja…",
       "tags": [
         "Retail",
         "Careers",
@@ -292,7 +417,7 @@
         "maczelka-mark",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/1/7/9/7/4/1797430089420-jpeg0-20261217-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/1/7/9/7/4/1797430089420-jpeg0-20261217-6285-838-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-17T01:51:00Z",
@@ -412,6 +537,92 @@
       "datePrecise": true,
       "firstSeenAt": "2026-12-17T09:39:36Z",
       "enrichAttempts": 0
+    },
+    {
+      "id": "b8b388e6",
+      "title": "Magyar animáció a Sundance versenyeprogramjában",
+      "url": "https://kreativ.hu/cikk/magyar-animacio-a-sundance-versenyeprogramjaban",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Újabb rangos nemzetközi fesztiválra kapott meghívást Kreif Zsuzsanna Adgwa-Ata című animációs rövidfilmje.",
+      "fullSummary": "Újabb rangos nemzetközi fesztiválra kapott meghívást Kreif Zsuzsanna Adgwa-Ata című animációs rövidfilmje.",
+      "tags": [
+        "Animacio",
+        "Sundance Filmfesztival",
+        "Popkult"
+      ],
+      "rawTags": [
+        "animacio",
+        "sundance-filmfesztival",
+        "popkult"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/d/g/w/a/adgwa-ata-vis-02-20261216-690-920-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-16T16:09:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 2
+    },
+    {
+      "id": "ebbf2d21",
+      "title": "Ezek a karácsonyi márkamegjelenések érték el a legtöbb fogyasztót itthon",
+      "url": "https://kreativ.hu/cikk/adventi-naptarak-luxusbotranyok-es-karacsonyi-kampanyok-igy-szerepeltek-a-markak-a-magyar-mediaban",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A karácsonyi szezonhoz kapcsolódó márkakommunikáció egyik legnépszerűbb témájává idén az adventi naptárak váltak. A Mediaboard Hungary médiaelemzése szerint a hazai sajtóban már nyár végén…",
+      "fullSummary": "A karácsonyi szezonhoz kapcsolódó márkakommunikáció egyik legnépszerűbb témájává idén az adventi naptárak váltak. A Mediaboard Hungary médiaelemzése szerint a hazai sajtóban már nyár végén megjelentek az ünnepi ajánlatok, novemberre pedig jelentősen felpörgött a karácsonyi hírek száma. A vizsgálat arra is rámutatott, hogy a széles körű médiamegjelenés nem feltétlenül jelent kedvező márkaképet: a virális figyelem után egyes termékek komoly…",
+      "tags": [
+        "Media",
+        "Karacsonyi Szezon",
+        "Mediaboard",
+        "Branding"
+      ],
+      "rawTags": [
+        "media",
+        "karacsonyi-szezon",
+        "mediaboard"
+      ],
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-1030979413-jpeg-20261216-54975-733-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-16T14:40:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 2
+    },
+    {
+      "id": "1a0babbd",
+      "title": "Magyar szakember az Európai Marketing Szövetség alelnöki posztján",
+      "url": "https://kreativ.hu/cikk/banhegyi-zsofiat-valasztottak-az-europai-marketing-szovetseg-alelnokeve",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Egyhangú döntéssel választotta alelnökévé Bánhegyi Zsófiát, a Magyar Marketing Szövetség (MMSZ) Executive Directorát az Európai Marketing Szövetség (European Marketing Confederation, EMC) elnöksége.…",
+      "fullSummary": "Egyhangú döntéssel választotta alelnökévé Bánhegyi Zsófiát, a Magyar Marketing Szövetség (MMSZ) Executive Directorát az Európai Marketing Szövetség (European Marketing Confederation, EMC) elnöksége. A londoni vezetőségi ülésen meghozott döntés értelmében a magyar szakember Shane McGonigle-t, az ír marketingszövetség korábbi ügyvezető igazgatóját követi a pozícióban.",
+      "tags": [
+        "Mmsz",
+        "Banhegyi Zsofia",
+        "Emc",
+        "Advertising",
+        "Media"
+      ],
+      "rawTags": [
+        "mmsz",
+        "banhegyi-zsofia",
+        "emc",
+        "reklam",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/b/a/n/h/e/banhegyi-zsofia-1x1-20261216-690-920-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-16T12:19:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-17T09:39:36Z",
+      "enrichAttempts": 2
     },
     {
       "id": "6f8a0942",
@@ -586,7 +797,7 @@
         "european-excellence-awards",
         "verseny"
       ],
-      "image": "https://kreativ.hu/img-cache/1/7/9/7/2/1797253409648-jpeg-20261216-690-920-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/1/7/9/7/2/1797253409648-jpeg-20261216-920-690-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-15T18:35:00Z",
@@ -640,7 +851,7 @@
         "mtva",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/d/a/v/i/d/david-joo-zsanett-meghallgatasa-20261215-54975-733-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/d/a/v/i/d/david-joo-zsanett-meghallgatasa-20261215-920-690-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-15T17:32:00Z",
@@ -11738,156 +11949,6 @@
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-10-20T07:54:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-20T08:25:58Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "aa819950",
-      "title": "Az INTREN lett a Schneider Electric digitális ügynöksége",
-      "url": "https://kreativ.hu/cikk/az-intren-lett-a-schneider-electric-digitalis-ugynoksege",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az együttműködés a vállalat digitális kampányainak integrált, adatvezérelt támogatására terjed ki. A közös cél egy olyan átlátható és rugalmas működési modell kialakítása, amely egyszerre segíti a…",
-      "fullSummary": "Az együttműködés a vállalat digitális kampányainak integrált, adatvezérelt támogatására terjed ki. A közös cél egy olyan átlátható és rugalmas működési modell kialakítása, amely egyszerre segíti a…",
-      "tags": [
-        "Agencies",
-        "Schneider Electric",
-        "Intren",
-        "Advertising",
-        "Media",
-        "Campaigns"
-      ],
-      "rawTags": [
-        "ugynokseg",
-        "schneider-electric",
-        "intren",
-        "reklam",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/i/n/t/r/e/intren2-20261019-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-20T04:41:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-21T08:28:45Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "d78c7bf0",
-      "title": "Az INTREN lett a Schneider Electric digitális ügynöksége",
-      "url": "https://kreativ.hu/cikk/az-intern-lett-a-schneider-electric-digitalis-ugynoksege",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az együttműködés a vállalat digitális kampányainak integrált, adatvezérelt támogatására terjed ki. A közös cél egy olyan átlátható és rugalmas működési modell kialakítása, amely egyszerre segíti a…",
-      "fullSummary": "Az együttműködés a vállalat digitális kampányainak integrált, adatvezérelt támogatására terjed ki. A közös cél egy olyan átlátható és rugalmas működési modell kialakítása, amely egyszerre segíti a Schneider Electric kommunikációs céljainak megvalósítását és a digitális marketingre fordított erőforrások hatékony felhasználását.",
-      "tags": [
-        "Agencies",
-        "Schneider Electric",
-        "Intren",
-        "Advertising",
-        "Media",
-        "Campaigns"
-      ],
-      "rawTags": [
-        "ugynokseg",
-        "schneider-electric",
-        "intren",
-        "reklam",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/i/n/t/r/e/intren2-20261019-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-19T14:41:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-20T08:25:58Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "7b027713",
-      "title": "Hamarosan debütál az HBO első magyar true crime sorozata",
-      "url": "https://kreativ.hu/cikk/hamarosan-debutal-az-hbo-elso-magyar-true-crime-sorozata",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "November 13-án mutatja be az HBO az első, Magyarországon gyártott, magyar bűnügyeket feldolgozó true crime sorozatát, Az igazság mániákusait. A kétrészes dokusorozat egyedülálló nézőpontból mutatja…",
-      "fullSummary": "November 13-án mutatja be az HBO az első, Magyarországon gyártott, magyar bűnügyeket feldolgozó true crime sorozatát, Az igazság mániákusait. A kétrészes dokusorozat egyedülálló nézőpontból mutatja…",
-      "tags": [
-        "Hbo",
-        "Film & TV",
-        "True Crime",
-        "Popkult"
-      ],
-      "rawTags": [
-        "hbo",
-        "streaming",
-        "true-crime",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/i/g/a/z/s/igazsag-jfif-20261019-920-690-90-zc.webp",
-      "author": "S. D.",
-      "category": "",
-      "publishedAt": "2026-10-19T12:04:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-20T08:25:58Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "d78e5fe9",
-      "title": "Új adatvizualizációs oldal mutatja meg a klímaváltozás összefüggéseit",
-      "url": "https://kreativ.hu/cikk/klima-klimavaltozas-adatvizualizacio-big-picture",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "“Független nézőpontok. Közös összefüggések.” Ezzel a szlogennel indította el Dr. Buda Lorina fenntarthatósági szakértő és Kálló Péter kommunikációs szakember azt az új tudománykommunikációs és…",
-      "fullSummary": "“Független nézőpontok. Közös összefüggések.” Ezzel a szlogennel indította el Dr. Buda Lorina fenntarthatósági szakértő és Kálló Péter kommunikációs szakember azt az új tudománykommunikációs és…",
-      "tags": [
-        "Klimavaltozas",
-        "Adatvizualizacio",
-        "Media",
-        "Sustainability"
-      ],
-      "rawTags": [
-        "klimavaltozas",
-        "adatvizualizacio",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/1/7/6/a/4/176a4872-20261019-920-690-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-19T10:04:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-20T08:25:58Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "3dd48bb3",
-      "title": "Összeállt a 2026-os Pixel Perfect Awards zsűrije",
-      "url": "https://kreativ.hu/cikk/pixel-perfect-awards-2026-zsuri",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Október 19-én, vagyis ma jár le a Pixel Perfect első nevezési határideje, azonban egészen november 5-ig várjuk a nevezéseket az idén ötödik alkalommal megrendezett versenyre.",
-      "fullSummary": "Október 19-én, vagyis ma jár le a Pixel Perfect első nevezési határideje, azonban egészen november 5-ig várjuk a nevezéseket az idén ötödik alkalommal megrendezett versenyre.",
-      "tags": [
-        "Awards",
-        "Pixel Perfect Awards",
-        "2026",
-        "Verseny"
-      ],
-      "rawTags": [
-        "zsuri",
-        "pixel-perfect-awards",
-        "2026",
-        "verseny"
-      ],
-      "image": "https://kreativ.hu/img-cache/p/p/a/2/0/ppa2026-online-nevezes1-okt19-edm-header-640x360-0-20261019-360-75-481-90-zc.webp",
-      "author": "Kreatív",
-      "category": "",
-      "publishedAt": "2026-10-19T09:04:00Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-20T08:25:58Z",
       "enrichAttempts": 1
