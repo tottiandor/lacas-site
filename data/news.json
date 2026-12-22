@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:24:31Z",
+  "generatedAt": "2026-12-22T10:01:32Z",
   "itemCount": 400,
   "sources": [
     {
@@ -50,6 +50,99 @@
   ],
   "items": [
     {
+      "id": "46f0c42b",
+      "title": "A hírnek ott kell lennie, ahol a közönség keresi",
+      "url": "https://kreativ.hu/cikk/a-hirnek-ott-kell-lennie-ahol-a-kozonseg-keresi",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Egy hírtelevíziónál a közösségi jelenlét nemcsak a műsorok láthatóságáról szól, hanem a folyamatos tájékoztatásról is. Az ATV a gyorsaságot, a szerkesztőségi hitelességet és a tartalmak…",
+      "fullSummary": "Egy hírtelevíziónál a közösségi jelenlét nemcsak a műsorok láthatóságáról szól, hanem a folyamatos tájékoztatásról is. Az ATV a gyorsaságot, a szerkesztőségi hitelességet és a tartalmak többplatformos továbbélését tartja a legfontosabbnak – mondta a Kreatívnak Zájer Attila, az ATV kereskedelmi igazgatója.",
+      "tags": [
+        "Social Media",
+        "Film & TV",
+        "Atv",
+        "Kozonsegkapcsolat",
+        "Nezo",
+        "Kozonsegtereles"
+      ],
+      "rawTags": [
+        "kozossegi-media",
+        "tv",
+        "atv",
+        "kozonsegkapcsolat",
+        "nezo",
+        "kozonsegtereles",
+        "tv-social-korkep",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/z/a/j/e/r/zajer-attila-png0-20261222-600-450-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-22T08:30:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-22T10:01:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "b5b556df",
+      "title": "Kert Attila hétfőn átveszi az MRTV irányítását",
+      "url": "https://kreativ.hu/cikk/kert-attila-hetfon-atveszi-az-mrtv-iranyitasat",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "Lejár a Horváth András vezette interim menedzsment öt és fél hónapos megbízatása a közmédiánál: Kert Attila, a Független Közmédia Testület által nyilvános pályázaton kiválasztott vezérigazgató hétfőn…",
+      "fullSummary": "Lejár a Horváth András vezette interim menedzsment öt és fél hónapos megbízatása a közmédiánál: Kert Attila, a Független Közmédia Testület által nyilvános pályázaton kiválasztott vezérigazgató hétfőn aláírja munkaszerződését, és átveszi a Magyar Rádió és Televízió (MRTV) Nonprofit Zrt. irányítását.",
+      "tags": [
+        "Kozmedia",
+        "Kert Attila",
+        "Mrtv",
+        "Media",
+        "Awards"
+      ],
+      "rawTags": [
+        "kozmedia",
+        "kert-attila",
+        "mrtv",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/k/e/r/t/-/kert-attila-2-20261221-920-690-90-zc.webp",
+      "author": "F. V.",
+      "category": "",
+      "publishedAt": "2026-12-21T12:38:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-22T10:01:32Z",
+      "enrichAttempts": 1
+    },
+    {
+      "id": "8490a2da",
+      "title": "A Mosolyfestők Alapítvánnyal viszi tovább az épületháló-újrahasznosítási projektjét a METU",
+      "url": "https://kreativ.hu/cikk/a-mosolyfestok-alapitvannyal-viszi-tovabb-az-epulethalo-ujrahasznositasi-projektjet-a-metu",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Budapesti Metropolitan Egyetem (METU) korábbi felvételi kampányában használt épülethálókból készült installáció 2027-ben a Mosolyfestők Alapítvánnyal közös folytatást kap – közölte az intézmény. Az…",
+      "fullSummary": "A Budapesti Metropolitan Egyetem (METU) korábbi felvételi kampányában használt épülethálókból készült installáció 2027-ben a Mosolyfestők Alapítvánnyal közös folytatást kap – közölte az intézmény. Az alkotások jelképes átadására december 15-én került sor.",
+      "tags": [
+        "Installacio",
+        "Metu",
+        "Advertising",
+        "Campaigns"
+      ],
+      "rawTags": [
+        "installacio",
+        "metu",
+        "reklam"
+      ],
+      "image": "https://kreativ.hu/img-cache/m/e/t/u/-/metu-epulethalo-mosolyfestok-20261221-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-21T10:52:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-22T10:01:32Z",
+      "enrichAttempts": 1
+    },
+    {
       "id": "7d1da330",
       "title": "Frei Tamás visszatér a TV2-re",
       "url": "https://kreativ.hu/cikk/frei-tamas-dosszie-tv2-fischer-gabor",
@@ -57,7 +150,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Sztárban Sztár Gála vasárnap esti döntőjében Fischer Gábor, a TV2 vezérigazgató-helyettese bejelentette, hogy 2027-ben visszatér a csatornára Frei Tamás újságíró-üzletember, aki csaknem húsz év…",
-      "fullSummary": "A Sztárban Sztár Gála vasárnap esti döntőjében Fischer Gábor, a TV2 vezérigazgató-helyettese bejelentette, hogy 2027-ben visszatér a csatornára Frei Tamás újságíró-üzletember, aki csaknem húsz év után újraindítja Dosszié című műsorát.",
+      "fullSummary": "A Sztárban Sztár Gála vasárnap esti döntőjében Fischer Gábor, a TV2 vezérigazgató-helyettese bejelentette, hogy 2027-ben visszatér a csatornára Frei Tamás újságíró-üzletember, aki csaknem húsz év…",
       "tags": [
         "Tv2",
         "Frei Tamas",
@@ -86,7 +179,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Viasat3 a platformok megkülönböztetésével és a televíziós tartalomkönyvtár tudatos újrahasznosításával kísérletezik. A YouTube-on elért növekedés azt mutatja, hogy a műsorok digitális élete nem…",
-      "fullSummary": "A Viasat3 a platformok megkülönböztetésével és a televíziós tartalomkönyvtár tudatos újrahasznosításával kísérletezik. A YouTube-on elért növekedés azt mutatja, hogy a műsorok digitális élete nem feltétlenül az adás végén kezdődik és ér véget – fogalmazott a Kreatívnak Eperjesi Enikő, az Antenna Entertainment / Viasat3 digitális vezetője.",
+      "fullSummary": "A Viasat3 a platformok megkülönböztetésével és a televíziós tartalomkönyvtár tudatos újrahasznosításával kísérletezik. A YouTube-on elért növekedés azt mutatja, hogy a műsorok digitális élete nem…",
       "tags": [
         "Social Media",
         "Film & TV",
@@ -194,7 +287,7 @@
         "tech",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-jakubzerdzicki-37355141-20261218-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/p/e/x/e/l/pexels-jakubzerdzicki-37355141-20261218-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-18T11:59:00Z",
@@ -253,7 +346,7 @@
         "kozonsegtereles",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/a/m/c/-/h/amc-hegyi-katalin20-20261218-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/m/c/-/h/amc-hegyi-katalin20-20261218-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-18T10:30:00Z",
@@ -316,7 +409,7 @@
         "walmart",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/w/a/l/m/a/walmart-7-20261218-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/w/a/l/m/a/walmart-7-20261218-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-18T09:48:00Z",
@@ -530,7 +623,7 @@
         "maraton",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/i/k/e/a/-/ikea-maraton-2-20261217-66675-889-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/i/k/e/a/-/ikea-maraton-2-20261217-920-690-90-zc.webp",
       "author": "T. R.",
       "category": "",
       "publishedAt": "2026-12-17T12:16:00Z",
@@ -558,7 +651,7 @@
         "doing-good-2026",
         "verseny"
       ],
-      "image": "https://kreativ.hu/img-cache/d/o/b/o/z/doboz-png-20261217-36075-481-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/d/o/b/o/z/doboz-png-20261217-640-480-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-17T12:07:00Z",
@@ -3137,6 +3230,36 @@
       "publishedAt": "2026-12-06T10:49:31Z",
       "datePrecise": true,
       "firstSeenAt": "2026-12-06T11:44:50Z",
+      "enrichAttempts": 0
+    },
+    {
+      "id": "cad44420",
+      "title": "Hearst Italia — About: By Kuchar Swara",
+      "url": "https://theinspiration.com/2026/12/hearst-italia-about-by-kuchar-swara/",
+      "source": "theinspiration",
+      "sourceName": "The Inspiration",
+      "accent": "#f5b301",
+      "summary": "About: is a new magazine for architects, created from scratch for Hearst Italia. Drawings, diagrams and data carry the stories, set with bold opening typography. The Pantone spot-colour cover makes each issue look like an architect's…",
+      "fullSummary": "About: is a new magazine for architects, created from scratch for Hearst Italia. Drawings, diagrams and data carry the stories, set with bold opening typography. The Pantone spot-colour cover makes each issue look like an architect's dossier worth keeping. The post Hearst Italia — About: By Kuchar Swara appeared first on THEINSPIRATION.COM .",
+      "tags": [
+        "Design",
+        "Architecture",
+        "Design Inspiration",
+        "Drawing",
+        "Typography"
+      ],
+      "rawTags": [
+        "Design",
+        "Architecture",
+        "Design Inspiration",
+        "Drawing"
+      ],
+      "image": "https://theinspiration.com/wp-content/uploads/ins-rounded/92001-6ddb6902.jpg",
+      "author": "Daniel Ingvartsen",
+      "category": "Design",
+      "publishedAt": "2026-12-06T09:08:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-22T10:01:32Z",
       "enrichAttempts": 0
     },
     {
@@ -11846,112 +11969,6 @@
       "datePrecise": true,
       "firstSeenAt": "2026-10-23T08:27:38Z",
       "enrichAttempts": 1
-    },
-    {
-      "id": "25f0e633",
-      "title": "Visit Estonia — Born From Culture",
-      "url": "https://theinspiration.com/2026/10/born-from-culture-estonia-by-soveldaja/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "“Times can change. The Estonian spirit does not.” In Born From Culture, Tallinn University’s folk dance ensemble Soveldaja performs traditional Estonian folk dance to Future’s “Mask Off”, featuring Ernst Valdmaa on diatonic Estonian…",
-      "fullSummary": "“Times can change. The Estonian spirit does not.” In Born From Culture, Tallinn University’s folk dance ensemble Soveldaja performs traditional Estonian folk dance to Future’s “Mask Off”, featuring Ernst Valdmaa on diatonic Estonian accordion. The result is a striking clash of heritage and hip-hop that shows how some things just run in the blood. Choreography […] The post Visit Estonia — Born From Culture appeared first on THEINSPIRATION.COM .",
-      "tags": [
-        "Advertising"
-      ],
-      "rawTags": [
-        "Advertising"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/visit-tallinn-dance-video-scaled-1-750x536.webp",
-      "author": "Daniel Ingvartsen",
-      "category": "Advertising",
-      "publishedAt": "2026-10-22T09:27:45Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-23T08:27:38Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "22bfd5d4",
-      "title": "Apple Music — Made by Sound",
-      "url": "https://theinspiration.com/2026/10/apple-music-made-by-sound/",
-      "source": "theinspiration",
-      "sourceName": "The Inspiration",
-      "accent": "#f5b301",
-      "summary": "Apple Music has unveiled a new brand identity, and its new logo was quite literally made by sound. Working with Fred again.. and NEST Acoustics, Apple used music to shape the logo practically, capturing it entirely in camera rather than…",
-      "fullSummary": "Apple Music has unveiled a new brand identity, and its new logo was quite literally made by sound. Working with Fred again.. and NEST Acoustics, Apple used music to shape the logo practically, capturing it entirely in camera rather than building it digitally – “just music, made visible.” The behind-the-scenes film shows how the collaboration […] The post Apple Music — Made by Sound appeared first on THEINSPIRATION.COM .",
-      "tags": [
-        "Design",
-        "Branding",
-        "Music"
-      ],
-      "rawTags": [
-        "Design"
-      ],
-      "image": "https://theinspiration.com/wp-content/uploads/apple-music-made-by-sound-1-750x536.webp",
-      "author": "Daniel Ingvartsen",
-      "category": "Design",
-      "publishedAt": "2026-10-22T09:09:55Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-23T08:27:38Z",
-      "enrichAttempts": 0
-    },
-    {
-      "id": "ed27712c",
-      "title": "Ritkán látott képsorok 1956-ról az NFI videósorozatában",
-      "url": "https://kreativ.hu/cikk/ritkan-latott-kepsorok-1956-rol-az-nfi-videosorozataban",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Az 1956-os forradalom és szabadságharc egy-egy napjának történetét idézi fel a Nemzeti Filmintézet videósorozata, ami a jelenleg elérhető legnagyobb és legteljesebb egybefüggő filmdokumentáció az…",
-      "fullSummary": "Az 1956-os forradalom és szabadságharc egy-egy napjának történetét idézi fel a Nemzeti Filmintézet videósorozata, ami a jelenleg elérhető legnagyobb és legteljesebb egybefüggő filmdokumentáció az…",
-      "tags": [
-        "1956 Os Forradalom",
-        "Videosorozat",
-        "Nemzeti Filmintezet",
-        "Media",
-        "Popkult"
-      ],
-      "rawTags": [
-        "1956-os-forradalom",
-        "videosorozat",
-        "nemzeti-filmintezet",
-        "media",
-        "popkult"
-      ],
-      "image": "https://kreativ.hu/img-cache/f/o/r/r/a/forradalom-naprol-napra-20261022-920-690-90-zc.webp",
-      "author": "S. D.",
-      "category": "",
-      "publishedAt": "2026-10-22T09:09:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-23T08:27:38Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "076389c3",
-      "title": "McDonald’s turns dipping sauces into Halloween face paints",
-      "url": "https://www.famouscampaigns.com/2026/10/mcdonalds-turns-dipping-sauces-into-halloween-face-paints/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "McDonald’s is giving fans a new reason to get sauce on their faces this Halloween, turning six of its dips into a face paint collection complete with fries-shaped brushes and a Chicken McNugget-inspired sponge. Created with Leo UK, “Spooky…",
-      "fullSummary": "McDonald’s is giving fans a new reason to get sauce on their faces this Halloween, turning six of its dips into a face paint collection complete with fries-shaped brushes and a Chicken McNugget-inspired sponge. Created with Leo UK, “Spooky Sauces” features shades including Tomb-Mato Ketchup, Curry Cauldron, Boo-Boo-Q and Garlic MayOoOo. Each kit also includes […]",
-      "tags": [
-        "Food & Drink",
-        "PR",
-        "Social Media"
-      ],
-      "rawTags": [
-        "Food & Drink",
-        "PR",
-        "Social Media"
-      ],
-      "image": null,
-      "author": "Staff",
-      "category": "Food & Drink",
-      "publishedAt": "2026-10-21T17:12:07Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-22T08:31:05Z",
-      "enrichAttempts": 0
     }
   ]
 }
