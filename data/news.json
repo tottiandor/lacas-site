@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:50:42Z",
+  "generatedAt": "2026-12-24T10:10:12Z",
   "itemCount": 400,
   "sources": [
     {
@@ -50,6 +50,38 @@
   ],
   "items": [
     {
+      "id": "f5a7dcfa",
+      "title": "Változás és várakozás az évzáró-évindító Kreatívban",
+      "url": "https://kreativ.hu/cikk/valtozas-es-varakozas-az-evzaro-evindito-kreativban",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A reklám-, média- és kommunikációs szakma mozgalmas évet zár 2026-ban és várakozásokkal tekint 2027 elé. A Kreatív decemberi lapszámában az iparág képviselői értékelik az elmúlt év változásait, és…",
+      "fullSummary": "A reklám-, média- és kommunikációs szakma mozgalmas évet zár 2026-ban és várakozásokkal tekint 2027 elé. A Kreatív decemberi lapszámában az iparág képviselői értékelik az elmúlt év változásait, és osztják meg gondolataikat a szakma jövőjéről. A lapszámban a hazai konferenciakultúra helyzetével, a design aktuális trendjeivel, a hangalapú márkaépítés lehetőségeivel és a kortárs fotográfiával is foglalkozunk. Alább a szerkesztői bevezetőt közöljük.",
+      "tags": [
+        "Btl",
+        "Advertising",
+        "Design",
+        "Media",
+        "Magazin"
+      ],
+      "rawTags": [
+        "btl",
+        "reklam",
+        "kreativ",
+        "design",
+        "media",
+        "magazin"
+      ],
+      "image": "https://kreativ.hu/img-cache/0/1/-/c/i/01-cimlap0-20261223-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-23T09:28:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-24T10:10:12Z",
+      "enrichAttempts": 1
+    },
+    {
       "id": "2db3e468",
       "title": "AI-glitchtől a lebukott Mariah Carey-ig – nemzetközi ünnepi reklámválogatás",
       "url": "https://kreativ.hu/cikk/ai-glitchtol-a-lebukott-mariah-carey-ig-nemzetkozi-unnepi-reklamvalogatas",
@@ -57,7 +89,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Az idei ünnepi reklámszezonban a márkák az öniróniára, a popkulturális utalásokra és a mesterséges intelligencia körüli vitákra építettek: míg a SIXT két AI-szimulációban ragadt Mikulással poénkodik,…",
-      "fullSummary": "Az idei ünnepi reklámszezonban a márkák az öniróniára, a popkulturális utalásokra és a mesterséges intelligencia körüli vitákra építettek: míg a SIXT két AI-szimulációban ragadt Mikulással poénkodik, a Soup Kitchen London épp ellenkezőleg, egy kézzel készített és mozgatott, az orrát eladományozó hóemberrel állít ellenpontot. Kiderül az is, hogy miért hazudozik a Mikulás, hogyan kompenzálja a Twix a decemberben születetteket, és mit csinál Mariah…",
+      "fullSummary": "Az idei ünnepi reklámszezonban a márkák az öniróniára, a popkulturális utalásokra és a mesterséges intelligencia körüli vitákra építettek: míg a SIXT két AI-szimulációban ragadt Mikulással poénkodik,…",
       "tags": [
         "Advertising",
         "Karacsony",
@@ -113,7 +145,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "A Magyar Animációs Producer Szövetség (MAPSZ) és a Friss Hús Budapest Nemzetközi Rövidfilmfesztivál harmadik alkalommal hirdette meg a Hunimation – Magyar Animációs Pitchfórumot, amelynek győztesei…",
-      "fullSummary": "A Magyar Animációs Producer Szövetség (MAPSZ) és a Friss Hús Budapest Nemzetközi Rövidfilmfesztivál harmadik alkalommal hirdette meg a Hunimation – Magyar Animációs Pitchfórumot, amelynek győztesei 2027 júniusában a világ egyik legjelentősebb animációs szakmai platformján, az annecy-i MIFA-n mutatkozhatnak be – közölték a szervezők. A nyílt, ingyenes pályázatra 2027. január 27-ig lehet jelentkezni.",
+      "fullSummary": "A Magyar Animációs Producer Szövetség (MAPSZ) és a Friss Hús Budapest Nemzetközi Rövidfilmfesztivál harmadik alkalommal hirdette meg a Hunimation – Magyar Animációs Pitchfórumot, amelynek győztesei…",
       "tags": [
         "Animacio",
         "Annecy",
@@ -142,7 +174,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Januártól az RTL Magyarország kereskedőháza, az RTL Saleshouse végzi a Rakuten TV magyarországi videós hirdetési felületeinek kizárólagos helyi értékesítését – olvasható a vállalat közleményében. Az…",
-      "fullSummary": "Januártól az RTL Magyarország kereskedőháza, az RTL Saleshouse végzi a Rakuten TV magyarországi videós hirdetési felületeinek kizárólagos helyi értékesítését – olvasható a vállalat közleményében. Az együttműködéssel az RTL Saleshouse tovább erősíti Connected TV (CTV) hirdetési kínálatát, és bővíti a hirdetők számára elérhető nagyképernyős videós megjelenési lehetőségeket.",
+      "fullSummary": "Januártól az RTL Magyarország kereskedőháza, az RTL Saleshouse végzi a Rakuten TV magyarországi videós hirdetési felületeinek kizárólagos helyi értékesítését – olvasható a vállalat közleményében. Az…",
       "tags": [
         "Film & TV",
         "Saleshouse",
@@ -173,7 +205,7 @@
       "sourceName": "Kreatív",
       "accent": "#e8453c",
       "summary": "Január elsejétől az Atmedia Csoport többségi tulajdonába tartozó horvát kereskedőház, a Plug and Play értékesíti a Laganini FM három helyi rádiójának reklámidejét – olvasható a vállalat…",
-      "fullSummary": "Január elsejétől az Atmedia Csoport többségi tulajdonába tartozó horvát kereskedőház, a Plug and Play értékesíti a Laganini FM három helyi rádiójának reklámidejét – olvasható a vállalat közleményében. A 2024-es horvátországi piacra lépése óta az Atmedia eddig az Otvoreni Radio és a SkyShowtime reklámfelületeit értékesítette, a mostani megállapodás tovább erősíti a cég horvátországi piaci jelenlétét.",
+      "fullSummary": "Január elsejétől az Atmedia Csoport többségi tulajdonába tartozó horvát kereskedőház, a Plug and Play értékesíti a Laganini FM három helyi rádiójának reklámidejét – olvasható a vállalat…",
       "tags": [
         "Radio",
         "Atmedia",
@@ -278,7 +310,7 @@
         "metu",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/m/e/t/u/-/metu-epulethalo-mosolyfestok-20261221-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/m/e/t/u/-/metu-epulethalo-mosolyfestok-20261221-690-920-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-21T10:52:00Z",
@@ -490,7 +522,7 @@
         "kozonsegtereles",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/a/m/c/-/h/amc-hegyi-katalin20-20261218-690-920-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/m/c/-/h/amc-hegyi-katalin20-20261218-920-690-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-18T10:30:00Z",
@@ -11934,35 +11966,6 @@
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-10-22T13:11:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-23T08:27:38Z",
-      "enrichAttempts": 1
-    },
-    {
-      "id": "02959040",
-      "title": "NMHH: zsugorodik a sajtópiac, de digitális áttörés történt a megyei lapoknál",
-      "url": "https://kreativ.hu/cikk/nmhh-elemzes-nyomtatott-sajto",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Elkészült az NMHH 2025-ös elemzése a nyomtatott sajtóról. E szerint folytatódott a nyomtatott sajtó évek óta tartó csökkenő tendenciája: a napi- és hetilapok példányszáma mintegy 10 százalékkal esett…",
-      "fullSummary": "Elkészült az NMHH 2025-ös elemzése a nyomtatott sajtóról. E szerint folytatódott a nyomtatott sajtó évek óta tartó csökkenő tendenciája: a napi- és hetilapok példányszáma mintegy 10 százalékkal esett…",
-      "tags": [
-        "Nmhh",
-        "Elemzes",
-        "Nyomtatott Sajto",
-        "Media"
-      ],
-      "rawTags": [
-        "nmhh",
-        "elemzes",
-        "nyomtatott-sajto",
-        "media"
-      ],
-      "image": "https://kreativ.hu/img-cache/k/a/b/o/o/kaboompics-man-791440-1920-0-20261022-690-920-90-zc.webp",
-      "author": "F. V.",
-      "category": "",
-      "publishedAt": "2026-10-22T12:56:00Z",
       "datePrecise": true,
       "firstSeenAt": "2026-10-23T08:27:38Z",
       "enrichAttempts": 1
