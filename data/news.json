@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:13:59Z",
+  "generatedAt": "2026-12-29T10:47:35Z",
   "itemCount": 400,
   "sources": [
     {
@@ -18,7 +18,7 @@
       "accent": "#e8453c",
       "status": "ok",
       "error": null,
-      "count": 25
+      "count": 22
     },
     {
       "id": "creativereview",
@@ -34,9 +34,9 @@
       "name": "The Inspiration",
       "site": "https://theinspiration.com/",
       "accent": "#f5b301",
-      "status": "ok",
-      "error": null,
-      "count": 20
+      "status": "error",
+      "error": "failed to fetch https://theinspiration.com/feed/: HTTP Error 429: Too Many Requests",
+      "count": 50
     },
     {
       "id": "famouscampaigns",
@@ -49,6 +49,41 @@
     }
   ],
   "items": [
+    {
+      "id": "84c75854",
+      "title": "Egy jó sportpillanat új nézőt hozhat",
+      "url": "https://kreativ.hu/cikk/egy-jo-sportpillanat-uj-nezot-hozhat",
+      "source": "kreativ",
+      "sourceName": "Kreatív",
+      "accent": "#e8453c",
+      "summary": "A Network4 a sport és a szórakoztatás eltérő közönségeit külön kezeli, miközben a közös cél az adások közötti kapcsolat fenntartása. A következő lépést a saját arcokra épülő, kifejezetten socialre…",
+      "fullSummary": "A Network4 a sport és a szórakoztatás eltérő közönségeit külön kezeli, miközben a közös cél az adások közötti kapcsolat fenntartása. A következő lépést a saját arcokra épülő, kifejezetten socialre készülő formátumok jelenthetik – fogalmazott Böröndy Kristóf, a Network4 márka és social media vezetője.",
+      "tags": [
+        "Social Media",
+        "Film & TV",
+        "Network4",
+        "Kozonsegkapcsolat",
+        "Nezo",
+        "Kozonsegtereles"
+      ],
+      "rawTags": [
+        "kozossegi-media",
+        "tv",
+        "network4",
+        "kozonsegkapcsolat",
+        "nezo",
+        "kozonsegtereles",
+        "tv-social-korkep",
+        "media"
+      ],
+      "image": "https://kreativ.hu/img-cache/b/o/r/o/n/borondy-kristofb-20261228-920-690-90-zc.webp",
+      "author": "Kreatív",
+      "category": "",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "datePrecise": true,
+      "firstSeenAt": "2026-12-29T10:47:35Z",
+      "enrichAttempts": 1
+    },
     {
       "id": "f5a7dcfa",
       "title": "Változás és várakozás az évzáró-évindító Kreatívban",
@@ -217,7 +252,7 @@
         "atmedia",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/n/e/v/t/e/nevtelen1-png-0-20261222-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/n/e/v/t/e/nevtelen1-png-0-20261222-690-920-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-22T10:00:00Z",
@@ -252,7 +287,7 @@
         "tv-social-korkep",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/z/a/j/e/r/zajer-attila-png0-20261222-600-450-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/z/a/j/e/r/zajer-attila-png0-20261222-33825-451-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-22T08:30:00Z",
@@ -282,7 +317,7 @@
         "mrtv",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/k/e/r/t/-/kert-attila-2-20261221-920-690-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/k/e/r/t/-/kert-attila-2-20261221-690-920-90-zc.webp",
       "author": "F. V.",
       "category": "",
       "publishedAt": "2026-12-21T12:38:00Z",
@@ -403,7 +438,7 @@
         "aldi-sud",
         "reklam"
       ],
-      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-446987555-editorial-use-only-jpeg-20261218-690-920-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/a/d/o/b/e/adobestock-446987555-editorial-use-only-jpeg-20261218-920-690-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-18T12:26:00Z",
@@ -433,7 +468,7 @@
         "meta",
         "media"
       ],
-      "image": "https://kreativ.hu/img-cache/9/3/9/8/1/939817945-1708621357671233-9211023858157387305-n-jpeg0-20261221-609-812-90-zc.webp",
+      "image": "https://kreativ.hu/img-cache/9/3/9/8/1/939817945-1708621357671233-9211023858157387305-n-jpeg0-20261221-920-690-90-zc.webp",
       "author": "Kreatív",
       "category": "",
       "publishedAt": "2026-12-18T12:09:00Z",
@@ -11928,34 +11963,6 @@
       "datePrecise": true,
       "firstSeenAt": "2026-10-27T08:53:14Z",
       "enrichAttempts": 0
-    },
-    {
-      "id": "1309f4fe",
-      "title": "Calin Dániel vezeti a Havas Budapest kreatív üzletágát",
-      "url": "https://kreativ.hu/cikk/calin-daniel-vezeti-a-havas-budapest-kreativ-uzletagat",
-      "source": "kreativ",
-      "sourceName": "Kreatív",
-      "accent": "#e8453c",
-      "summary": "Október 1-jétől Calin Dániel irányítja Chief of Creative Services pozícióban a Havas Budapest kreatív, közösségimédia-, tartalomgyártási és aktivációs csapatait. Kinevezésével az ügynökség közlése…",
-      "fullSummary": "Október 1-jétől Calin Dániel irányítja Chief of Creative Services pozícióban a Havas Budapest kreatív, közösségimédia-, tartalomgyártási és aktivációs csapatait. Kinevezésével az ügynökség közlése…",
-      "tags": [
-        "Agencies",
-        "Karrierhir",
-        "Advertising",
-        "Careers"
-      ],
-      "rawTags": [
-        "havas",
-        "karrierhir",
-        "reklam"
-      ],
-      "image": "https://kreativ.hu/img-cache/c/a/l/i/n/calin-daniel-a-havas-cimlapjan-png-0-20261026-690-920-90-zc.webp",
-      "author": "L. B.",
-      "category": "",
-      "publishedAt": "2026-10-26T09:50:00Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-27T08:53:14Z",
-      "enrichAttempts": 1
     }
   ]
 }
