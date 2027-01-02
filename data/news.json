@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:39:43Z",
+  "generatedAt": "2027-01-02T10:12:27Z",
   "itemCount": 400,
   "sources": [
     {
@@ -34,9 +34,9 @@
       "name": "The Inspiration",
       "site": "https://theinspiration.com/",
       "accent": "#f5b301",
-      "status": "ok",
-      "error": null,
-      "count": 20
+      "status": "error",
+      "error": "failed to fetch https://theinspiration.com/feed/: HTTP Error 429: Too Many Requests",
+      "count": 50
     },
     {
       "id": "famouscampaigns",
@@ -49,6 +49,29 @@
     }
   ],
   "items": [
+    {
+      "id": "350a59d2",
+      "title": "Absolut swaps vodka for water for Dry January",
+      "url": "https://www.famouscampaigns.com/2027/01/absolut-swaps-vodka-for-water-for-dry-january/",
+      "source": "famouscampaigns",
+      "sourceName": "Famous Campaigns",
+      "accent": "#7c5cff",
+      "summary": "Absolut Vodka is getting into the spirit of Dry January by launching a limited-edition bottle containing nothing but Swedish water. Called Absolut January, the £3 release takes one of the vodka’s two main ingredients and gives it a bottle…",
+      "fullSummary": "Absolut Vodka is getting into the spirit of Dry January by launching a limited-edition bottle containing nothing but Swedish water. Called Absolut January, the £3 release takes one of the vodka’s two main ingredients and gives it a bottle of its own. The water is drawn from the same aquifer beneath Åhus in southern Sweden […]",
+      "tags": [
+        "Food & Drink"
+      ],
+      "rawTags": [
+        "Food & Drink"
+      ],
+      "image": "https://www.famouscampaigns.com/wp-content/uploads/2027/01/Absolut-January-10Sec-Motion-16-9-Titled.mp4",
+      "author": "James Herring",
+      "category": "Food & Drink",
+      "publishedAt": "2027-01-01T15:56:05Z",
+      "datePrecise": true,
+      "firstSeenAt": "2027-01-02T10:12:27Z",
+      "enrichAttempts": 0
+    },
     {
       "id": "84c75854",
       "title": "Egy jó sportpillanat új nézőt hozhat",
@@ -11936,32 +11959,6 @@
       "datePrecise": true,
       "firstSeenAt": "2026-10-27T08:53:14Z",
       "enrichAttempts": 1
-    },
-    {
-      "id": "e7e8ff9d",
-      "title": "Duolingo crashes Apple’s iPhone Duo launch with free apples",
-      "url": "https://www.famouscampaigns.com/2026/10/duolingo-crashes-apples-iphone-duo-launch-with-free-apples/",
-      "source": "famouscampaigns",
-      "sourceName": "Famous Campaigns",
-      "accent": "#7c5cff",
-      "summary": "Duolingo parked a cart of free green apples outside an Apple Store in New York to mark the launch of the iPhone Duo, turning a shared name into a media stunt. The language app’s green owl mascot is also called Duo. Naturally, it decided…",
-      "fullSummary": "Duolingo parked a cart of free green apples outside an Apple Store in New York to mark the launch of the iPhone Duo, turning a shared name into a media stunt. The language app’s green owl mascot is also called Duo. Naturally, it decided shoppers should meet the original, arriving with a fruit giveaway billed […]",
-      "tags": [
-        "Experiential",
-        "PR",
-        "Media"
-      ],
-      "rawTags": [
-        "Experiential",
-        "PR"
-      ],
-      "image": null,
-      "author": "Staff",
-      "category": "Experiential",
-      "publishedAt": "2026-10-26T10:14:15Z",
-      "datePrecise": true,
-      "firstSeenAt": "2026-10-27T08:53:14Z",
-      "enrichAttempts": 0
     }
   ]
 }
